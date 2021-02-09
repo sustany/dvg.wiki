@@ -1,0 +1,1 @@
+Throughout this glossary, identity - and its digital correlation - is reviewed from a first principles, science-based perspective, necessarily ignoring philosophical or ethical considerations, further omitting legal constructs that have culminated in some jurisdictions in concepts such as ‘corporate person hood’. 
