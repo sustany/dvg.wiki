@@ -1,1 +1,0 @@
-Philosophers, psychologists, and scholars of many other disciplines rarely agree on a definition of 'identity'. Unsurprisingly, engineers introducing the term to describe objectives of software solutions, equally struggle to  have struggled with the definition oanlegal scholars, and engineers, have grabbled with the term 'identity' is .. agreement
