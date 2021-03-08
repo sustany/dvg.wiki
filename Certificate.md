@@ -1,0 +1,1 @@
+A document (such as a birth, death, or marriage certificate) prepared by an official during the course of his or her regular duties, and which may be used as evidence for certain purposes, in particular authentication.
