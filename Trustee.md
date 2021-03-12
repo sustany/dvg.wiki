@@ -1,0 +1,1 @@
+An individual or corporation named by an individual, who sets aside property to be used for the benefit of another person, to manage the property as provided by the terms of the document that created the arrangement.
