@@ -1,0 +1,1 @@
+Persona is a representation layer of an individual, he/she may have many personas with differing attributes.
