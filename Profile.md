@@ -1,0 +1,1 @@
+A profile is a **collection of data** used for the identification ("profiling") of an individual within a network; if made discoverable by all network participants: public profile.
