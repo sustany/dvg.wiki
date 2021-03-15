@@ -1,0 +1,1 @@
+The term _digital identity_ is a figure of speech frequently applied to a collection of personal identifiable data. As with all metaphors it is not literally applicable to the design language of technology. Frequently the term can be replaced with profile or persona.
