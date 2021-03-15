@@ -1,0 +1,1 @@
+In the context of human agency, social engineering is the manipulation of people into performing actions or divulging confidential information. Social engineering relies on principles of influence such as reciprocity, commitment and consistency, social proof, authority, liking, scarcity.
