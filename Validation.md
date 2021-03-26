@@ -1,1 +1,1 @@
-To validate means to give legal force or official confirmation to or to declare legally valid.
+To validate means to give legal force or official confirmation.
