@@ -1,1 +1,1 @@
-Persona is a representation layer of an individual, he/she may have many personas with differing attributes.
+Persona is a representation layer of an individual, he/she may have many personas with differing attributes. Personas are largely conscripted by current Network Topology and Platforms operating on top of these, as such they rank low on the Agency Spectrum.
