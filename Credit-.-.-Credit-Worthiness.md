@@ -1,0 +1,1 @@
+Credit is the (inherent) ability of a person to borrow, and distinct from external attribution such as as Credit Worthiness. The latter is largely an externality of current and legacy Network Topologies which classify humans by means of surveillance (financial and otherwise). 
