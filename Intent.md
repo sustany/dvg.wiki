@@ -1,0 +1,1 @@
+Intent is the mental desire and will to act in a particular way, including wishing not to participate. Intent is a crucial element in determining if certain acts can be attributed to a natural person.
