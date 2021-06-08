@@ -1,1 +1,1 @@
-Ephemeral nature of "matter".
+ The entropy of an object is a measure of the amount of energy which is unavailable to do work. 
