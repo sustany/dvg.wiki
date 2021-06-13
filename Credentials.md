@@ -1,0 +1,1 @@
+Credential means a license or certificate of certification issued by this state.
