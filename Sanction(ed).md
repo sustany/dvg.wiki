@@ -1,0 +1,1 @@
+The term 'sanction' is used to describe tacit or explicit approval. Used in this sense, the term usually is used in assigning liability to a party who was not actively involved in wrongdoing but who did nothing to prevent it. 
