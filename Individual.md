@@ -1,0 +1,1 @@
+An individual is that which exists as a distinct entity. Individuality is the state or quality of being an individual; particularly of being a human being unique from other humans and possessing his/her own needs or goals, rights and responsibilities.
