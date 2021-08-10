@@ -1,1 +1,1 @@
-An avatar is a graphical representation of a user or the user's character or persona. It may take either a two-dimensional form as an icon in Internet forums and other online communities or a three-dimensional form, as in games or virtual worlds. 
+Avatars are a subset of data representing a [Persona](https://github.com/sustany/dvg/wiki/Persona) of a Users of a Platform. 
