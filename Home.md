@@ -1,4 +1,4 @@
-Engineers introducing the designation ****identity**** to describe objectives or operational aspects of technology, must establish a **functional definition of identity** before committing the concept to source code. As such the objective of this taxonomy project is to provide a peer-reviewed library as a reference for engineers in general, and software engineers aiming to facilitate legally relevant (commercial) activities. 
+Engineers introducing the designation ****identity**** to describe objectives or operational aspects of technology, must establish a **functional definition of the term identity** before committing the concept to source code. As such the objective of this taxonomy project is to provide a peer-reviewed library to serve as a reference for engineers in general, and software engineers aiming to facilitate legally relevant (commercial) activities in particular. 
 
 ***
 
