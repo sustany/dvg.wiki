@@ -1,1 +1,1 @@
-In the context of human beings, identity is the moment to moment experience of self.
+In the context of human beings, identity is the moment to moment experience of self, which is to say that current technology has limited access to human identity - baring the creation of new and revolutionary interface technologies (i.e. 'BrainGate').
