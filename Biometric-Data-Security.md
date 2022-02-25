@@ -1,0 +1,1 @@
+Increasingly regulation is protecting the use of biometric data.
