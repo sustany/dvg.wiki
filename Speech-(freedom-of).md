@@ -1,3 +1,3 @@
 Freedom of speech case law.
-Bernstein v. Department of Justice
+**Bernstein v. Department of Justice**
 Encryption, the process of coding and decoding computerized information, is the most critical technological solution to protecting privacy and keeping computer networks secure. Acknowledging this point, the court said "[t]he availability and use of secure encryption may offer an opportunity to reclaim some portion of the privacy we have lost. Government efforts to control encryption thus may well implicate not only the First Amendment rights of cryptographers intent on pushing the boundaries of their science, but also the constitutional rights of each of us as potential recipients of encryption's bounty."
