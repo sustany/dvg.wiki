@@ -1,0 +1,1 @@
+Credential means a license or certificate of certification issued by a country or state. Specific credential type require certain defined meta-data. 
