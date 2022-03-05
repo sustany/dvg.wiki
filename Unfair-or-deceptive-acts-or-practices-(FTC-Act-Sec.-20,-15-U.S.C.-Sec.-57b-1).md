@@ -1,0 +1,5 @@
+The Federal Trade Commission (FTC) can prosecute organizations that engage in “unfair or deceptive acts or practices” (FTC Act Sec. 20, 15 U.S.C. Sec. 57b-1).
+
+It’s a short step from there to the FTC looking at misleading “representations” made by leading tech and social media companies about the privacy of the consumer data it collects. Like for example, Facebook, and the very bold way it told users in its apps and privacy notices that it will not sell their data or that users could restrict access to data if they click on certain boxes.
+
+In fact, the opposite was the case and the FTC filed an eight-count complaint in 2012 against Facebook, which it agreed to settle. This complaint was followed by the more recent and more publicized FTC complaint — for some of the very same violations — in which Facebook agreed to a $5 billion settlement.
