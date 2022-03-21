@@ -1,0 +1,2 @@
+An asset is something of (monetary) value owned by an individual or organization. An asset can be physical property like a building or intangible property such as a patent. Assets are an important part of and differ in many areas of law.
+Under accounting principles, current assets are those which can be readily converted to cash, such as securities, accounts receivable, finished goods, and inventories. Fixed assets are those which are used to produce other goods and services, such as plants, machinery, buildings, land, and mineral resources
