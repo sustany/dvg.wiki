@@ -1,0 +1,1 @@
+Rules are man-made explicit or understood regulations or principles governing conduct within a particular activity or sphere, and are divorced from laws which exist regardless of human intervention - i.e. Newton's law of universal gravitation.
