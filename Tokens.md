@@ -1,0 +1,1 @@
+Tokens are standardized smart contracts of a public blockchain.
