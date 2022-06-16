@@ -1,0 +1,1 @@
+An **objective** something toward which individual assign resources (i.e. attention) to.
