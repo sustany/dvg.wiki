@@ -1,0 +1,1 @@
+A transaction is an event between two or more parties that involve the formation and performance of an obligation or contract. In the context of digitally observable and/or recorded activities, the transactional nature can frequently only be determined in cases where both address controllers (publicly) share this information.
