@@ -6,4 +6,4 @@ Despite disagreements among scholars of social sciences, philosophers, and psych
 
 ***
 
-**At the time of the last update of this document (10/05/2022), there are no technologies addressing **identity management**. Solutions using the latter description can readily be re-classified by the type and purpose of data collection: i.e. identification, including (for) access management and authentication, profiling, certification, credentialing, etc.**
+**At the time of the last update of this document (12/28/2022), there are no technologies addressing **identity management**. Solutions using the latter description can readily be re-classified by the type and purpose of data collection: i.e. identification, including (for) access management and authentication, profiling, certification, credentialing, etc.**
