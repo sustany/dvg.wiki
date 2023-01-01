@@ -1,0 +1,1 @@
+Property is any item that an individual or a business has legal title over.
