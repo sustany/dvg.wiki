@@ -1,0 +1,1 @@
+A currency is a system for standardized legal agreements ([money](https://github.com/sustany/dvg/wiki/Money)) under one unit of account.
