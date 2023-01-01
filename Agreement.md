@@ -1,0 +1,1 @@
+A voluntary, deliberate, and legally binding agreement between two or more competent parties. 
