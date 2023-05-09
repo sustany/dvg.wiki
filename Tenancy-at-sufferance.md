@@ -1,0 +1,1 @@
+A tenancy at sufferance is created when a tenant wrongfully holds over past the end of the durational period of the tenancy (for example, a tenant who stays past the experation of his or her lease). In this case, the landlord can hold over the tenant to a new tenancy, and collect rent for the period the tenant has held over.

@@ -1,0 +1,1 @@
+A common law property rule that states that no interest in land is good unless it must vest, if at all, not later than twenty-one years after some life in being at the creation of the interest.  Because the meaning of this rule is virtually impossible to decipher, many states have modified it, and some have abolished it altogether.

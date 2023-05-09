@@ -1,0 +1,1 @@
+A financial method or investment scheme that is created primarily to reduce or delay one's amount of taxable income.  Some tax shelters have been outlawed by statute or voided by courts, but others remain legal or even encouraged by law.

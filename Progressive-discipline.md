@@ -1,0 +1,1 @@
+A process for dealing with employee behavior and performance that involves higher and higher levels of discipline when an employee's performance fails to improve after the employer gives the employee notice. This typically including a verbal warning. After the initial warning, the employee typically is given at least one warning before termination.

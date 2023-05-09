@@ -1,0 +1,1 @@
+A type of defense that mitigates (but does not erase) the amount of liability or damages assigned to the defendant.

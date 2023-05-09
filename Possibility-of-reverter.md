@@ -1,0 +1,1 @@
+A future interest that the grantor keeps.  See Possibility of a Reverter.

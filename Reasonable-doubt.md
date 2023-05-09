@@ -1,0 +1,1 @@
+Sufficient doubt on the part of jurors for acquittal of a defendant based on a lack of evidence.

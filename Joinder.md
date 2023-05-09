@@ -1,0 +1,1 @@
+When the claims of parties in one lawsuit are joined.

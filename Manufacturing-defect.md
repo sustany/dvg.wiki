@@ -1,0 +1,1 @@
+In the law of products liability, a manufacturing defect is a defect in a product that was not intended. This kind of defect occurs when a product departs from its intended design and is more dangerous than consumers expect the product to be.

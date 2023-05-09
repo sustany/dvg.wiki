@@ -1,0 +1,1 @@
+Certain statutes require that after the jury has determined the amount of the plaintiff's actual damages, the court must award three times that amount. See, e.g. Cohen v. De La Cruz, 523 U.S. 213 (1998).

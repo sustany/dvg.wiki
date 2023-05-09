@@ -1,0 +1,1 @@
+A formal application in writing made to a court or other official body requesting judicial action of some character.

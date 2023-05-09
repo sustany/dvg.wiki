@@ -1,0 +1,1 @@
+SNAP-R is the online system that the Department of Commerce's Bureau of Industry and Security provides to the public.  Users can submit export license applications and commodity classification requests securely through this system.

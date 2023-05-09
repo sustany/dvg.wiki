@@ -1,0 +1,1 @@
+A license giving authority to a private citizen allowing the citizen to engage in reprisals against citizens or vessels of another nation. Exclusive power to grant letters of marque lies with Congress pursuant to Article I, § 8, clause 11 of the Constitution.

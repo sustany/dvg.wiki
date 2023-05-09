@@ -1,0 +1,1 @@
+Latin, "scattered" or "spread throughout."  The term is used synonymously with "here and there" to indicate that the materials cited or referenced can be found throughout the indicated source.  Passim has been replaced with the signal *see generally* in modern legal writing.

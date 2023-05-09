@@ -1,0 +1,3 @@
+Filing fee is a charge by a state or federal government agency for processing documents and requests. Filing fees help cover the cost of reviewing the documents, storing them, and discourage unnecessary paper filings. Many different agencies require a filing fee from civil courts and immigration agencies to the SEC. 
+
+

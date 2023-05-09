@@ -1,0 +1,1 @@
+Someone who lives after the occurrence of an event that entitles them to seek a distribution of property or income (e.g., a surviving spouse).

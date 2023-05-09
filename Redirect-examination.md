@@ -1,0 +1,1 @@
+A second direct examination of a witness which may be performed during a trial after cross-examination is complete.

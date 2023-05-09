@@ -1,0 +1,1 @@
+Property that is theoretically owed to someone by virtue of a legal right to sue.  The property involved is often money.  Thus, someone with a tort claim has a thing in action until either a court issues final judgment or the period for suing has expired.

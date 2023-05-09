@@ -1,0 +1,1 @@
+Refers to cars, trucks, ships, and airplanes. Compare with channels.

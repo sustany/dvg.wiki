@@ -1,0 +1,1 @@
+When a member of a non-minority group claims that someone (such as an employer) has discriminated against the person.

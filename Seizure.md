@@ -1,0 +1,1 @@
+Seizure occurs when the government or its agent removes property from an individual's possession as a result of unlawful activity or to satisfy a judgment entered by the court.

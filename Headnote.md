@@ -1,0 +1,3 @@
+Headnote, in a printed legal opinion, is the summary appearing above the decision that summarizes the key legal points of the case. The headnote is generally written by third party publishers. It must be noted that headnotes do not form a part of the judgment and are not binding precedents. 
+
+

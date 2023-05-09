@@ -1,0 +1,1 @@
+An adversary proceeding in court that weighs legal claims after a presentation of evidence.

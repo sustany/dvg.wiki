@@ -1,0 +1,1 @@
+French for *treasure found*. When a person finds valuables such as gold, silver, or diamonds that are hidden in the ground or some other private place and the owner of these is unknown. The finder can usually claim title to the goods against all individuals but the true owner.

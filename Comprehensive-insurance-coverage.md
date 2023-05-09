@@ -1,0 +1,3 @@
+Comprehensive insurance coverage is a type of auto insurance that covers most damages to the insured vehicle that do not occur in a collision. The covered damages usually include incidents like hail, theft, vandalism, tree branches falling, cracked windshields, etc. While states do not require comprehensive insurance, lenders usually require car loan owners to have comprehensive insurance because collision and liability insurance do not cover acts of God and other damages. 
+
+

@@ -1,0 +1,1 @@
+A life estate that is measured using the life of another.

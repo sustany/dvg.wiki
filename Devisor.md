@@ -1,0 +1,3 @@
+A devisor is a person who deeds physical property to someone in a will. So, if Britney gives Jessica a house and a car in a will, Britney would be the devisor of the house and car. 
+
+

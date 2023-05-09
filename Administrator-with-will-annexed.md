@@ -1,0 +1,3 @@
+Administrator with will annexed refers to a person appointed by a court to fill the role of an executor of a will when an executor is unspecified or unavailable. The administrator takes on all the legal responsibilities and powers of an executor in administering the will. 
+
+

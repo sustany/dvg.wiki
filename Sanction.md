@@ -1,0 +1,1 @@
+To punish. A punishment imposed on parties who disobey laws or court orders. *See e.g.* *Chambers v. Nasco*, Inc. 501 U.S. 32 (1991).

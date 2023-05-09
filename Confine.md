@@ -1,0 +1,6 @@
+Confine means to imprison or restrain someone, to keep them in a place, especially in a prison or jail, usually as punishment for committing a crime. 
+
+
+See: imprison.
+
+

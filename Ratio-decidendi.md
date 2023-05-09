@@ -1,0 +1,1 @@
+Latin, "rationale for the decision."  The term refers to a key factual point or chain of reasoning in a case that drives the final judgment.  When considering earlier cases as precedent, courts often ask parties to be very clear about how they interpret the main guiding principle or *ratio decidendi* of the earlier case.

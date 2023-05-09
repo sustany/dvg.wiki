@@ -1,0 +1,1 @@
+In dealing with water rights, the riparian doctrine states that water belongs to the person whose land borders a body of water. Riparian owners are permitted to make reasonable use of this water provided it does not unreasonably interfere with the reasonable use of this water by others with riparian rights.

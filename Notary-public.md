@@ -1,0 +1,1 @@
+A person authorized by state law to perform various tasks that require an objective third party.  Examples include taking an oath, certifying documents, and vouching for the authenticity of signatures.

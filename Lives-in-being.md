@@ -1,0 +1,1 @@
+Individuals who are alive at the time of a particular conveyance of real property.

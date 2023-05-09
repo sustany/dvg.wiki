@@ -1,0 +1,1 @@
+Any change or alteration.  For instance, judges may modify contract terms to remedy inequities instead of voiding the entire contract.

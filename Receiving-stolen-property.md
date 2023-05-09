@@ -1,0 +1,1 @@
+A crime that a person is guilty of when the person receives stolen property that is known to be stolen and the person has the intent to permanently deprive the owner of the property.

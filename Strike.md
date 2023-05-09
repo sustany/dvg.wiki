@@ -1,0 +1,6 @@
+Strike means an organized and intentional stoppage or slowdown of work by employees, intending to make the employer comply with the demands of the employees. For example, a strike may seek higher pay, better benefits, or safer working conditions.
+
+
+The word strike may also be used in civil procedure in the context of a motion to strike.
+
+

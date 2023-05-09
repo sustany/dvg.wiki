@@ -1,0 +1,6 @@
+A discharge is the extinguishment or release of a legal obligation or duty. For example, a discharge of the payment of a debt means you are no longer legally obligated to pay the debt. See bankruptcy.
+
+
+In the context of employment law, an employee discharge is when an employee is terminated from employment involuntarily.
+
+

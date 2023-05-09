@@ -1,0 +1,1 @@
+To bring a specific occurrence within a broad rule.  When a court subsumes a case, it decides that it fits within an established analytical framework.  From there, the court plugs each relevant fact of the case into the broad rule and obtains its holding.

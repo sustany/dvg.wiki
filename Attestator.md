@@ -1,0 +1,3 @@
+An attestator is a person who attests or verifies the authenticity of a document or signature by adding their own signature or stamp. Accordingly, such a document becomes attested, which means it has been acknowledged as an authentic document that can be used in a court or be held as binding on the parties involved.
+
+

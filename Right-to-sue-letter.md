@@ -1,0 +1,1 @@
+When a federal or state administrative agency grants to a certain party (the party to whom the letter is issued) the right to initiate a lawsuit within a stated period of time.

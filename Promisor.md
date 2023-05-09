@@ -1,0 +1,1 @@
+A person who makes a promise. Compare with promisee.

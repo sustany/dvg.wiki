@@ -1,0 +1,1 @@
+A type of lien that gives laborers a security interest in property until they have been paid for their work on that property.  Essentially, a mechanic's lien by another name.

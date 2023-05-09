@@ -1,0 +1,1 @@
+Under common law, uttering is when a person offers as genuine a forged instrument with the intent to defraud.

@@ -1,0 +1,1 @@
+When there exists a reasonable basis to believe that a crime is being or has already been committed.

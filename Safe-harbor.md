@@ -1,0 +1,1 @@
+A provision granting protection from liability or penalty if certain conditions are met.  A safe harbor provision may be included in statutes or regulations to give peace of mind to good-faith actors who might otherwise violate the law on technicalities beyond their reasonable control.

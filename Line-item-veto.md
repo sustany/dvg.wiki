@@ -1,0 +1,1 @@
+A veto power that allows the executive to cancel specific parts of a bill (usually spending provisions) while signing into law the rest of the bill.  While states give their governors a line-item veto, the Supreme Court has declared a federal line-item veto unconstitutional.  Clinton v. City of New York, 524 U.S. 417 (1998).

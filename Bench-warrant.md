@@ -1,0 +1,3 @@
+A bench warrant is a process or a legal document issued by the court itself or from the “bench” for the detainment or arrest of a person in a criminal or civil court proceeding, either in a case of contempt, especially when the criminal defendant is on bail or a witness under subpoena does not appear for trial, or where an indictment has been filed against the defendant. 
+
+

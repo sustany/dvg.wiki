@@ -1,0 +1,1 @@
+In the context of a power of appointment, the takers in default are the individuals who take if the power is not properly exercised. These individuals or class of individuals are usually named in the “takers in default clause.”

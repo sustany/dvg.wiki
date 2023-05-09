@@ -1,0 +1,1 @@
+A person to whom a promise is made. Compare with promisor.

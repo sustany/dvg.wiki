@@ -1,0 +1,1 @@
+Mayhem is a felony at common law which requires an intent to maim or do bodily harm accompanied by an act that either dismembered the victim or disabled the use of some part of the body that is useful for fighting.  Abolished in some states, in other states this is extended to include permanent disfigurement.

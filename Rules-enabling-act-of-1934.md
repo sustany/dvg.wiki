@@ -1,0 +1,1 @@
+An act passed by Congress in 1934 that gave the Supreme Court the power to make rules of procedure and evidence for federal courts as long as they did not “abridge, enlarge, or modify any substantive right.”

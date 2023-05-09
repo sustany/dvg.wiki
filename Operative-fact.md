@@ -1,0 +1,1 @@
+A fact that is directly relevant to deciding some question of law.  When a legal question is governed by fact-driven rules, operative facts may be thought of as variables that are plugged in to those rules so that the right answer can be obtained.

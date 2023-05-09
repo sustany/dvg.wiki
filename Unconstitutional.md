@@ -1,0 +1,1 @@
+Anything that transgresses, or is antithetical to, a constitution -- especially the United States Constitution.

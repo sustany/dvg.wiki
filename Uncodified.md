@@ -1,0 +1,1 @@
+Absent from legislative statutes and existing only by virtue of the common law.  Sometimes used in a wider sense to refer to principles that are entirely unwritten.

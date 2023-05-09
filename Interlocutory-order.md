@@ -1,0 +1,1 @@
+A temporary order issued during the course of litigation. Because of the non-final nature of such orders, appeals from them (interlocutory appeals) are rare. The collateral order doctrine sets forth rules for such appeals.

@@ -1,0 +1,1 @@
+A current account, savings account, or other type of bank account at a banking institution that allows account holders to deposit and withdraw money.  These are not considered to be accounts under the Uniform Commercial Code, Article 9.

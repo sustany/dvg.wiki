@@ -1,0 +1,3 @@
+Discretionary acts are not governed by regulations, but rather by persons in roles of authority who judge each specific case, which means an act (such as review by the court of a particular matter) is at the free choice or judgment of the court.
+
+

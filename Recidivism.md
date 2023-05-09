@@ -1,0 +1,1 @@
+Tendency to engage in repeated criminal behavior.  Usually refers to the condition of being convicted for a crime, serving the sentence, and then committing another crime that results in a new conviction and sentence.  High rates of recidivism in a jurisdiction may indicate that other jurisdictions have better correctional programs for persons convicted of a crime.

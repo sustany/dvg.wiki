@@ -1,0 +1,1 @@
+A Latin term meaning the "law of [the] place".  The principle that the law of the place giving rise to particular rights is the law that governs the rights of parties to a legal proceeding.

@@ -1,0 +1,1 @@
+A negative will is a will in which the testator attempts to disinherit a person by stating that desire directly, for example “I disinherit X.”  This method of disinheritence is not usually effective.

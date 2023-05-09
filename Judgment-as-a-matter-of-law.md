@@ -1,0 +1,1 @@
+A judgment entered during a jury trial, either before or after verdict.  The court may enter this judgment after finding that no reasonable jury could reach a different conclusion (i.e., whatever evidence exists for the opposite conclusion is legally insufficient).

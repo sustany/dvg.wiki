@@ -1,0 +1,1 @@
+A legal inference that must be made in light of certain facts.  Most presumptions are rebuttable, meaning that they are rejected if proven to be false or at least thrown into sufficient doubt by the evidence.  Other presumptions are conclusive, meaning that they must be accepted to be true without any opportunity for rebuttal.

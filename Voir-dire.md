@@ -1,0 +1,1 @@
+French for "to speak the truth." The process through which potential jurors from the venire are questioned by either the judge or a lawyer to determine their suitability for jury service. Also the preliminary questioning of witnesses (especially  experts) to determine their competence to testify. See, e.g. Peretz v. United States, 501 U.S. 923 (1991).

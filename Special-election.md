@@ -1,0 +1,1 @@
+An election that occurs at a time between general elections.  Special elections are frequently used to fill vacancies in public elected-offices or for a legislature to place a referendum before the public.

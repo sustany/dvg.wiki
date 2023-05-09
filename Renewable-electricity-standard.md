@@ -1,0 +1,1 @@
+A renewable electricity standard (RES) is a law requiring that a certain percentage of a state's or nation's electricity be generated from renewable energy sources.

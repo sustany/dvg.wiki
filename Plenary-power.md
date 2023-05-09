@@ -1,0 +1,1 @@
+Complete power over a particular area with no limitations. This term is often used to describe the Commerce Power of Congress. Under the Commerce Clause (Article I, Section 8, Clause 3) Congress is granted full power over interstate commerce. The Court has found that states are not able to pass laws affecting interstate commerce without the permission of Congress.

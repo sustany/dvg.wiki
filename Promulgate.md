@@ -1,0 +1,1 @@
+To declare or announce publically or to proclaim.  Especially with regard to laws or regulations, to put into force or effect.

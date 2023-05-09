@@ -1,0 +1,1 @@
+A mediator is a neutral third party that leads a mediation between parties in dispute.

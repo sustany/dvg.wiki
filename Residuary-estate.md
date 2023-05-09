@@ -1,0 +1,1 @@
+When a person dies and leaves their estate to various parties, the residuary estate is made up of the assets that remain after the specifically devised assets are taken out of the total estate.

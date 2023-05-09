@@ -1,0 +1,1 @@
+A crime in which the defendant's unlawful or negligent operation of a motor vehicle results in the death of another person.  Also called vehicular homicide.  The specific law of each jurisdiction can vary, but vehicular manslaughter is generally easier to prove than manslaughter because it requires an even less culpable mens rea.

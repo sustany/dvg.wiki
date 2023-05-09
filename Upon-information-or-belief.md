@@ -1,0 +1,1 @@
+Phrase often used in pleadings and affidavits under oath to qualify a statement or allegation so as to protect the speaker from perjury.

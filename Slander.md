@@ -1,0 +1,1 @@
+A false statement, usually made orally, which defames another person. Unlike libel, damages from slander are not presumed and must be proven by the party suing. See, e.g. TXO Production Corp. v. Alliance Resources, 509 U.S. 443 (1993).

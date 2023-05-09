@@ -1,0 +1,6 @@
+Listed refers to a security that is tradeable through an exchange, such as NASDAQ or the NYSE. 
+
+
+To be listed, companies must be a public company and satisfy the exchange’s listing requirements. Once listed, public investors may trade in that company’s securities on the exchange. 
+
+

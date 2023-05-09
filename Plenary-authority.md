@@ -1,0 +1,1 @@
+Power that is wide-ranging, broadly construed, and often limitless for all practical purposes.  When used with respect to public officials, the more popular term is plenary power.

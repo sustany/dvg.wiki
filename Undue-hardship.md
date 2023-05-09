@@ -1,0 +1,1 @@
+A degree of hardship in a proposed accommodation that is unreasonable or excessively costly for an employer to bear.

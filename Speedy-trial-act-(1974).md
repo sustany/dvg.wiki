@@ -1,0 +1,1 @@
+Codified at 18 U.S.C.A. § 3161 et seq., this act requires, among other things, a criminal defendant to be brought to trial within seventy days of either his or her indictment or first appearance in court.  Certain delays are, also, automatically excluded from the seventy-day period.

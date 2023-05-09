@@ -1,0 +1,6 @@
+Contraband refers to items that are illegal to trade, carry, produce, or otherwise have in one's possession. Contraband may be goods that are illegal to import or export and are attempted to be smuggled into a country, or items that are banned from a facility.
+
+
+Contraband items are subject to seizure by officials.
+
+

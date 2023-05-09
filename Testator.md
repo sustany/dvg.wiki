@@ -1,0 +1,1 @@
+Testator refers to a person who has died and has left a will.

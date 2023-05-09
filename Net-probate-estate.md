@@ -1,0 +1,1 @@
+The net probate estate is the entirety of a decedent's estate that goes through administration by the probate court.  It excludes will substitutes.

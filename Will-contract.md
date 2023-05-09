@@ -1,0 +1,1 @@
+Though transfers by will are normally donative, it is possible to use a will to form an obligatory, legally enforceable contract. A will contract is created when a promise is made and supported by consideration to leave property by will to the promisee or other third-party beneficiaries.

@@ -1,0 +1,1 @@
+A brief stop that is not intrusive.  In order to conduct such a stop, a police officer must have reasonable suspicion that a crime been committed.  This reasonable suspicion must be based on specific and articulable facts.

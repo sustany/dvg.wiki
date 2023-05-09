@@ -1,0 +1,1 @@
+The consideration paid for an insurance contract by someone seeking protection from predefined risks.  A premium payment may consist of one lump sum or, as is more common, periodic installments for the life of the contract.

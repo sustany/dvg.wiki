@@ -1,0 +1,1 @@
+**Price discrimination** refers to charging different customers different prices for the same good or service. The Sherman Antitrust Act, Clayton Antitrust Act, and Robinson-Patman Act outlaw price discrimination when the intent of that discrimination is to harm competitors.

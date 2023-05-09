@@ -1,0 +1,1 @@
+A power of appointment that the donee can exercise during his lifetime.  This can be contrasted with a testamentary power of appointment.

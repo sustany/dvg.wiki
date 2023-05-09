@@ -1,0 +1,1 @@
+Evidence that has some tendency to prove or disprove a particular disputed fact.

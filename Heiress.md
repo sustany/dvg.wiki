@@ -1,0 +1,3 @@
+Heiress is a female heir to a person having an estate of inheritance. It is often used to denote a woman who has received large amounts of wealth upon the death of a rich relative. 
+
+

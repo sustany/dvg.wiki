@@ -1,0 +1,1 @@
+The petitioner is the party who presents a petition to the court. On appeal, the petitioner is usually the party who lost in the lower court.  This can be either the plaintiff or defendant from the court below, as either of the parties can present the case to a higher court for further proceedings. See also respondent.

@@ -1,0 +1,1 @@
+Words and phrases that technically appear in statutes, but lack use or meaning because amendments or other statutes have diminished their effect.

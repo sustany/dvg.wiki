@@ -1,0 +1,1 @@
+In family law, this term refers to two parties (ie. two people) living together with the understanding that there is no legal marital relationship.

@@ -1,0 +1,1 @@
+Damages awarded for losses suffered in reasonable reliance on a promise.  Reliance damages are calculated by asking what it would take to restore the injured party to the economic position occupied before the party acted in reasonable reliance on the promise.  Reliance damages may be awarded after a breach of contract or by way of promissory estoppel.

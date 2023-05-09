@@ -1,0 +1,1 @@
+Under Article 2 of the Uniform Commercial Code, when dealing with the sale of goods, the perfect tender rule states that a buyer is permitted to reject goods shipped or delivered to it from a seller if the seller's tender of the goods is in some way not perfect.

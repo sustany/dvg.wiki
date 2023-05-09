@@ -1,0 +1,1 @@
+When police officers place an alleged criminal in a line with several other individuals in order to allow a witness or victim the opportunity to identify the alleged criminal.

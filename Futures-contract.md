@@ -1,0 +1,3 @@
+A futures contract is a contract between two parties for the purchase of a specified commodity at a predetermined future date and price. The Commodity Futures Trading Commission (CFTC) oversees futures contracts in the United States. Many commodities may be traded by a futures contract, such as grain, livestock, energy, and securities. Futures contracts can help to hedge against price movements.
+
+

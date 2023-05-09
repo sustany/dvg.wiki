@@ -1,0 +1,1 @@
+Solicitation is the inchoate offense of offering money to someone with the specific intent of inducing that person to commit a crime.

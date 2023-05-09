@@ -1,0 +1,1 @@
+A public auction held by a sheriff's office, usually to satisfy some unpaid debt or judgment.

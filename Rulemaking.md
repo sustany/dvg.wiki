@@ -1,0 +1,1 @@
+The process that administrative agencies use to create or promulgate regulations.

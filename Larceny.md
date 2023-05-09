@@ -1,0 +1,1 @@
+A crime at common law.  The illegal taking of the property of another with intent to deprive the owner thereof.

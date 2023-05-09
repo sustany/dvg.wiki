@@ -1,0 +1,3 @@
+A lessee is a person who takes temporary possession of a lessor’s property interest through a lease. If the property is real estate, the lessee is referred to as a tenant. 
+
+

@@ -1,0 +1,1 @@
+In property law, this refers to harm to a piece of property, such as the land falling into disrepair, caused by a tenant's neglect of the property. Examples of permissive neglect include the tenant not doing maintenance on the property, performing ordinary repairs, or paying taxes owed on the land.

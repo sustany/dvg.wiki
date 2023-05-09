@@ -1,0 +1,1 @@
+When a party makes a motion in a case, that party is called the *movant*. For example, if a plaintiff in a civil case moves for summary judgment, the plaintiff is the movant.

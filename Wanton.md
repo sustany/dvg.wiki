@@ -1,0 +1,1 @@
+An adjective used to describe behavior that is either particularly inhuman (as in cruel and wanton behavior), or behavior that is lewd or bawdy (in a sexual context).

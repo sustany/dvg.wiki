@@ -1,0 +1,1 @@
+A security interest that may be acquired in property by someone who provides storage services for that property.  The failure to pay for services as agreed may allow the lien holder to keep possession of the property involved.

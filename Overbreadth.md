@@ -1,0 +1,1 @@
+A term used in describing a statute or regulation indicating that the particular law reaches beyond the scope of the subject matter it was originally intended to cover, causing it to cover activity that it was not intended to cover.

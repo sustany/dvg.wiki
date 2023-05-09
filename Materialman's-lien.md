@@ -1,0 +1,1 @@
+A type of lien that gives a security interest in property to someone who supplies materials used during work performed on that property.  Essentially, a mechanic's lien by another name.

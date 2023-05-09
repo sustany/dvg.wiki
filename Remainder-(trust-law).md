@@ -1,0 +1,1 @@
+In trust law, a remainder interest is the part of the trust property that remains after the specific devises are given to the intended beneficiaries.

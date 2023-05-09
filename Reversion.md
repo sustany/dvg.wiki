@@ -1,0 +1,1 @@
+A future interest that the grantor keeps.  Follows fee tail estates, life estates, and terms of years.  Contrast with remainders.

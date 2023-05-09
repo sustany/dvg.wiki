@@ -1,0 +1,1 @@
+Timely.  Taking place within a reasonable or agreed amount of time.  The term is often used in contract provisions.

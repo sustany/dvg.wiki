@@ -1,0 +1,1 @@
+Process through which a secured party gives notice to the world its security interest.  Accomplished through filing or taking possession or control of collateral.

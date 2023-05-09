@@ -1,0 +1,1 @@
+Letter that a bank issues that authorizes the bearer to draw a certain amount of money from the bank, its branches, or other banks or agencies with which it is associated.  In the law of secured transactions, letters of credit are not accounts.

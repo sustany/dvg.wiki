@@ -1,0 +1,1 @@
+To vacate, annul, or void especially through judicial action.

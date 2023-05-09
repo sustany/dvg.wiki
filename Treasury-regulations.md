@@ -1,0 +1,1 @@
+Regulations that interpret the Internal Revenue Code are compiled under Title 26 of the Code of Federal Regulations. These regulations are generally issued by the United States Department of the Treasury.

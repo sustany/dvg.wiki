@@ -1,0 +1,1 @@
+The month in which a futures contract matures and becomes deliverable.

@@ -1,0 +1,1 @@
+A self-declared trust is a situation in which an individual who has both legal and equitable ownership declares that she now owns the legal title for the benefit of another individual.

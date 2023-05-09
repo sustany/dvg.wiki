@@ -1,0 +1,1 @@
+(1.) The area in front of or next to the bench that is removed from the witness stand and the jury box.  Judges will often call attorneys to speak confidentially with the judge privately so that the jury cannot hear what is discussed.  (2.) To take part in such a discussion (as in *to sidebar with* another party).

@@ -1,0 +1,4 @@
+Definition
+----------
+
+See Naked Option.

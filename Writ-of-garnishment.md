@@ -1,0 +1,1 @@
+An order of the court. The court orders the seizure or attachment of a defendant's property (or that of a judgment debtor) that is in the possession or control of a third party.  The person or corporation in possession of the property of the defendant or judgment debtor is called a garnishee.

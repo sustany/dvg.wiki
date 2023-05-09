@@ -1,0 +1,1 @@
+When a patient is incapable of giving consent by reason of mental illness, a licensed mental health hospital may request permission to administer psychiatric medication over the patient's objection. In some states, the patient must pose a danger to self or others to justify treatment over objection.

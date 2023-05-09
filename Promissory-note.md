@@ -1,0 +1,1 @@
+An unconditional promise to pay a certain amount of money to a named party or the holder of the note, or to deposit that money as such persons direct.  A promissory note must be in writing and signed by the maker of the promise.

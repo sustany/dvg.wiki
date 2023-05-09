@@ -1,0 +1,1 @@
+Loosely, something that is not readily apparent.  Nonobviousness is one of the requirements for obtaining a patent.  A supposed invention is usually obvious if someone of ordinary skill in a relevant field could easily make the invention based on prior art.  *See* 35 U.S.C. § 103(a).

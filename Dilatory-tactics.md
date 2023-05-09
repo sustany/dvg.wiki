@@ -1,0 +1,6 @@
+Dilatory tactics are when a party to a lawsuit abuses the rules of procedure in order to delay the progress of legal proceedings.
+
+
+For example, a party to a lawsuit will delay the legal process by filing a motion, which the court will need to stop the lawsuit to review. If a party is determined to be using dilatory tactics, the party may be put in contempt of court.
+
+

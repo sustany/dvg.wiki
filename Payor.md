@@ -1,0 +1,3 @@
+Payor is used interchangeably with “payer”.  The person making the payment, satisfying the claim, or settling a financial obligation.  For example, the person writing a check is the payor, or an employer paying their worker is the payor.
+
+

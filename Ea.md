@@ -1,0 +1,3 @@
+EA is an abbreviation for Enrolled Agent. An EA is a tax professional authorized by the Department of the Treasury to represent individual taxpayers before the Internal Revenue Service. The duty of an EA includes preparing tax returns for individuals, corporations and any other entity that is required by law to report taxable income. 
+
+

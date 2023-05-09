@@ -1,0 +1,1 @@
+A promise to do or refrain from doing something in exchange for something else.  An offer must be stated and delivered in a way that would lead a reasonable person to expect a binding contract to arise from its acceptance.

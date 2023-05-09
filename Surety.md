@@ -1,0 +1,1 @@
+Someone who assumes direct liability for another's obligation.  Financial creditors may require the debtor to find a surety, who then signs the loan agreement along with the debtor.  Although similar to a guarantor, a financial surety's liability arises as soon as the agreement is closed.

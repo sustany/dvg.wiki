@@ -1,0 +1,1 @@
+The trust beneficiary is the party for whose benefit the trustee holds the title to the trust property.

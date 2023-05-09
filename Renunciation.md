@@ -1,0 +1,1 @@
+When a person who is a party to the planning of a crime makes a timely repudiation and takes steps considered sufficient for neutralizing any assistance or other material that the person provided before the crime is actually committed.

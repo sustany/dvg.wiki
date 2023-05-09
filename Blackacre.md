@@ -1,0 +1,3 @@
+Blackacre refers to a fictional plot of land which is often used in examples when teaching or explaining property law concepts. In examples where more than one plot of land is necessary, Blackacre is often paired with fellow fictional plot of land Whiteacre. 
+
+

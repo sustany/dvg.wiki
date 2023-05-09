@@ -1,0 +1,1 @@
+A writ permitting or directing someone to take some action.  Frequently, the term refers to a writ from a judge, permitting law enforcement personnel to take some action, such as make an arrest, search a location, or seize some piece of property. *See* Search Warrant, Fourth Amendment.

@@ -1,0 +1,1 @@
+Trust intent is the settlor’s intent to make a trust. It is a requirement of an express trust along with trust property, a trustee and definite beneficiaries.

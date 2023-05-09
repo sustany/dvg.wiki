@@ -1,0 +1,1 @@
+In health care, a system that collects all medical fees for a pool of people and pays their doctors from a single government source.  The pool of people may be relatively small (e.g., only persons over 65 years of age), or universal (every person in a given jurisdiction).

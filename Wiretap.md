@@ -1,0 +1,1 @@
+One of several possible means to acquire the contents of a communication by means of an electronic device.

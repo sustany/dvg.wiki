@@ -1,0 +1,1 @@
+A usually periodic payment made for the use or occupancy of property.

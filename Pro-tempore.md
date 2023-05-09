@@ -1,0 +1,1 @@
+Also *pro tem*. Latin word meaning *for the time being*.

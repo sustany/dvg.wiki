@@ -1,0 +1,1 @@
+Name such as "Roe" or "Doe" that is used in place of the actual name of a plaintiff in a civil case to protect anonymity.

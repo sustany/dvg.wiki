@@ -1,0 +1,1 @@
+A Latin term meaning "pending the suit" or "pending [the] litigation underway".

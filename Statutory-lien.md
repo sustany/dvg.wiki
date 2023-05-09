@@ -1,0 +1,1 @@
+Name for a category of liens that stem from statutes and do not depend on the common law or specific contractual provisions for their existence.  Nevertheless, many statutory liens are codifications of liens that existed under the common law.  In this sense, common law decisions may continue to inform judicial decisions regarding statutory liens.

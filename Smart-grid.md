@@ -1,0 +1,1 @@
+Smart Grid refers to a range of energy policies designed to reduce peak energy load.

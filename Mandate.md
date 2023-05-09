@@ -1,0 +1,1 @@
+In appellate cases, the document by which the court of appeals formally notifies the district court of its decision and by which jurisdiction for any necessary additional proceedings is conferred upon the district court.

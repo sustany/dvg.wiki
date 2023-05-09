@@ -1,0 +1,1 @@
+A determination in a judicial proceeding of facts or issues brought before it in accordance with jurisdictional authorities.

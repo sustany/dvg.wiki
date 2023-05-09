@@ -1,0 +1,1 @@
+A petition that asks an appellate court to grant a writ of certiorari.  This type of petition usually argues that a lower court has incorrectly decided an important question of law, and that the mistake should be fixed to prevent confusion in similar cases.

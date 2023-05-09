@@ -1,0 +1,6 @@
+An allegation is defined as a claim of fact not yet proven to be true. In a lawsuit, a party puts forth their allegations in a complaint, indictment or affirmative defense, and then uses evidence at trial to attempt to prove their truth. 
+
+
+See also: allege
+
+

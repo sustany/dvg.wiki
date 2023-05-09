@@ -1,0 +1,1 @@
+Goods or software used for the purpose of securing a purchase-money obligation that a debtor incurs to buy goods.

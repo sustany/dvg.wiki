@@ -1,0 +1,3 @@
+Conformed copy is an exact copy of a document filed with a clerk with an official stamp. The clerk may make notes on the copy of original signature dates and any items that could not be transferred to the copy such as signatures. Often individuals will request a conformed copy for records when filing a document, and a conformed copy can usually be admitted into evidence if the original is unavailable.
+
+

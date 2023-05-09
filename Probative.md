@@ -1,0 +1,1 @@
+Tending to prove or establish proof.

@@ -1,0 +1,1 @@
+A right or an interest in property "vests" when it is secured.  This means that the beneficiary of the right or property interest is certain to receive a specific amount, either now or in the future.

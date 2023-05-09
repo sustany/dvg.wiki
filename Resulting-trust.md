@@ -1,0 +1,1 @@
+A resulting trust is an equitable reversion that arises by operation of law whenever a person has created an express intentional trust, but the express trust fails or does not completely dispose of the trust property. When the trust fails or does not completely dispose of the trust property, the undisposed property goes back to the settlor in a resulting trust.

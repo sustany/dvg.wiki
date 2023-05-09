@@ -1,0 +1,1 @@
+A fact that must be accepted for a claim or defense to prevail.  For instance, a jury must accept the ultimate fact that X caused Y's death to convict X of a homicide offense.  An ultimate fact is usually inferred from a number of supporting evidentiary facts.

@@ -1,0 +1,1 @@
+When an individual contemplates, for any length of time, undertaking an activity and then subsequently takes the action.

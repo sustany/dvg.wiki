@@ -1,0 +1,3 @@
+Balance due is the amount owed on a previous statement for which payment has been required but not been made. It is usually manifested as the amount of a debt still owed on an account or the principal outstanding on a promissory note. Balance due generally does not contain interest that has not accrued.
+
+

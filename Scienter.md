@@ -1,0 +1,1 @@
+Intent or knowledge of wrongdoing.  When a person has knowledge of the wrongness of an act or event prior to committing it.

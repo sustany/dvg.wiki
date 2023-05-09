@@ -1,0 +1,1 @@
+A contractual remedy in which the court orders a party to actually perform its promise as closely as possible, because monetary damages are somehow inadequate to fix the harm.  Most commonly ordered in cases involving real property and rare chattels.

@@ -1,0 +1,1 @@
+Under the Federal Rules of Evidence, a present sense impression is defined as a statement that describes an event while it was occurring or immediately thereafter. A statement that qualifies as a present sense impression is admissible as an exception to the hearsay rule.

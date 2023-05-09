@@ -1,0 +1,1 @@
+A ruling by a judge in favor of one party even though the jury found in favor of the opposing party. see, e.g. Hazen Paper v. Biggins, 507 US 604 (1993).

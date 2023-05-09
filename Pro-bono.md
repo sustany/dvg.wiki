@@ -1,0 +1,1 @@
+From the Latin term *pro bon publico*, which literally means for the public good. Pro Bono refers to legal service provided voluntarily by law firms, law schools and attorneys without monetary compensation.

@@ -1,0 +1,1 @@
+Revocation of a will by instrument means that a will is made invalid by the valid execution of a new will that contains a clause that expressly revokes the former will.

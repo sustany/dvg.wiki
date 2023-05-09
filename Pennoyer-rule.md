@@ -1,0 +1,1 @@
+A rule that prevents courts from issuing personal judgments against defendants over whom they have no personal jurisdiction.  The name comes from a landmark case of the U.S. Supreme Court: Pennoyer v. Neff, 95 U.S. 714 (1878).

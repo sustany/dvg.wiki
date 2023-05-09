@@ -1,0 +1,1 @@
+A contract provision that keeps the remaining portions of the contract in force should a court declare one or more of its provisions unconstitutional, void, or unenforceable.

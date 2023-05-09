@@ -1,0 +1,1 @@
+A general term referring to the highest court in a state court system.  The term may be used informally even if the official name of the court contains different words.

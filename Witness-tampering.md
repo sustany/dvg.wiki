@@ -1,0 +1,1 @@
+The act of obstructing justice by improperly interacting with a witness before or after trial.  Examples include influencing, threatening, harassing, or physically harming the witness.

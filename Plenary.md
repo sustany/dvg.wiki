@@ -1,0 +1,1 @@
+Full, absolute, and unqualified.  Thus, someone with plenary authority over a project has absolute power over that project.  Similarly, a plenary session is a meeting called by group leaders with the intention of having the full group in attendance.

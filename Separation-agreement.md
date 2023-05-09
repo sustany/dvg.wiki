@@ -1,0 +1,1 @@
+Voluntary agreement between spouses, made during divorce proceedings or formal separation, that may govern issues such as property division, alimony, maintenance, child support, and child custody.

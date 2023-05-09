@@ -1,0 +1,3 @@
+Statements about the law that come directly from a legislature, a court, or another body with official capacity to issue or clarify rules for its jurisdiction.  Primary authority is always mandatory in disputes where it governs.
+
+See Secondary authority (contrast).

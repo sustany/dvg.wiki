@@ -1,0 +1,1 @@
+A needs-based welfare program provided by the U.S. government to the elderly, blind, or disabled.  See 42 U.S.C. §§ 1381 *et seq.*

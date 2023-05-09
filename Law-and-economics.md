@@ -1,0 +1,1 @@
+A school of thought advocating economic analysis of the law.  Examples include comparing the costs and benefits of alternative legal rules, searching for economic efficiency for individuals or society as a whole, and promoting new ideas such as efficient breach.

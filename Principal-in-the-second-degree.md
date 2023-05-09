@@ -1,0 +1,1 @@
+A person that is present at the scene of a crime and aids, abets, or encourages the commission of the crime with the required criminal intent.

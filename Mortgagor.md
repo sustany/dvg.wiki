@@ -1,0 +1,1 @@
+When you get a mortgage from a lender, you are a *mortgagor*. The lender is a mortgagee. *See* Secured Transactions.

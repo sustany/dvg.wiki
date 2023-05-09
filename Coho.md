@@ -1,0 +1,3 @@
+Coho is a slang term for cohousing which is a type of housing scheme where people have their own homes or units but share common areas and property of some form. Coho is also a species of salmon, a few types of which are endangered and protected species. 
+
+

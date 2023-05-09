@@ -1,0 +1,13 @@
+Various types of editing help are available:
+
+
+* General editing mechanics
+	+ Help with starting a new article
+* Law-specific editing and linking
+	+ Linking to legal resources in Wex
+	+ Categorizing in Wex
+* Editorial policy for Wex
+	+ Help:Style
+	+ American law perspective
+	+ Some sample articles for Wex
+		- Abuse of discretion, a sample dictionary article

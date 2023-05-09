@@ -1,0 +1,1 @@
+A crime at common law. The unlawful taking of property from the person of another through the use of threat or force.

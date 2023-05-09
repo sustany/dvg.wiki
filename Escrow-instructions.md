@@ -1,0 +1,3 @@
+The escrow instructions define the events and conditions that must take place and the manner in which the escrow agent shall deliver or release to the beneficiary of the escrow the assets, documents, and/or money held in escrow. The escrow instructions are commonly contemplated by the escrow agreement.
+
+

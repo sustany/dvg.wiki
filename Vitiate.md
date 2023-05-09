@@ -1,0 +1,1 @@
+The act of impairing or voiding the effect of something else.  Thus, a statute that vitiates a contract has the effect of voiding at least one of the contract's provisions.

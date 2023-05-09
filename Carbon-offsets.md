@@ -1,0 +1,1 @@
+In cap-and-trade programs, carbon offsets are activities such as planting trees or carbon capture that legally offset the amount of carbon that a polluting entity has emitted.

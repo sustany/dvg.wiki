@@ -1,0 +1,3 @@
+*See:* tenancy in common.
+
+

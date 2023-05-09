@@ -1,0 +1,1 @@
+A statute that essentially codifies the common law claim of wrongful death, but modifies any rules that legislators deems arcane or unjust.  For instance, modern wrongful death statutes permit the decedent's executor or administrator to bring the lawsuit, and not just the decedent's survivors.

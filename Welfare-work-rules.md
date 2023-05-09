@@ -1,0 +1,1 @@
+Rules requiring people receiving welfare benefits to move towards employment in order to get their benefits. Recipients who fail to do so often face sanctions including the loss of benefits for a period of months.

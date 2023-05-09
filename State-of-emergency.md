@@ -1,0 +1,1 @@
+A government declaration stating that because of some crisis, the normal workings of political and social life are suspended in the given jurisdiction.  A state of emergency may alter government operations, order specific action by individuals, and suspend regular civil rights.

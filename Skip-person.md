@@ -1,0 +1,3 @@
+A skip person refers to a family member that someone gifts or bequests assets to, that is two or more generations younger than them. This term arose when, prior to the generation-skipping transfer tax, wealthy individuals passed their wealth to grandchildren and other family members who were not exposed to the estate tax. The generation-skipping transfer tax destroyed this loophole in 1976. 
+
+

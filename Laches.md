@@ -1,0 +1,1 @@
+A doctrine in equity that those who delay too long in asserting an equitable right will not be entitled to bring an action.

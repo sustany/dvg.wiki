@@ -1,0 +1,3 @@
+Donee is a person who receives a gift from another person or legal entity. Donee also refers to a person that is given the power of appointment.
+
+

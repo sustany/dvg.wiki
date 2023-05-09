@@ -1,0 +1,1 @@
+A formalization in a document of the terms of a relationship between an attorney and a client.

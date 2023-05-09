@@ -1,0 +1,1 @@
+An appointed or elected official who decides legal disputes in court.

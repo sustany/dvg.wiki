@@ -1,0 +1,1 @@
+An individual who is in possession of a negotiable instrument, document of title, or certificated security that is either payable to the person in possession (ie. payable to bearer) or indorsed in blank.

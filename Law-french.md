@@ -1,0 +1,1 @@
+An altered form of the Norman French language, arising in England after the Norman conquest of 1066.  It became the main language of the English legal system and remained in heavy use for several centuries - until its gradual replacement by Law Latin and English.

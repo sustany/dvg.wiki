@@ -1,0 +1,1 @@
+A federal law providing for extended criminal penalties and a civil cause of action for acts performed as part of an ongoing criminal organization.

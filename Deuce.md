@@ -1,0 +1,3 @@
+Deuce is a slang term used for a drunk driving violation. The term originated in California. It was a standard answer given by drunk drivers as to how many beers they had consumed. For more information on the legal ramifications of drunk driving, see driving under the influence here. 
+
+

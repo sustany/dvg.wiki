@@ -1,0 +1,1 @@
+In a mortgage transaction, the *mortgagee* is the party that lends the mortgagor money. *See* Secured Transactions.

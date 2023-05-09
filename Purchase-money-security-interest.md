@@ -1,0 +1,1 @@
+Also known as a PMSI.  When a security interest applies to goods that are purchase-money collateral.

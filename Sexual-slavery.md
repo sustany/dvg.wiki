@@ -1,0 +1,1 @@
+Sexual slavery refers to the systematic enslavement of an ethnic group for sexual purposes. When perpetrated as part of a systematic attack against a civilian population, sexual slavery is a crime against humanity triable at the International Criminal Court. If perpetrated in associated with an armed conflict, it is also punishable as a war crime.

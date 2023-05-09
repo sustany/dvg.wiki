@@ -1,0 +1,1 @@
+Arrangement by which a person pays for legal services potentially needed in the future.  Businesses sometimes create prepaid legal service plans as a benefit to their employees.

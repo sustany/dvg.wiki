@@ -1,0 +1,1 @@
+A signal indicating that the cited source contains helpful background material.  In this way, a reader searching for an overview of the general topic under discussion can know a good place to look.

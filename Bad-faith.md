@@ -1,0 +1,3 @@
+Bad faith refers to dishonesty or fraud in a transaction. Depending on the exact setting, bad faith may mean a dishonest belief or purpose, untrustworthy performance of duties, neglect of fair dealing standards, or a fraudulent intent. It is often related to a breach of the obligation inherent in all contracts to deal with the other parties in good faith and with fair dealing.
+
+

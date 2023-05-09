@@ -1,0 +1,1 @@
+In the context of a power of appointment, the objects of the power are the class of persons the power-holder (the donee) selects among.

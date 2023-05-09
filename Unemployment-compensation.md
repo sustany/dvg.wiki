@@ -1,0 +1,14 @@
+Unemployment Compensation law: an overview
+------------------------------------------
+
+Unemployment insurance provides workers, whose jobs have been terminated through no fault of their own, monetary payments for a given period of time or until they find a new job. Unemployment payments are intended to provide an unemployed worker time to find a new job equivalent to the one lost without financial distress. Without employment compensation, many workers would be forced to take jobs for which they were overqualified or end up on welfare. Unemployment compensation is also justified by sustaining consumer spending during periods of economic adjustment.
+
+ In the United States, unemployment insurance is based on a dual program of federal and state statutes. The program was established by the federal Social Security Act in 1935. Much of the federal program is implemented through the Federal Unemployment Tax Act. Each state administers a separate unemployment insurance program, which must be approved by the Secretary of Labor, based on federal standards. The state programs are applicable to areas normally regulated by laws of the U.S, but there are special federal rules for nonprofit organizations and governmental entities. A combination of federal and state law determine which employees are eligible for compensation, the amount they receive, and the period of time benefits are paid.
+
+To support the unemployment compensation systems, a combination of federal and state taxes are levied upon employers. States base employer contributions on the amount of wages the employer has paid, the amount the employer havs contributed to the unemployment fund, and the amount that the discharged employees have been compensated from the fund. Any state tax imposed on employers (and certain credits on that tax) may be credited against the federal tax.
+
+The proceeds from the unemployment taxes are deposited in an Unemployment Trust Fund (the Fund). Each state has a separate account in the Fund to which deposits are made. Within the fund are separate accounts for state administrative costs and extended unemployment compensation. During economic recessions, the federal government has provided emergency assistance to allow states to extend the time for which individuals can receive benefits. This is accomplished through a temporary law authorizing the transfer of money to a state from its Extended Unemployment Account. The ability of a state to tap into this emergency system is usually dependent on the employment rate reaching a designated percentage within the state or the nation.
+
+Some states provide additional unemployment benefits to workers who are disabled. Financing for the California disability compensation program, for example, comes from a tax on employees.
+
+The Railroad Unemployment Insurance Act provides unemployment compensation for workers in the railroad industry who lose their jobs.

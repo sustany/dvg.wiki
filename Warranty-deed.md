@@ -1,0 +1,1 @@
+A type of deed where a grantor guarantees that the grantor holds clear title to a parcel of real estate and has a right to sell it to the grantee.

@@ -1,0 +1,3 @@
+Evidentiary is something that has the characteristics of an evidence and qualifies as evidence. Similarly, evidentiary hearing is a hearing in which only the evidence is recorded by the court. 
+
+

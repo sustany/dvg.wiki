@@ -1,0 +1,1 @@
+In criminal law, indicates the intention, without justification or excuse, to commit an act that is unlawful.

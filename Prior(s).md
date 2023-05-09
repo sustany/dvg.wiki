@@ -1,0 +1,3 @@
+“Prior(s)” is a slang term often used in the law enforcement community to refer to an individual’s previous criminal record, generally including convictions and arrests. Prior convictions may result in harsher penalties under various state and federal sentencing guidelines. 
+
+

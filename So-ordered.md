@@ -1,0 +1,1 @@
+A term used in case law and written at the end of a case or order of a court indicating or emphasizing that the preceding case or order is in fact ordered by the court.

@@ -1,0 +1,1 @@
+The Lacey Act (1900), codified at 16 USC 3371 and 18 USC 42, prohibits the transport across state lines of endangered species or species that have been banned as injurious to local ecosystems.

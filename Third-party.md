@@ -1,0 +1,1 @@
+A person who is not a principal party.  Often refers to someone who is not party to a dispute or agreement.

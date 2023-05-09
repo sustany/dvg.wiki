@@ -1,0 +1,1 @@
+The No Further Inquiry Rule applies to cases of self-dealing by a trustee. It makes all self-dealing transactions entered into by the trustee per se voidable by the beneficiaries, requiring no proof that such transactions were unreasonable or harmful. The trustee must act for the sole benefit of the beneficiaries.

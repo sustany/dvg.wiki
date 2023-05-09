@@ -1,0 +1,1 @@
+A specific devise is a specific piece of property given to a specific person in a will. It is often contrasted with a general devise.

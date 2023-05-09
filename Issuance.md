@@ -1,0 +1,3 @@
+An issuance is an offering of new securities. An issuance is also referred to as a primary offering. It can be done as a public offering, e.g. an initial public offering (IPO), or as a private placement. The issuer receives the proceeds of the offering, as opposed to a secondary offering. 
+
+

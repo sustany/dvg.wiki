@@ -1,0 +1,1 @@
+Also known as the Credit CARD Act.  Federal legislation that ends some deceptive practices used by credit card companies.  Some of these practices result in consumers being trapped in expensive debt.

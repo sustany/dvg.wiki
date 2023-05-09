@@ -1,0 +1,1 @@
+Merely gives possession to the property rather than right or title to hold the property.  Contrast with freehold estate.

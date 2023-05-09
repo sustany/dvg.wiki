@@ -1,0 +1,10 @@
+The [LII] is grateful for the support of the following sponsors and friends:
+----------------------------------------------------------------------------
+
+![CAUCE](/sites/www.law.cornell.edu/files/users/u1004/cauceLogo_300x250.jpg)CAUCE North America was formed in March 2007 from a merger between the very first CAUCE, CAUCE US, and CAUCE Canada, combining the strengths of the two sibling CAUCE organizations. CAUCE NA, as an all-volunteer consumer advocacy organization, has moved beyond its original mission of encouraging the creation and adoption of anti-spam laws to a broader stance of defending the interests of the average Internet user. CAUCE NA is led by a combined Board with a cumulative century of experience in the field of Internet advocacy. 
+
+![MAAWG](/sites/www.law.cornell.edu/files/users/u1004/MAAWG_Badge300x250_2-1.jpg)MAAWG is where the messaging industry comes together to work against spam, viruses, denial-of-service attacks and other online exploitation. Representing more than one billion mailboxes from some of the largest network operators worldwide, it is the only organization addressing messaging abuse holistically by systematically engaging all aspects of the problem, including technology, industry collaboration and public policy.
+
+![Constant Contact](/sites/www.law.cornell.edu/files/users/u1004/ctctLogo300x250.jpg)Constant Contact®, Inc. helps small businesses, associations, and nonprofits connect with their customers, clients, and members. Launched in 1998, Constant Contact champions the needs of small organizations and provides them with an easy and affordable way to build successful, lasting customer relationships.
+
+![Word to the Wise](/sites/www.law.cornell.edu/files/users/u1004/WTTW_InboxProj_logo.jpg)Word to the Wise's business is email — how to use it, deliver it, manage it. For over five years Word to the Wise has provided the software to allow ISPs and ESPs to manage incoming complaints and the services to help ESPs and marketers to deliver wanted email. Word to the Wise is privately owned, with principal offices in Palo Alto, CA.

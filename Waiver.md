@@ -1,0 +1,1 @@
+Intentionally or voluntarily giving up one's recognized right.

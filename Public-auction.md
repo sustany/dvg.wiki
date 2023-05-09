@@ -1,0 +1,1 @@
+An auction held on the government's behalf to sell either government-owned property, or private property that was seized pursuant to a writ of execution or similar type of order.

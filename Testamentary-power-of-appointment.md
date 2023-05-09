@@ -1,0 +1,1 @@
+A power of appointment that the donee can only exercise by will.  This can be contrasted with a presently exercisable power of appointment.

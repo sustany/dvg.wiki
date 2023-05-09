@@ -1,0 +1,1 @@
+Court ordered lien placed against a property when the owner fails to pay a debt.

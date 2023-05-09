@@ -1,0 +1,1 @@
+A pretrial identification procedure, where a witness is shown only the suspect and asked if that person was the perpetrator.  Has been criticized as subject to error.  Contrast with pretrial lineup

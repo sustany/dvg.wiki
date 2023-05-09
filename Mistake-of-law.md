@@ -1,0 +1,1 @@
+Mistake about the legal effect of a factual situation.  Pointing to a mistake of law almost never works as a criminal defense; one exception is when a criminal defendant relies on a misstatement of the law in a statute, judicial opinion, or official statement from an executive officer.

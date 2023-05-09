@@ -1,0 +1,1 @@
+A latin term meaning third-party standing.  See standing.

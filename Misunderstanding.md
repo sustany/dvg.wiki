@@ -1,0 +1,1 @@
+Under contract law, a misunderstanding is an objective ambiguity where two parties to a contract are subjectively thinking of two different things. This can be used by a party to a contract as a defense against the formation of a contract.

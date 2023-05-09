@@ -1,0 +1,1 @@
+A reserved power of appointment is when the owner of the appointive assets gives the appointive assets away, but reserves to herself a power of appointment.

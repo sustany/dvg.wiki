@@ -1,0 +1,1 @@
+The Prudent Investor Rule says that a trustee must act prudently when investing the trust property. The Prudent Investor Rule has changed over time to reflect the Modern Portfolio Theory.

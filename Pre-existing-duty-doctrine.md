@@ -1,0 +1,1 @@
+A principle under contract law that states that if a party to a contract is under a pre-existing duty to perform, then no consideration is given for any modification of the contract and the modification is therefore voidable.

@@ -1,0 +1,3 @@
+Sum certain is a clear amount agreed upon in a contract. A sum certain can be a purchase price or an amount for a loan. The main characteristic of a sum certain is the amount is absolutely clear without any room for different interpretations. A sum certain is to be contrasted with a price that is based on a changing base like stock value or market based interest rates. 
+
+

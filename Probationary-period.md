@@ -1,0 +1,1 @@
+In some jobs (ie. public sector or union positions), refers to the period of time that an individual must work before that person will acquire full rights.

@@ -1,0 +1,1 @@
+Courts may appoint guardians to care for people who cannot properly take care of themselves, due to age or legal incompetence.  These protected people are the *wards* of their guardians.

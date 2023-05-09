@@ -1,0 +1,1 @@
+A term describing behavior that constitutes a tort.  Thus, tortious behavior is any behavior (other than breach of contract) that may be sued upon as a civil wrong.

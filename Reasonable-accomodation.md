@@ -1,0 +1,1 @@
+Describes a situation where employers are required to make adjustments or allowances on behalf of disabled workers so as to enable them to perform work. These can include leave of absence, job modification, or work aid.

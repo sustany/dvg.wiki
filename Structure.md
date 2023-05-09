@@ -1,0 +1,6 @@
+In a non-legal context, a structure is an artificial construction built over a piece of land, like a shed, a house, or a building. 
+
+
+In a legal context, structure refers to the deliberate organization of legal elements, such as corporate governance or business structure. 
+
+

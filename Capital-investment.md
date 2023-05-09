@@ -1,0 +1,3 @@
+Capital investments can refer to a business’s acquisition of a capital asset or a type of loan by a financial institution in a business. In the latter, a financial institution, commonly a venture capital group, loans a business money in exchange for a promise of repayment or a share of the profits. 
+
+

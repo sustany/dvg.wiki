@@ -1,0 +1,1 @@
+A testamentary trust is a trust that is created in a will.  It begins upon the death of the testator.

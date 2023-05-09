@@ -1,0 +1,1 @@
+An ending of employment (such as a layoff) that is not a voluntary resignation.

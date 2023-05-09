@@ -1,0 +1,1 @@
+A *tortfeasor* is one who commits a tort.

@@ -1,0 +1,1 @@
+Killing another person without deliberation, premeditation, or malice aforethought.  Committed while in the heat of passion, or else, as a result of some kind of adequate provocation.

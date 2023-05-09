@@ -1,0 +1,1 @@
+A political unit with a defined territory, corporate status, and usually some powers of autonomous government.  Examples include cities, towns, and villages.

@@ -1,0 +1,3 @@
+A treatise (sometimes termed learned treatise) is an extensive and exhaustive encyclopedia-like book on a specific subject, usually a legal topic; a thorough analysis of a field of law, detailing its principles and rules, and illustrating those principles and rules through examples.
+
+

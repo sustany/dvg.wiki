@@ -1,0 +1,1 @@
+Abbreviation, negligent infliction of emotional distress.

@@ -1,0 +1,1 @@
+An innately immoral act, regardless of whether it is forbidden by law. Examples include adultery, theft, and murder. See, e.g. United States v. Bajakajian, 524 U.S. 321 (1998).

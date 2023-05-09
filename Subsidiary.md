@@ -1,0 +1,1 @@
+An entity (e.g., a corporation) in which another entity has a controlling share.

@@ -1,0 +1,1 @@
+Federal statute requiring employers to give notice to workers when plants close and there are mass layoffs.

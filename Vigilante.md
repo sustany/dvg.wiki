@@ -1,0 +1,1 @@
+Someone who personally claims to enforce law and order, but lacks legal authority to do so.  Vigilantes operate by using actual or threatened force, and are distinguished from people who simply watch out for criminal behavior and report it to the police.  Vigilantes are often motivated by a desire to avenge a perceived harm or injustice.

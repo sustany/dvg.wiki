@@ -1,0 +1,1 @@
+A lease for a fixed period of time. For a tenancy for years lease, no notice is needed for termination, the lessee knows the termination date from the outset of the lease.

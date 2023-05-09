@@ -1,0 +1,3 @@
+A fiduciary, derived from the Latin term for “trust”, is a person owing a fiduciary duty to another. When someone has a fiduciary duty to someone else, the person with the duty must act in a way that will benefit someone else financially. Owing a fiduciary duty to a party creates a fiduciary relationship. 
+
+

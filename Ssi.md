@@ -1,0 +1,1 @@
+Abbreviation, Supplemental Security Income.

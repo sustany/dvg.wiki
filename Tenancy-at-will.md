@@ -1,0 +1,1 @@
+A tenancy at will is a tenancy without a predetermined duration for the tenancy. Either party can terminate this tenancy at any time.

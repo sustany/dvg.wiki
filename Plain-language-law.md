@@ -1,0 +1,1 @@
+A type of law that requires consumer contracts to be written in nontechnical, easily understood language.  Such contracts may include residential leases, loan agreements, software licenses, and insurance contracts.

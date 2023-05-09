@@ -1,0 +1,1 @@
+Under the Federal Rules of Evidence, confidential communications between two married spouses are privileged. This privilege may be waived by the consent of both spouses.

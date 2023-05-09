@@ -1,0 +1,1 @@
+Though the Bill of Rights originally only applied to the federal government, through this legal doctrine, portions of the Bill of Rights are applied to the states through the Due Process Clause of the Fourteenth Amendment.

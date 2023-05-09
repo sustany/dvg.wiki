@@ -1,0 +1,3 @@
+A public defender is a lawyer who represents indigent criminal defendants. Public defenders are staff attorneys of the legislatively created public defender service. They are appointed by the court to represent defendants and are paid by the county, state or federal government.
+
+

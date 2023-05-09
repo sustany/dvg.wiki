@@ -1,0 +1,1 @@
+Under this doctrine, the prohibition on double jeopardy does not prevent dual prosecution when the prosecutions are each by separate sovereigns.  Thus, a criminal defendant can be prosecuted by a state court and then by a federal court (or the other way around).  A criminal defendant may be tried by two separate state courts.

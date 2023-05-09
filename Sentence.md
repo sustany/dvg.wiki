@@ -1,0 +1,1 @@
+The judgment that a court formally pronounces after finding a criminal defendant guilty.  "Sentence" refers to the term of imprisonment or probation imposed on a convicted defendant for criminal wrongdoing.

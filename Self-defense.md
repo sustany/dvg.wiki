@@ -1,0 +1,1 @@
+The use of force to protect oneself from an attempted injury by another.  If justified, self-defense is a defense to a number of crimes and torts involving force, including murder, assault and battery.

@@ -1,0 +1,1 @@
+Standard of review used at the appellate level to review a trial court's decision, where the court asks whether there exists substantial evidence to support the findings of the court below.

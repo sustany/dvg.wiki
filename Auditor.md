@@ -1,0 +1,3 @@
+An auditor is one who conducts an audit. Specifically, an auditor is a person or firm (usually an accountant or accounting firm) that conducts a formal examination and verification of an individual’s or organization’s records and accounts, finances, or compliance with a set of standards.
+
+

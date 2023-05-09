@@ -1,0 +1,1 @@
+A federal code governing the conduct and trial procedures for U.S. military personnel.  *See* 10 U.S.C. Ch. 47.

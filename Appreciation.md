@@ -1,0 +1,6 @@
+Appreciation is an increase in an asset’s value, usually due to inflation or other external economic factors (the opposite of depreciation). 
+
+
+In more common parlance, appreciation may also be recognition or understanding of the value or significance of a person or thing. 
+
+

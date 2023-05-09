@@ -1,0 +1,1 @@
+A right that the Due Process Clauses of the state and federal constitutions confer on an individual.

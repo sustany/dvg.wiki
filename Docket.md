@@ -1,0 +1,6 @@
+A docket is a brief list of all proceedings, filings, and possibly deadlines in a case.  A judge's docket is the official docket kept for a case by the court. A docket fee is a price charged by a court for placing a case on its docket or calendar.
+
+
+See also: court docket
+
+

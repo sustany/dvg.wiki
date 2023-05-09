@@ -1,0 +1,1 @@
+A general intangible in which an account debtor's main obligation is to pay money.  Loosely, a non-physical asset that is not easily assessed but manifests itself as an income stream for a given commercial entity.  *See* UCC § 9-102(a)(61).

@@ -1,0 +1,1 @@
+A phrase that can refer to any situation that seems grossly unjust to the observer.  Judges often use this phrase as a test to determine which situations are so unjust or wrong that the court must intervene.  If some event shocks the conscience of the court, the court will look for some remedy to fix the problem.  See, e.g., excessive verdict.

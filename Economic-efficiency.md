@@ -1,0 +1,3 @@
+Economic efficiency refers to a state in which the allocation of resources yields the greatest net benefit (i.e., the most efficient result). Legislators and judges often consider economic efficiency when formulating rules and deciding who should bear more of the costs in a given dispute. 
+
+

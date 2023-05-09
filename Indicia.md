@@ -1,0 +1,3 @@
+Indicia (in-**dish**-eeh-yah) is a Latin term meaning “signs,” or “to point out.” For example, certain evidence or documents may indicate that something is probable. The term “indicia” is used, for instance, in the terms "indicia of title" and "indicia of partnership."
+
+

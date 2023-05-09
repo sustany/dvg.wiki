@@ -1,0 +1,1 @@
+An estate that has a natural duration that may be cut short once a particular event or condition happens that allows the grantor to take the property back. The particular event is part of the grantor's future interest rather than part of the estate that it ends.

@@ -1,0 +1,3 @@
+House counsel (also known as in-house counsel; inside counsel; corporate counsel) is an attorney who is employed by a company and handles its in-house legal affairs. House counsel represents the entity in a particular case or legal proceeding and receives a full-time salary from the company. 
+
+

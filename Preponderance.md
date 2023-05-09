@@ -1,0 +1,1 @@
+Preponderance refers to the evidentiary standard necessary for a victory in a civil case.  Proving a proposition by the preponderance of the evidence requires demonstrating that the proposition is more likely true than not true.

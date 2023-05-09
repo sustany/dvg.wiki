@@ -1,0 +1,1 @@
+Under the law, a **person** can sue and be sued, can own property, and can enter into contracts. The term "person" includes both natural person and legal person.

@@ -1,0 +1,1 @@
+A Latin term meaning "above".  A word often used in legal writing to refer the reader to a portion that comes in earlier part of the document, case, or book.  The opposite of infra.

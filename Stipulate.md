@@ -1,0 +1,1 @@
+When two opposing parties in a case enter into a voluntary agreement on some factual or legal point.  Because the point is no longer in dispute, neither side has to introduce evidence to prove it.

@@ -1,0 +1,1 @@
+A class of individuals to whom Congress or a state legislature has given legal protection against discrimination or retaliation.

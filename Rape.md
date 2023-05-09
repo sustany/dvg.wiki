@@ -1,0 +1,1 @@
+A crime at common law defined as unlawful sexual intercourse with someone without their consent and by means of fear, force or coercion.

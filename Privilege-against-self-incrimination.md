@@ -1,0 +1,1 @@
+A privilege guaranteed by the Fifth Amendment to the Constitution.  It bans a a witness from being compelled to give testimony that is self-incriminating.

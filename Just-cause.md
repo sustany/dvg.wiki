@@ -1,0 +1,1 @@
+In employment law refers to a situation where a good reason to act exists.

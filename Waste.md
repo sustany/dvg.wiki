@@ -1,0 +1,1 @@
+When a person (ie. a tenant or a life tenant) who is merely in possession of property, abuses, destroys, or permanently changes the property.

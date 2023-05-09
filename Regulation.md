@@ -1,0 +1,1 @@
+A Regulation is an official rule. In the Government, certain administrative agencies have a narrow authority to control conduct, within their areas of responsibility. These agencies have been delegated legislative power to create and apply the rules, or "regulations". Derived from "regulate".

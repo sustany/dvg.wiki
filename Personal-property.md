@@ -1,0 +1,1 @@
+Any movable thing or intangible item of value that is capable of being owned by a person and not recognized as real property.  Synonymous with chattel.

@@ -1,0 +1,1 @@
+Professional legal services available to persons or organizations who are not able to afford these services.

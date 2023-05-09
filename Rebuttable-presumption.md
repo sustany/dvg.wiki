@@ -1,0 +1,1 @@
+A particular rule of law that may be inferred from the existence of a given set of facts and that is conclusive absent contrary evidence.

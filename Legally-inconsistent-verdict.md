@@ -1,0 +1,1 @@
+A verdict that is defective because of contradictory conclusions.  Thus, the jury might find the same element to exist and not to exist - or the defendant might be acquitted of one crime, but convicted of a second crime that depends on the commission of the first.

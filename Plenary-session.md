@@ -1,0 +1,1 @@
+A meeting called by group leaders with the intention of having the full group in attendance.  Thus, a legislative plenary session is one attended by all legislators, and not just certain committee members.

@@ -1,0 +1,1 @@
+A type of relief that awards money as compensation for some injury.  Unlike the amount asked for in a money demand, the amount of money damages is not immediately obvious from the facts of the case, and must be assessed by the trier of fact.

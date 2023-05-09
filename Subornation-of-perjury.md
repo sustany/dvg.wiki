@@ -1,0 +1,1 @@
+At common law, this was a separate offense from perjury. It consisted of procuring or somehow inducing another person to commit perjury.

@@ -1,0 +1,1 @@
+In a discrimination case, this when a court orders an employer to rehire an employee as a remedy.

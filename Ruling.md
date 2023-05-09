@@ -1,0 +1,3 @@
+A ruling is a court’s decision on a matter presented in a lawsuit. A ruling could refer to a judgment, which can be final or non-final. A ruling could also refer to a court’s decision on a party’s motion or application for a writ. 
+
+

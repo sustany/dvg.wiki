@@ -1,0 +1,1 @@
+At common law, a landlord's right to take personal property left behind by a former tenant and sell it to cover unpaid debts owed under the lease.  This common law right no longer exists in most U.S. states, but may be replaced by statutes designed to have similar effect.
