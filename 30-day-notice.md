@@ -34,4 +34,3 @@ Other States that permit Landlords to provide less than a 30-day notice - depend
 * North Carolina (N.C. Gen. Stat. § 42-14)
 
 
-[Last updated in February of 2022 by the Wex Definitions Team]
