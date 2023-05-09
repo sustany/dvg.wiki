@@ -1,1 +1,0 @@
-GDPR, CCPA - https://www.cassidy.senate.gov/imo/media/doc/DELETE%20Act.pdf
