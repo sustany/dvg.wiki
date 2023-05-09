@@ -1,4 +1,4 @@
-Engineers introducing designations such as ****identity**** as well as other terms to describe objectives or operational aspects of technology, must establish a **functional definition of the term before committing the concept to computer code. As such the objective of this taxonomy project is to provide a peer-reviewed library to serve as a reference for engineers in general, and software engineers aiming to facilitate legally relevant (commercial) activities in particular. 
+Engineers introducing designations such as ****identity**** as well as other terms to describe objectives or operational aspects of technology, must establish a **functional definition** of the term before committing the concept to computer code. As such the objective of this taxonomy project is to provide a peer-reviewed library to serve as a reference for engineers in general, and software engineers aiming to facilitate legally relevant (commercial) activities in particular. 
 
 ***
 
@@ -6,4 +6,4 @@ RE: Identity - Despite disagreements among scholars of social sciences, philosop
 
 ***
 
-**At the time of the last update of this document (04/10/2023), there are no technologies addressing **identity management**. Solutions using the latter description can readily be re-classified by the type and purpose of data collection: i.e. identification, including (for) access management and authentication, profiling, certification, credentialing, etc.**
+**At the time of the last update of this document (05/1/92023), there are no technologies addressing **identity management**. Solutions using the latter description can readily be re-classified by the type and purpose of data collection: i.e. identification, including (for) access management and authentication, profiling, certification, credentialing, etc.**
