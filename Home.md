@@ -6,4 +6,4 @@ RE: Identity (our original starting point) - Despite disagreements among scholar
 
 ***
 
-**At the time of the last update of this document (06/18/2023), there are no technologies addressing **identity management**. Solutions using the latter description can readily be re-classified by the type and purpose of data collection: i.e. identification, including (for) access management and authentication, profiling, certification, credentialing, etc.**
+**At the time of the last update of this document (02/06/2024), there are no technologies addressing **identity management**. Solutions using the latter description can readily be re-classified by the type and purpose of data collection: i.e. identification, including (for) access management and authentication, profiling, certification, credentialing, etc.**
