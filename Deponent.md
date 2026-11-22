@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A deponent is the individual whose deposition, or sworn, out-of-court testimony, is taken during the discovery process. The deponent can either be a party to the case, a witness who will later testify at trial, or anyone with knowledge of facts relating to the case. 
 
 

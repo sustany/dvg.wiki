@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Standard Oil Co. of New Jersey v. United States* (1911) is a U.S. Supreme Court case holding that Standard Oil Company, a major oil conglomerate in the early 20th century, violated the Sherman Antitrust Act through anticompetitive actions, i.e. forming a monopoly, and ordered that the company be geographically split.  Find the full opinion here.
 
 

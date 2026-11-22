@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Implied covenant of good faith and fair dealing (often simplified to good faith) is a rule used by most courts in the United States that requires every party in a contract to implement the agreement as intended, not using means to undercut the purpose of the transaction. The rule applies in the performance of a contract, not to the negotiation of the contract, and the rule applies to generally any contract automatically without being stated in the agreement. 
 
 

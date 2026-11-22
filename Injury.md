@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An injury is a harm suffered by a person due to some act or omission done by another person, and can generally give rise to a civil tort claim or a criminal prosecution.    
 
 

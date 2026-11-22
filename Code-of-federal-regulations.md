@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Code of Federal Regulations (CFR) is the codification of the federal government's rules and regulations published in the Federal Register. The official version is published annually by the Office of the Federal Register and the Government Publishing Office. The informal version is updated daily online. The CFR encompasses the wide breadth of federal rules and regulations published by the federal government’s agencies and executive departments. It differs from the Federal Register because, unlike the Federal Register, the CFR contains merely the final and effective rules of Federal agencies and any related official interpretations of the rules. It does not contain preambles, proposed rules, notices, or general policy statements found in the Federal Register.
 
 

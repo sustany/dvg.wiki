@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A judgment entered during a jury trial, either before or after verdict.  The court may enter this judgment after finding that no reasonable jury could reach a different conclusion (i.e., whatever evidence exists for the opposite conclusion is legally insufficient).

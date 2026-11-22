@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A homestead is a house, outbuildings and adjoining land owned by a person or a family and used as a residence.  A homestead declaration is a form filed with the county recorder's office that records a person's homestead exemption; which is a legal provision that prevents creditors from being paid off from a debtor's homestead, and also includes a homestead‘s exemption from property taxes and the death of the homeowner's spouse. 
 
 

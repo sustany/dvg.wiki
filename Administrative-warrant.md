@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An administrative warrant is a warrant obtained from a judge by an administrative body to search for violations of administrative rules and regulations. While similar to a criminal warrant, an administrative warrant requires a lower standard of probable cause to be granted. Administrative warrants are governed by 49 USC §32707. 
 
 

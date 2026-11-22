@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Federal Trade Commission (FTC) is an independent federal agency created in 1914 by the FTC Act which enforces many of the nation's consumer protection and anti-monopoly laws. It is composed of five Commissioners appointed by the President and confirmed by the Senate. Each Commissioner serves a seven-year term. The Commission may not have more than three Commissioners belonging to the same political party. The FTC has a Bureau of Competition, a Bureau of Consumer Protection and a Bureau of Economics, and several other offices that support the activities performed by the FTC.
 
 

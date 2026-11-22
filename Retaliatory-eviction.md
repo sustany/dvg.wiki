@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A retaliatory eviction is an eviction of a tenant by a landlord that is motivated, in whole or in part, by the tenant's exercise of a legal right, such as complaining in good faith to the health department, using a tenant remedy such as rent withholding, or organizing tenants in response to rental conditions.
 
 

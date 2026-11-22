@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Reynolds v. Sims* is a 1964 Supreme Court case holding that the Equal Protection Clause of the Fourteenth Amendment requires seats in a state legislature to be apportioned so that one vote equals one person residing in each state legislative district. Find the full text here.
 
 

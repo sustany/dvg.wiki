@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A verdict that is defective because of contradictory conclusions.  Thus, the jury might find the same element to exist and not to exist - or the defendant might be acquitted of one crime, but convicted of a second crime that depends on the commission of the first.

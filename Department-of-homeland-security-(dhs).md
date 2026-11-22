@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The United States Department of Homeland Security (DHS) is an American federal executive cabinet-level department that handles public security-related matters, including counter-terrorism, border security, cybersecurity, immigration and customs, and disaster prevention, preparedness, and management. The DHS is headed by the Secretary of Homeland Security and headquartered in Washington D.C.
 
 

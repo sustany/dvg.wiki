@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A commodity classification request is when a company exporting goods internationally from the United States asks the Bureau of Industry and Security (BIS) to determine their products’ Export Control Classification Number (ECCN) under the Commerce Control List. BIS is responsible for implementing and enforcing the Export Administration Regulations (EAR), which regulate the export and re-export of many commercial items that also have a military or proliferation application.  
 
 

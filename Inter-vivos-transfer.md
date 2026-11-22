@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An inter vivos transfer is a transfer of property made during a person's lifetime.  It can be contrasted with a testamentary transfer, which is a transfer made in a will after death.  A revocable trust is considered an inter vivos transfer even though the benefit of the trust is not enjoyed by the beneficiary until after the death of the donor because legal title is transfered at the time the trust is created.

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Turncoat witness is a witness whom the litigating party calls to provide favorable testimony but during the trial they become a hostile witness.  
 
 

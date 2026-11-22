@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A motion asking the court to issue summary judgment on at least one claim.  If the motion is granted, a decision is made on the claims involved without holding a trial.  Typically, the motion must show that no genuine issue of material fact exists, and that the opposing party loses on that claim even if all its allegations are accepted as true.  See, e.g., Federal Rule of Civil Procedure 56.

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A cosigner is someone who signs a loan with another person (borrower) and agrees to pay the loan if the borrower is not able to repay it. In other words, a cosigner accepts an equal responsibility for repaying the loan. 
 
 

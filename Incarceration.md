@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Incarceration is the detention of a person, often in a correctional or psychiatric facility. Incarceration is often used in reference to criminal sentences imposed by a court of law. Statutes such as the United States Code (U.S.C.) and individual state criminal codes define the parameters of incarceration, such as the maximum and minimum sentences that can be imposed for particular crimes.
 
 

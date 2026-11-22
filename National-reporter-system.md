@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The National Reporter System (NRS) refers to the popular collection of reporters published by West Publishing for state and federal decisions. Reporters contain the opinions and decisions of courts within their purview. The reporters are organized by level and location of the courts. Larger reporters are separated into multiple series. The federal reporters are divided mostly by levels of the court with Supreme Court cases in the Supreme Court Reporter, Appellate Court cases in the Federal Reporter, and District Court cases in the Federal Supplement. There are a few special courts for particular topics: Federal Rules Decisions, Bankruptcy Reporter, and Federal Appendix. 
 
 

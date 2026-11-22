@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 No-fault divorce is the most common modern type of marriage dissolution. Traditional fault divorce required a person filing for divorce to prove some wrongdoing by their spouse that breached the marriage contract – cruelty, adultery, and desertion are common examples of grounds for a fault divorce. In contrast, no-fault divorces do not require any showing of wrongdoing. Rather, the filing spouse simply claims as grounds for the divorce that the couple cannot get along and the marriage has factually broken down. Depending on the state, the terminology used may be incompatibility, irreconcilable differences between the spouses, or irreparable breakdown of the marriage. All states now recognize no-fault divorce, and many have adopted pure no-fault divorce in which fault divorces are no longer recognized.
 
 

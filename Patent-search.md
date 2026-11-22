@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 As a patent holder has the exclusive right to make, use, sell or import the invention, a new patent application would not be granted if the application contains the specifics resembles a granted patent. Therefore, a new patent applicant would usually conduct a patent research before filing the patent application to the U.S. Patent and Trademark Office (USPTO). Although this is not mandatory, as the USPTO would conduct the most comprehensive search in reviewing the application.
 
 

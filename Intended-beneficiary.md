@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An intended beneficiary refers to a third party who is designated to benefit from a contract between two other parties. This means that the two contracting parties intended to benefit the third-party beneficiary, and the creation of such a relationship was intended from the outset of the contract.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A pawn is a pledge of personal property to a pawnbroker as collateral for a loan. If the borrower repays the loan within a specified amount of time, the borrower may redeem the item, but if the borrower does not repay the loan within a specified amount of time, the pawnbroker has a right to sell the goods deposited to them. Generally, pawnbrokers only accept items whose value significantly exceeds that of the loan so they can not only cover the cost of the loan if the borrower defaults, but also turn a profit.   
 
   

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The tax rate on real estate, used to calculate property tax.  Millage is one of the three primary factors in determining property tax levies, the others being fair market value and assessment ratio.  Millage is applied and calculated in terms of mills per dollar.  One mill equals a tenth of a cent, or one-thousandth of a dollar.  To calculate property tax, divide the millage by 1,000 and multiply it by the property’s assessed taxable value.  A rate of 255.6 mills means a tax of 25.56 cents or .2556 dollars is to be charged per dollar of assessed value (assessed value is the product of fair market value and assessment ratio).
 
 

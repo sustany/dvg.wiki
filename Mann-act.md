@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Mann Act (also known as the White-Slave Traffic Act of 1910) is a federal law that criminalizes the transportation of “any woman or girl for the purpose of prostitution or debauchery, or for any other immoral purpose.”
 
 

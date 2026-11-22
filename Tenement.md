@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Tenement most often is used to refer to property involved in an easement. The property benefiting from the easement is called the dominant tenement, and the property granting the easement is called the servient tenement. 
 
 

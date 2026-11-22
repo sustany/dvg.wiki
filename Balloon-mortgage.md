@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A balloon mortgage is a mortgage where the payments are not large enough to pay off the entire mortgage during its amortization period. Thus, the borrower must make an extra-large payment at the end of the amortization period to fully pay off the loan. Under 24 C.F.R. §  81.2, a balloon mortgage’s final payment must be at least 5 percent more than the periodic payments. For example, a balloon mortgage on a home might have a $500 month normal mortgage payment, and require a final payment of $2,000.
 
 

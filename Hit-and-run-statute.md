@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A hit and run statute is a law that requires motorists who get in an accident to stay at the scene of the accident and identify themselves to the other motorists or to the police, regardless of who is responsible, regardless of the severity of the accident. The “accident” includes collisions with vehicles, property, and persons. According to New York Vehicle and Traffic Law (VAT 600), if the motorist has a collision, they should:
 
 

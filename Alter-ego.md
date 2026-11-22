@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Alter ego is a legal doctrine whereby the court finds that a corporation lacks a separate identity from an individual or corporate shareholder. The court applies this rule to ignore the corporate status of a group of stockholders, officers, and directors of a corporation with respect to their limited liability. Finding alter ego gives the court cause to pierce the corporate veil and hold individual shareholders personally liable for debts of the corporation. 
 
 

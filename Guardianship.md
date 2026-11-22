@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Guardianship refers to the legal role given to an individual to manage the personal activities (guardian of the person) or resources of another person (guardian of the estate) who cannot properly do so on their own. Guardianship often is used to give responsibilities of managing a child’s welfare to an individual besides their parents in situations where a proper parent is not available. Some adults may end up under a guardianship (also called conservatorship for adults) when a court determines they have a disability that prevents them from exercising judgment or if the person becomes overly reckless or harmful to their welfare. For more information on conservatorship, click here. 
 
 

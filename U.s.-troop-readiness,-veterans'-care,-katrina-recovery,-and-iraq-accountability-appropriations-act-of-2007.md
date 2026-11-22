@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The U.S. Troop Readiness, Veterans' Care, Katrina Recovery, and Iraq Accountability Appropriations Act of 2007 was an enormous, emergency omnibus bill costing approximately 120 billion that provided key appropriations for the wars in Iraq and Afghanistan and many other items including:
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A breach of contract occurs whenever a party who entered a contract fails to perform their promised obligations. Due to the frequency of breaches of contract, a robust body of law has grown to resolve the ensuing disputes. 
 
 

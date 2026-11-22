@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An attorney’s duty of confidentiality is an ethical duty that a lawyer owes to their clients, both in the continuing process of the lawyer-client relationship, and afterward. It means, unlike the attorney-client privilege, the duty of confidentiality is in effect at all times, not just in the face of legal demands (e.g., by a court) for client information. According to this duty, lawyers must not affirmatively disclose information about a client’s representation. This representation refers to information that a client shares in confidence with a lawyer, and the information is privileged because of the attorney-client trust. But there are exceptions to this duty when the client gives informed consent, the information is in the impliedly authorized category according to Rule 1.6 of professional conduct of the ABA, or the information is “generally known.” 
 
 

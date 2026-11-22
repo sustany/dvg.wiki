@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Adjusted Gross Income (AGI) is defined as the gross income earned by an individual minus several adjustments made to that income, such as trade and business deductions. Gross income is the income earned by an individual, including the wage, dividends, capital gains, business income, retirement distributions but can also include other types of income. In order to find the AGI, adjustments are made to the income including for instance student loan interests, alimony payments or retirement savings.
 
 

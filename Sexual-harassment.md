@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Sexual harassment is a form of sex discrimination that occurs under Title VII of the Civil Rights Act of 1964. 
 
 

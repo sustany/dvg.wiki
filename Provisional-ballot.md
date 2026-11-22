@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A paper ballot that is used by a voter when there is an issue establishing their voting eligibility, and which is only counted  after the issue is resolved and the voter is deemed eligible to vote by election officials.
 
 

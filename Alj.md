@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An Administrative Law Judge (ALJ) is an independent hearing examiner who presides at an administrative hearing. The ALJ serves as both the judge and the jury in an administrative hearing. An ALJ has the power to administer oaths, receive evidence, take testimony, and make initial findings of fact or law. An ALJ’s findings are subject to review and modification by agency heads. 
 
 

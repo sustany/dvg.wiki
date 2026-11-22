@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *McCulloch v. Maryland (1819)* is the U.S. Supreme Court case that defined the scope of the federal legislative power and the federal government’s relationship with state governmental authority. 
 
 

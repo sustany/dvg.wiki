@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A district court, in the United States federal judicial system, refers to one of the 94 trial courts throughout the nation that determine facts and apply legal principles to both civil and criminal cases. At least one district court sits in each state, including in the United States’ four territories. Additionally, each district includes a bankruptcy unit. District court judges are appointed to the bench for life terms by the President of the United States and are subject to confirmation by the U.S. Senate.
 
 

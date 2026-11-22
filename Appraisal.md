@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An appraisal is the process by which the value of an item or property is determined. This is necessary in a variety of contexts. One common instance is in the purchase, sale or refinancing of homes or other real estate. Appraisals are also required by insurance providers, both to gain coverage over property and when a policy holder makes a claim after property has been lost or damaged. Appraisals can also occur in optional settings, where one simply wants to know the value of something they possess.
 
 

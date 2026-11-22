@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Accounts payable is short-term debt that a company owes to its suppliers for products received before a payment is made. Accounts payable may be abbreviated to “AP” or “A/P.” Accounts payable may also refer to a business department of a company responsible for organizing payments on such accounts to suppliers. 
 
 

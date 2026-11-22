@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Fruit of the poisonous trees is a doctrine that extends the exclusionary rule to make evidence inadmissible in court if it was derived from evidence that was illegally obtained. As the metaphor suggests, if the evidential "tree" is tainted, so is its "fruit." The doctrine was established in 1920 by the decision in Silverthorne Lumber Co. v. United States, and the phrase "fruit of the poisonous tree" was coined by Justice Frankfurter in his 1939 opinion in Nardone v. United States. The rule typically bars even testimonial evidence resulting from excludable evidence, such as a confession.
 
 

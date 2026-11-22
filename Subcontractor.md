@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A subcontractor is a person or entity that has been awarded by the general contractor the performance of part of the work or services of an existing contract entered between the general contractor and the (original) contracting party. Furthermore, the subcontractor may award to another subcontractor part of the work contracted with the general contractor. In this case, the subcontractor would be subcontracting with another subcontractor.
 
 

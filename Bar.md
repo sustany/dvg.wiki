@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The bar refers to the collective of all lawyers qualified to practice in a given court or jurisdiction. Every state has its own set of requirements for admitting a person into their jurisdiction’s bar. In general, a person must satisfy a state’s admissions requirements such as earning a Juris Doctor degree, passing a professional responsibility examination, passing the bar examination, and having their character and fitness evaluated. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A credit report is a detailed written account of a consumer’s credit history, as prepared by a credit bureau – using financial information collected from creditors. This information includes a consumer’s identifying information (current and previous addresses, Social Security number, and employment history) as well as their history of loans, credit cards, bills, accounts, payments, bankruptcies, and credit searches.  
 
 

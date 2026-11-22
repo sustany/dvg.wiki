@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The formal requirement of the performance of a marriage ceremony and the professional class that may marry a couple. Who may perform such a ceremony varies depending on the particular laws of the state.  For example, in one state, a mayor, magistrate, county clerk, city clerk, judge, or justice may perform the solemnization.  In another state, a notary public may perform the solemnization.

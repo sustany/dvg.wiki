@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A patent claim defines the boundaries of an invention, and therefore lays down what the patent does and does not cover. A patent claim is the most important thing in a patent application, for it defines the subject matter that is sought to be protected. And the rest of patent specifications are explaining the invention in detail.
 
 

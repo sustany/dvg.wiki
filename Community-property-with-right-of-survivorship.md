@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Community property with the right of survivorship is an agreement where, after the death of a spouse, ownership of the property that is jointly owned by both spouses automatically passes to the other spouse. The property or asset therefore avoids probate completely. 
 
 

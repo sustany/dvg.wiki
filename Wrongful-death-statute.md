@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A statute that essentially codifies the common law claim of wrongful death, but modifies any rules that legislators deems arcane or unjust.  For instance, modern wrongful death statutes permit the decedent's executor or administrator to bring the lawsuit, and not just the decedent's survivors.

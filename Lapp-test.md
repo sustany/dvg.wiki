@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The *Lapp* test is the standard used to determine whether a likelihood of confusion exists between two trademarks. Under the Lanham Act, liability for trademark infringement is essentially based on a finding that the use of one trademark causes a likelihood of confusion with another previously established trademark.  A likelihood of confusion exists when an allegedly infringing trademark is likely to cause an appreciable number of reasonably prudent purchasers to be confused as to the source or origin of the products or services it is used to identify.
 
 

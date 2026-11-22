@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 According to the Adam Walsh Child Protection and Safety Act of 2006, a sex offender is a person who has been convicted of a sex offense. The Act divides sex offenders into three tiers, as follows:
 
 

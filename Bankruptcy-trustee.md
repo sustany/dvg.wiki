@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Bankruptcy trustee is an administrator appointed by the court to oversee the debtor’s estate in a bankruptcy proceeding. The trustee can evaluate and make recommendations about various debtor demands, but cannot act without approval of the court.
 
 

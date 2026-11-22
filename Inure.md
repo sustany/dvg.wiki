@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Inure has several legal meanings. It could mean to have a particular effect or result and is commonly used to indicate to whose benefit or advantage the particular effect has been done for. Although it could be beneficial and mean to have a particular result for an individual, inure does not always mean a benefit. Indeed, it could also mean a detriment.
 
 

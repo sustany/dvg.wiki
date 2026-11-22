@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Peer review is the evaluation of someone’s work by a group of people in the same profession or field (peers). Peer review is mostly used to maintain the quality of the performance of professionals.
 
 

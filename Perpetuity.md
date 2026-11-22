@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Perpetuity means something that continues indefinitely. In finance, this can refer to an annuity–rather, a cash flow–that continues on forever. As stated by Finance Formulas, a perpetuity is an annuity that is paid out in periodic payments for an infinite amount of time. The value of a perpetuity can be calculated here. 
 
 

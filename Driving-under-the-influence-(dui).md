@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Driving while under the influence (DUI) and/or driving while intoxicated/impaired (DWI) are criminal driving offenses in all states. These offenses encompass dangerous driving impairment caused by alcohol, drugs, or other controlled substances. In states that only charge either DUI or DWI offenses, the two terms are often colloquially used interchangeably. In states that charge both offenses, DUI charges usually refer to cases of alcohol impairment, while DWI charges usually refer to cases of impairment by recreational or prescribed drugs. Some jurisdictions prohibit impaired driving across the entire state, while others limit the prohibition to public roadways and areas open to the public.
 
 

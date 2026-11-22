@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 DNA is an initialism for *deoxyribonucleic acid*, which contains the genetic information that makes up most living organisms. As stated by the National Human Genome Research Institute, most DNA can be found in the cell’s nucleus, though traces can also be found in the mitochondria. Further, while offspring inherit half of the nuclear DNA from each parent, all mitochondrial DNA is inherited from female parents.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The phrase “scope of employment” is a common law concept that often arises in civil litigation, especially in workers’ compensation cases and personal injury cases.  Generally, the scope of employment is the range of activities and conducts that an employee is reasonably expected to perform as part of his or her job.
 
 

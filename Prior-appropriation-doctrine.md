@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In dealing with water rights, the prior appropriation doctrine states that water rights are determined by priority of beneficial use. This means that the first person to use water or divert water for a beneficial use or purpose can acquire individual rights to the water.

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *In re* is a Latin phrase meaning “in the matter of.” The term “*In re*” is used in legal documents to refer to a case, particularly a case without an opposing party. For example, "In re Estate of Ruth Bentley" might be used to refer to a probate case about the estate of Ruth Bentley.
 
 

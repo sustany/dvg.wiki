@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An easement is the grant of a nonpossessory property interest that provides the easement holder permission to use another person's land. There are different kinds of easements. If an easement appurtenant is granted, it involves two pieces of land, where one serves as the servient tenement that bears the burden, and the other the dominant tenement, which benefits from the grant of the easement and has permission to use the servient land in some manner.
 
 

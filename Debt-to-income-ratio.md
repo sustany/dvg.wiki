@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The debt-to-income (DTI) ratio measures the amount of income a person or organization generates in order to service a debt. As explained by the Consumer Financial Protection Bureau, your debt-to-income ratio is all your monthly debt payments divided by your gross monthly income. This number is one way lenders measure your ability to manage the monthly payments to repay the money you plan to borrow. Traditionally, lenders have said that your housing costs (mortgage principal and interest, homeowner's insurance, and property taxes, also known as PITI) shouldn't exceed 28% of your gross income, and that your overall debt (PITI plus car and other loan payments) shouldn't exceed 36%. 
 
 

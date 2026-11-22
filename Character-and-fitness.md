@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 U.S. jurisdictions require bar candidates to prove that they have good character and fitness before they are barred. This process is said to be a gatekeeping device in order to protect the public from incompetent attorneys. All U.S. jurisdictions require bar candidates to undergo a Character and Fitness evaluation before being admitted. 
 
 

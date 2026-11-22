@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Settler colonialism can be defined as a system of oppression based on genocide and colonialism, that aims to displace a population of a nation (oftentimes indigenous people) and replace it with a new settler population. Settler colonialism finds its foundations on a system of power perpetuated by settlers that represses indigenous people’s rights and cultures by erasing it and replacing it by their own.
 
 

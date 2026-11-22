@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Section 1981 is a shorthand reference to 42 U.S.C. § 1981, which derives from Section 1 of the 1866 Civil Rights Act. The statute establishes that certain rights are to be guaranteed to all citizens of the United States, and these rights are to be protected against impairment by nongovernment and state discrimination. More specifically, Section 1981(a) guarantees the following rights: “to make and enforce contracts, to sue, be parties, give evidence, and to the full and equal benefit of all laws and proceedings for the security of persons and property as is enjoyed by white citizens, and shall be subject to like punishment, pains, penalties, taxes, licenses, and exactions of every kind, and to no other.”
 
 

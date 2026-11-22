@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A mystic will is a last will and testament in which the contents of the written will are kept secret until probate. In this manner, mystic wills serve the purpose of preventing individuals other than the testator from learning the contents of a will during a testator’s life. Mystic wills are only recognized in Louisiana state as set forth by Louisiana Code of Civil Procedure Articles 2885 and 2886.
 
 

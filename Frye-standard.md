@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Frye standard is used to determine the admissibility of an expert's scientific testimony and other types of evidence, established in *Frye v. United States, 293 F. 1013 (D.C. Cir. 1923)*. The test was adopted to limit evidence and expert testimony to that which could be reliable as determined by an entire field, ensuring that new methodologies first receive recognition broadly before being used. If the test is being applied to physical evidence, a court applying the Frye standard must determine whether the method by which that evidence was obtained was generally accepted by experts in the particular field in which it belongs. For expert testimony, a court using the Frye standard must decide whether the methodologies used by the expert witness follows the generally accepted practices of specialists in that field. 
 
 

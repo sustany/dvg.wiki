@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A doctrine of criminal procedure (based on the U.S Supreme Court’s rulings in *McNabb v. United States (1943)* and *Mallory v. United States (1957)*) that 1) requires officers to promptly present defendants before a judge or judicial officer after arrest and 2) requires judges to exclude any confessions or evidence produced by police officers during the time period between arrest and the defendant’s initial appearance hearing.
 
 

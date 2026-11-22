@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The National Labor Relations Board (NLRB) is an independent agency of the U.S. federal government, created by the U.S. Congress in 1935 to enforce labor law, as defined by the National Labor Relations Act (NLRA) (codified at 29 U.S.C. §§ 151-169).  The NLRA gives employees the right to decide whether to bargain collectively through representatives of their choice. The NLRA allows the NLRB to regulate employer-employee bargaining and union activity.  Passed under the Commerce Clause, the NLRA extends to most employers and employees involved in businesses that affect interstate commerce.  In order to investigate and remedy unfair labor practices, the NLRB hears disputes relating to employer-employee relations and determines what labor organization will represent a set of employees.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Contributory negligence is a common law tort rule which bars plaintiffs from recovering for the negligence of others if they too were negligent in causing the harm. Contributory negligence has been replaced in many jurisdictions with the doctrine of comparative negligence. 
 
 

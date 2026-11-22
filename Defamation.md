@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Defamation is a statement that injures a third party's reputation. The tort of defamation includes both libel (written statements) and slander (spoken statements). State common law and statutory law governs defamation actions, and each state varies in their standards for defamation and potential damages. Defamation is a tricky area of law as the lines between stating an opinion versus a fact can be vague, and defamation tests the limits of the first amendment freedoms of speech and press. 
 
 

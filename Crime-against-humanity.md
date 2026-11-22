@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Crimes against humanity are specific crimes committed in the context of a large-scale attack targeting civilians, regardless of their nationality. These crimes include the most egregious violations of human dignity, especially those directed towards civilian populations. Crimes against humanity have often been committed as part of State policies, but they can also be perpetrated by non-State armed groups or paramilitary forces.
 
 

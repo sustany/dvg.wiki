@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A false arrest is the restraint or detention by one person of another without lawful justification (probable cause or a valid arrest warrant) under an asserted legal authority to enforce the process of the law. False arrest is also referred to as false imprisonment and is generally considered a misdemeanor offense. Some jurisdictions distinguish between false arrest and false imprisonment, maintaining that a charge for false arrest requires the arresting party to have asserted the legal authority to make arrests. Such jurisdictions consider false imprisonment to consist of any unlawful restraint made, with or without a claim of authority. 
 
 

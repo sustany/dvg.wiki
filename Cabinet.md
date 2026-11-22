@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The cabinet refers to the most senior appointed officers of the executive branch.  Its officers are nominated by the President and then presented to the United States Senate for confirmation.  A simple majority will vote to confirm or reject the nominee. Upon approval, they are sworn in and begin their respective duties.  
 
   

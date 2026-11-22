@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Matthew Shepard and James Byrd Jr. Hate Crimes Prevention Act of 2009 was a rider to the National Defense Authorization Act for Fiscal Year 2010 that granted more authority for Federal investigations into hate crimes and provided funding for state and local investigations into hate crimes. The bill expanded prior Federal hate crimes legislation to include protections for violent acts based on actual or perceived gender, disability, sexual orientation, or gender identity. The bill only covered actual acts of violence, not threats of violence or other verbal conduct. 
 
 

@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The parentelic system is a system used by some states to determine who is an heir of a deceased person who has died intestate. The assets are first passed to the spouse, descendants and parents of the decedent, then to siblings, nieces and nephews of the decedent. To find further heirs, the parentelic system is used. This system looks down the lines of descendants from ancestors of the decedent.

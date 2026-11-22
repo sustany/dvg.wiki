@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A lease option, or a lease with the option to purchase, is a type of contract for real property (such as a house) or personal property (such as a car) that gives the lessee the option to buy the property at the end of the lease period.
 
 

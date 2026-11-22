@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A constitution is the most fundamental law of a sovereign body. The term is capitalized only when referring to a specific constitution (e.g., U.S. Constitution, Texas Constitution, etc.).
 
 

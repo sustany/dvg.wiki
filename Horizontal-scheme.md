@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Horizontal scheme is a term used to describe illegal activities between competitors in a market, violating antitrust law. These activities include price fixing, bid rigging, and market allocation.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 426 U.S. 67 (1976)The Supreme Court held that a provision of the Social Security Act denying eligibility for Medicare part B unless the applicant has been in the United States for a minimum of five years and has been admitted for permanent residency does not deny the applicant of liberty or property without due process of law. (Read the opinion here.)
 
 In the opinion Justice Stevens authored for a unanimous Court, the Court addressed the requirements Congress may impose on noncitizens applying for federal medical insurance. This decision, rooted in a class action suit against the federal government, reaffirmed Congress’s and the President’s plenary authority over immigration policy.

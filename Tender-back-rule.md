@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The tender-back rule, also known as the tender-back doctrine, is a rule that is commonly associated with waiver or release agreements in an employment context. The tender-back rule requires any consideration given to an employee to be given back if the employee wishes to litigate any issue that was supposedly waived. For example, where an employer issues a severance package with an agreement stating that acceptance of the package waives all of the employee's rights to future claims against the employer, the tender-back rule requires that the employee return the severance amount received prior to commencing a lawsuit. 
 
 

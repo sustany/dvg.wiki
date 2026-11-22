@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An affidavit is a sworn statement a person makes before a notary or officer of the court outside of the court asserting that certain facts are true to the best of that person’s knowledge. Affidavits by both plaintiff/prosecution and defense witnesses are usually collected in preparation for a trial.
 
 

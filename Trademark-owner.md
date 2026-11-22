@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Trademark owner is the party who controls the nature and quality of the goods and services used in connection with the brand. The owner of a trademark is the person who applies the mark to goods that they produce, or uses the mark in the sale or advertising of services that  they perform. A trademark owner can include but is not limited to individuals, partnerships, corporations, limited liability companies, sole proprietorships, trusts, estates, etc.
 
 

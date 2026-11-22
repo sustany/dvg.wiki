@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Under section 2-313 of the Uniform Commercial Code, when determining whether an express warranty exists or is valid in a sale of goods between two parties, the court asks if any promise or affirmation, any description of the goods, or any sample or model of the goods displayed a seller “became a basis of the bargain” between a buyer and a seller- thereby creating an express warranty on the goods.
 
 

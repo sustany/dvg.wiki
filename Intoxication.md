@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Intoxication is a defense available to defendants in criminal law cases. A defendant who raises this defense claims that he should not be held liable for a crime because his compromised mental state prevented him from forming the necessary mens rea. 
 
 

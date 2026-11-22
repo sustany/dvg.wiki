@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An express contract is an exchange of promises where terms by which the parties agree to be bound are declared either orally or in writing, or a combination of both, at the time it is made. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Bounty hunter is the term used for someone who is given a reward or a fee for hunting down (capturing) a person or an animal. In the legal sense, a bounty hunter is someone who tracks down criminal defendants who have skipped bail, and turns them in. In the U.S., bounty hunters are mostly hired by a bail-bond company (bail bondsman) to track down a criminal defendant who has failed to appear in court in breach of the bail-bond agreement.
 
 

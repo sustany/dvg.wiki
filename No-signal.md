@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The practice of citing a source and not preceding it with a signal.  This is done by making a statement and citing a source (e.g., a judicial opinion, book, or website) without first including a word or phrase to indicate the relevance of that source.
 
 

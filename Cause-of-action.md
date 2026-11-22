@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A cause of action is a set of predefined factual elements that allow for a legal remedy. The factual elements needed for a specific cause of action can come from a constitution, statute, judicial precedent, or administrative regulation.
 
 

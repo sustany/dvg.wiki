@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A claim is a set of operative facts creating a right enforceable in court. The term claim is generally synonymous with the phrase cause of action, though some contexts prefer to use one of the terms over the other. For example, in the field of insurance, you generally file a claim for coverage under a policy rather than file a cause of action for coverage under a policy. 
 
 

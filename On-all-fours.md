@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 “On all fours” is a metaphor used by legal practitioners to describe a previous case with facts that are substantially similar to the case at issue.  The metaphor is meant as a comparison to an animal moving on all four legs.  A case “on all fours” would establish effective legal precedent since it deals with nearly indistinguishable facts and issues as the other case.  If facts in a precedent case are identical or reasonably similar to those in the compared case, the precedent is recognized as legitimate and it is applied.
 
 

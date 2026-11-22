@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Recoupment, generally, means the recovery or collection of money that was previously unduly paid out.  More specifically, it can mean a defendant’s affirmative defense to reduce a plaintiff's claim by an amount the defendant argues that the plaintiff owes the defendant arising from the same transaction. Also referred to as equitable recoupment or, in civil law jurisdictions, reconvention. Recoupment differs from a setoff in that it is not an independent claim, but is an equitable remedy.
 
 

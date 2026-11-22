@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Begging the question is a logical fallacy in which an argument’s premises assume the truth of the conclusion. Arguments that beg the question work to obscure the actual points in controversy and can be looked at as a form of circular reasoning. 
 
 

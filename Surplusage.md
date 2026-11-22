@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Surplusage is language contained in a pleading that is unnecessary or irrelevant. For example, in an indictment, surplusage is the allegation of any fact or circumstances that is not a necessary element to the offense. Surplusage may be struck from the charging documents by motion and can be done so in order to remove immaterial or irrelevant allegations that may be prejudicial when the charge is read to the jury. Although a defendant may move to strike any surplusage in the indictment, the decision is up to the discretion of the court. Indeed, under the Federal Rules of Civil Procedure Rule 7(d), "a court *may* strike surplusage from the indictment or information." Still, such motions have been said to be rarely granted, as courts generally uphold a policy of "refrain[ing] from tampering with indictments." 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An injunction is a court order requiring a person to do or cease doing a specific action. There are three types of injunctions: Permanent injunctions, Temporary restraining orders and preliminary injunctions. Temporary restraining orders (TRO) and preliminary injunctions are equitable in nature. They can be issued by the judge early in a lawsuit to stop the defendant from continuing his or her allegedly harmful actions. Choosing whether to grant temporary injunctive relief is up to the discretion of the court. Permanent injunctions are issued as a final judgment in a case, where monetary damages will not suffice. Failure to comply with an injunction may result in being held in contempt of court, which in turn may result in either criminal or civil liability. See, e.g., *Roe v. Wade 410 US 113 (1973)*.
 
 

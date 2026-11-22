@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Intestate succession is a legal process that comes into play when someone passes away without leaving behind a valid will or other legally binding document dictating how their assets and property should be distributed. Instead, the distribution of assets is determined by the laws of intestacy in the state where the person passed away.
 
 

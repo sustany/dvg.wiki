@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A cognovit, a type of confession of judgment, refers to an acknowledgment or confession made by a defendant that the plaintiff’s cause is legitimate. It permits judgment to be entered without a trial for the purpose of saving costs. To apply a cognovit, one party usually authorizes the entry of judgment against themself in the event of their breach or default by inserting a cognovit provision in an agreement.
 
 

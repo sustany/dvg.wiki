@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The federal gift tax is a tax levied by the federal government on a donor who transfers property to a donee without the donee giving consideration in return. The gifted property must be in an amount above the limit set by the federal government in order to be subject to the tax. 
 
 

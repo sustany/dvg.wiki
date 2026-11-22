@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A contemnor is a person who is found to be in contempt of court. A party becomes a contemnor by ignoring/disobeying a court order. Contemnors are subject to court sanctions and punishments. 
 
 

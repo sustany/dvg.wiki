@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 For the purposes of taxation and FDA regulation, “cigar” means “any roll of tobacco wrapped in leaf tobacco or in any substance containing tobacco” unless, “because of its appearance, the type of tobacco used in the filler, or its packaging and labeling, is likely to be offered to, or purchased by, consumers as a cigarette.”[1]  If this latter criterion is satisfied, the item is classified as a cigarette.  
 
   

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Securities and Exchange Commission (SEC) is a federal administrative agency tasked with monitoring markets, enforcing securities laws, and developing new regulations. Congress established the SEC in the Securities Exchange Act of 1934, which was passed in response to the market failures that precipitated the Great Depression. 
 
 

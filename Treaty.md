@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A treaty is a formally signed and ratified agreement between two or more nations or sovereigns; a contract between two or more countries that is adhered to by the nations party to it; an international agreement between two or more states that is governed by international law.
 
 

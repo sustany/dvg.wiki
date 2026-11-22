@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A blanket security lien is a type of security interest over the assets of an entire entity rather than an individual asset. While blanket liens can technically be placed on the assets of an individual person, they are more commonly seen on the assets of a business. 
 
 

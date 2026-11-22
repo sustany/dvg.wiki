@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A manual accounting system is a bookkeeping system for recording business activity transactions, where financial records are kept without using a computer system with specialized accounting software. Instead, transactions are registered by hand in accounting books, using a written ledger of transactions, physical records, pads of paper, and books. Often, a manual accounting system will have several ledgers with separate books to record different types of accounts, such as payroll or sales. The information recorded in these ledgers will be used to prepare the financial statements for the business.
 
 

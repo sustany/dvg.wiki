@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Decriminalization is the process through which the legislature removes criminal sanctions against an act, omission, article, or behavior which is considered a crime. Decriminalization means it would remain illegal, but the legal system would not prosecute a person for the act. The penalties would range from no penalties at all to a civil fine. This can be contrasted with legalization which is the process of removing all legal prohibitions against the act. 
 
 

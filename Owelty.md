@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Owelty is an equalization charge. It is the amount paid to another party when it is impossible to partition real estate into units of equal value, so that each party receives equal value from the property.
 
 

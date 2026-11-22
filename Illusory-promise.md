@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An illusory promise is a promise that is unenforceable due to indefiniteness or lack of mutuality, where only one side is bound to perform. The promise is normally a statement that seems to be an offer or agreement, but is so vague, ambiguous or conditional that it does not actually obligate the promisor to do anything at all. An example of this would be an agreement between a seller and buyer which states that the seller "agrees to sell all of the ice cream he wants to" to the buyer.
 
 

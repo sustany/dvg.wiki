@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Graham v. Florida (2010) is a U.S. Supreme Court case in which the Court considered whether a minor who committed a non-homicide crime could be sentenced to life in prison without the possibility of parole. In this case, the petitioner–Terrance Graham–was on probation after pleading guilty to crimes committed when he was 16. When he was 17, Graham–along with Meigo Bailey and Kirkland Lawrence–committed a home invasion robbery and attempted a second, during which Bailey was shot. Graham drove to the hospital, left Bailey and Lawrence there, then ignored a police sergeant’s signal to stop. He later crashed into a telephone pole and was apprehended after trying to flee on foot.
 
 

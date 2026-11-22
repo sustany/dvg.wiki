@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Pur autre vie* (per o-truh vee) is a French legal phrase which means “for another’s life.” This phrase is durational in meaning as it is “another’s life,” not that of the possessor, that is used to measure the amount of time someone has a right to possess real property. 
 
 

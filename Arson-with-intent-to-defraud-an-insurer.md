@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A party who intentionally sets fire to their property with the purpose of collecting insurance money on that property is guilty of arson with the intent to defraud an insurer. Arson with the intent to defraud an insurer is a state law offense and can either be included within the general arson statute or exist as its own charge. 
 
 

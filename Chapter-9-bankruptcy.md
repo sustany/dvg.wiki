@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Chapter 9 of the U.S. Bankruptcy Code provides a legal remedy for insolvent municipalities to "provide adequate municipal services" to residents (*In re City of Detroit*). Specifically, the provisions permit municipalities to file for bankruptcy and address their fiscal shortcoming through a reorganization plan. Because a municipality provides essential services to its residents, an insolvent municipality cannot sell its assets to satisfy creditor claims through a liquidation (*In re City of Stockton*). Instead, chapter 9 provides municipalities the ability to adjust their debts through an adjustment plan to "foster[] the continuance of municipalities rather than their dissolution." (*In Re Addison Community Hosp.*).
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A qualified intermediary refers to a person who “[e]nters into a written agreement with the taxpayer . . . and, as required by the exchange agreement, acquires the relinquished property from the taxpayer, transfers the relinquished property, acquires the replacement property, and transfers the replacement property to the taxpayer.” 26 C.F.R. § 1.1031(k)-1(g)(4)(iii). 
 
 

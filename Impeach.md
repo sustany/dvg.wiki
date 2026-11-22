@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 To impeach means to charge a public official with a crime or misconduct. In politics, it could mean to proceed against a public official for their crime or malfeasance before a court using articles of impeachment. 
 
 

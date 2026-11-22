@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Jury stress is the physical discomfort and mental anxiety a juror experiences as a result of the jury service. Such stress may come from disruptions of a juror’s daily routines, unpleasant questionings from lawyers, tensions of arriving at a verdict during deliberations and appalling or gruesome evidence. Some jurors may continue to suffer physical and psychological disorders such as nausea, insomnia and depression after the jury service.  
 
 

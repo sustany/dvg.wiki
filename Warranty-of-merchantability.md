@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A warranty of merchantability is a type of warranty that asserts that the goods are reasonably fit for its ordinary and intended purpose for which they are sold.
 
 

@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Racketeer Influenced and Corrupt Organizations Act, 18 U.S.C. §§ 1961-68.  A federal law targeting organized criminal activity.  To protect economic enterprise, RICO threatens with civil and criminal penalties persons who benefit from racketeering or the collection of unlawful debts.

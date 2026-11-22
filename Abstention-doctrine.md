@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The abstention doctrine is an authority that precludes federal courts from hearing cases within its jurisdictions, instead, giving state courts authority over the case. The policy behind this doctrine is rooted in federalism, and the interest of allowing state courts to adjudicate matters that are particular significance to the state or its laws. Conflicts surrounding abstention commonly arise out of constitutional challenges to state laws.  
 
 

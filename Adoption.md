@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Adoption refers to the act where an adult formally becomes the guardian of a child and incurs the rights and obligations of a parent. At the conclusion of the formal process, a legal relationship between child and guardian will have formed. The legal relationship results in the adoptee becoming the legal heir of the adopter and terminates any legal rights then in existence with the natural parents.
 
 

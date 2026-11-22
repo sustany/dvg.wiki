@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A contractual lien is a name for a category of liens that stem from contracts and do not depend on the common law or statutes for their existence. A contractual lien is essentially a contract that gives a security interest in property to one of the parties involved. One example would be a mortgage.
 
 

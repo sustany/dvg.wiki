@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Immediate relatives are the closest family members, which usually include parents, spouses, and children, sometimes including siblings and grandparents. The relationships are created via blood, adoption, and marriage. 
 
 

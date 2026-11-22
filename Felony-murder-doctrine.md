@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A doctrine in criminal law which enables a court to convict a defendant of murder if they committed a felony which unintentionally resulted in a killing. For example, in *People v. Hernandez*, a 1993 New York State case, the court applied the felony murder doctrine to two men who unintentionally murdered an undercover office in the gunfight that followed their attempt to ambush and rob the undercover officer, who was a potential purchaser of drugs.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 When a taxpayer acquires an asset, which is used for business purposes for a period of time, the Tax Code allows the company to deduct the cost of the asset over the consuming period, instead of deducting the cost at the purchasing time. This deduction over a period of time is called depreciation. The straight-line depreciation method is a type of tax depreciation that an asset owner can elect to deduct the cost of the asset over the property’s useful life evenly. By dividing the difference between an asset’s cost and its expected salvage value by the number of years the asset is expected to be used, the asset owner can get the amount of the depreciation each year. 
 
 

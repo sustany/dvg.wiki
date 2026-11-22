@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Management discussion and analysis (MD&A) refers to Item 303 of Regulation S-K which requires the registrant’s management to give a narrative discussion of the company’s financial performance. 
 
 

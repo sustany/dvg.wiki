@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Hazard insurance is coverage that protects a homeowner and/or business owner against physical damages caused by unexpected and sudden events such as fires, severe storms, and other events. The homeowner or business owner will receive compensation to cover the cost of any damage incurred if the specific event is covered by the insurance policy.
 
 

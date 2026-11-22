@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 United States Attorneys are the main attorneys representing the federal government in district and appellate courts. There are 93 United States attorneys that cover 94 districts. United States Attorneys serve as prosecution in criminal cases and both prosecution and defense for the federal government in civil cases. They serve under the oversight of the U.S. Attorney General and the Executive Office of United States Attorneys (EOUSA), but they retain a significant level of independence. Other attorneys, under the guidance of the United States Attorney in each district, also represent the federal government in cases. The United States Attorneys can employ the aid of federal law enforcement agencies such as the F.B.I. in fulfilling their statutory duties. 
 
 

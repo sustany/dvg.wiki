@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Restraint on alienation is a restriction in a deed or will conveying real property on future conveyance of that real property. Restraints on alienation may be indefinite or extend for a fixed amount of time. However, restraints on alienation are disfavored by courts—the rationale being that a present owner of the real property should not be allowed to tie the hands of future generations—and will generally only be upheld if the restraint is not unreasonable. For example, in the famous 1948 U.S. Supreme Court Case, Shelby v. Kramer, the Court struck down the 
 
 

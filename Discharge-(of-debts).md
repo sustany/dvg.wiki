@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Discharge (of debts) refers to the process in bankruptcy court, when a debtor is no longer liable for their debts, and the lender is no longer allowed to make attempts to collect the debt. The court will issue a decision to discharge debts. Courts can issue a discharge ruling when the debtor meets the discharge requirements under Chapter 7 or Chapter 11 of federal bankruptcy law, or the ruling is based on a debt canceling.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Volcker Rule refers to a broad set of rules adopted under Dodd-Frank Title VI that attempts to reduce risk within banking institutions, stemming from mixing investment banking and commercial banking. The Volcker Rule consists of two major parts: rule preventing banking institutions from partaking in proprietary trading from their own funds and limiting banking institutions from investing in hedge funds or private equity funds. 
 
 

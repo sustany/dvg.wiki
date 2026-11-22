@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A paralegal is a qualified person employed by a lawyer, law office, corporation, or agency and who performs specifically delegated substantive legal work. To be certified as a paralegal, a person must complete the voluntary certification process by developing a specific level of competency. 
 
 

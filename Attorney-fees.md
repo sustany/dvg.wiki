@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Attorney Fees refer to the payment to attorneys for their legal services. Fees can take several forms including: 1) hourly charge, 2) a flat fee, 3) a contingent fee (must be reasonable), 4) statutory fees, 5) court approved fees, 6) a mixture of hourly and contingent fee or other combination.
 
 

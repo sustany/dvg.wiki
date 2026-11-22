@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Words of art is a reference to terminology with a meaning that is specific to a particular profession, art, science, technology, or other field; or jargon that is only known to those who have a particular occupation.
 
 

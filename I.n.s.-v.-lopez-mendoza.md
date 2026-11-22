@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 468 U.S. 1032 (1984)The Supreme Court held that deportation hearings are civil proceedings, the defendant cannot suppress his or her identity even if subject to an unlawful arrest, and the exclusionary rule does not apply to deportation hearings. Read the opinion here.
 
 The case featured two respondents, Lopez-Mendoza and Sandoval-Sanchez. The Immigration and Naturalization Service (INS) arrested Lopez-Mendoza and Sandoval-Sanchez during a warrantless search of their work. An immigration judge ordered both of them deported. On appeal, the Supreme Court consolidated their cases. 

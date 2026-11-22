@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A civil union is a marriage-like relationship, created primarily as a means to provide recognition in law for same-sex couples. In other words, civil union is a legal relationship between two people that provides legal protection to the couple at the state level. If a couple is in a civil union they get inheritance rights, employment benefits, property, parental rights, etc.
 
 

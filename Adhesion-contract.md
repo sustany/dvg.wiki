@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An adhesion contract, also known as a contract of adhesion, is a contract where the parties are of such disproportionate bargaining power that the party of weaker bargaining power could not have negotiated for variations in the terms of the contract. These contracts are prepared by the party with greater bargaining power for use in all similar business transactions and given to customers on a take-it-or-leave it basis. 
 
 

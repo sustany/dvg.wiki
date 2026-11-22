@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Affirmative waste, also referred to as voluntary waste, refers to overt and willful acts of destruction performed by a tenant or life tenant that lead to the drop in value of a piece of property by harming the property or depleting natural resources available on the property.
 
 

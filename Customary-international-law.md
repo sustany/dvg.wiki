@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Customary international law refers to international obligations arising from established international practices, as opposed to obligations arising from formal written conventions and treaties. Customary international law results from a general and consistent practice of states that they follow from a sense of legal obligation. Two examples of customary international laws are the doctrine of non-refoulement and the granting of immunity for visiting heads of state. 
 
 

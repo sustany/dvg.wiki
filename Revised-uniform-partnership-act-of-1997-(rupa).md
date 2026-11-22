@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Revised Uniform Partnership Act of 1997 (RUPA) is a term used to refer to the revised act and revisions done to the Uniform Partnership Act of 1914 (UPA). The UPA is a model series of rules drafted by the Uniform Law Commission (or National Conference of Commissioners on Uniform State Laws) that governs the general rules regarding general partnerships and limited liability partnerships. 
 
 

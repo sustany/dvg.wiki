@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In property law, the covenant of quiet enjoyment is an implied term in every lease that the tenant shall have quiet and peaceful possession of the leased premises against the lessor. The covenant ensures that the landlord is bound to refrain from action which interrupts the tenant's beneficial enjoyment. The covenant is implied in both commercial and residential leases. 
 
 

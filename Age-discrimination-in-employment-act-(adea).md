@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The purpose of the Age Discrimination in Employment Act (ADEA) is to protect relatively old workers (over age 40) from discrimination that works to the advantage of relatively young; discrimination against the relatively young is outside Act's protection.
 
 

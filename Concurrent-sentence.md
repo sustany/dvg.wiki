@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A concurrent sentence refers to a type of sentence judges are able to give defendants convicted of more than one crime. Instead of serving each sentence one after another, a concurrent sentence allows the defendant to serve all of their sentences at the same time, where the longest period of time is controlling. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An anchor refers to a reference point. For the purposes of the law, anchors are frequently utilized by lawyers in litigation to persuade the jury through a process called anchoring. 
 
 

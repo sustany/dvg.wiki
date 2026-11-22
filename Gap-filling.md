@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Gap filling refers to the process of inferring and inserting contractual terms into a contract when the contract fails to specify all necessary terms for the contract to be performed. Courts rely on a series of gap filling rules to carry out this process. Gap filling is justified under the assumption that parties who create a contract must intend to agree to any conditions making that contract possible.
 
 

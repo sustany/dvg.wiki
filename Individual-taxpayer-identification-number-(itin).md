@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An Individual Taxpayer Identification Number (ITIN) is a unique nine-digit number (beginning with the number nine, 9XX-XX-XXXX) assigned to persons who are foreign nationals or who are not eligible to obtain a Social Security number (SSN) (for example, undocumented immigrants). The Internal Revenue Service (IRS) issues ITINs so that persons that do not have an SSN may pay their federal tax obligations. However, an ITIN does not provide a person with immigration status, authorize such a person to work in the U.S., or make the person eligible for social security benefits. In specific cases, the ITIN may also be used for other purposes like opening an interest-bearing bank account or obtaining a mortgage.
 
 

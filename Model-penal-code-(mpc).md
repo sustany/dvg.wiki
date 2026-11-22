@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Model Penal Code (or MPC) is a model code assembled by the American Legal Institute that was first promulgated in 1962. Following the MPC’s promulgation, many states’ criminal codes underwent significant reforms, and to this day, many states’ criminal codes are based on the MPC.
 
 

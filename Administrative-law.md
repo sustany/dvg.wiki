@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Administrative law refers to the branch of law governing the creation and operation of administrative agencies. The powers granted to administrative agencies are particularly important, along with the substantive rules that such agencies make, and the legal relationships between agencies, other government bodies, and the public at large.
 
 

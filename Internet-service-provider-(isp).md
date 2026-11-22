@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An Internet service provider (ISP) is an entity that provides broadband service to subscribers. Broadband refers to all services that supply high-speed Internet to subscribers. In the United States, ISPs are regulated at the federal (per the Federal Communications Commission (FCC)) and state level. The largest ISPs in the United States include AT&T Internet Services, CenturyLink, Charter Communications, Comcast High Speed Internet (i.e., Xfinity), Frontier Communications, Verizon High Speed Internet, among others.
 
 

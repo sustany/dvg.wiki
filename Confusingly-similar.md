@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Confusingly similar, is a standard test that is applied to see whether a potential trademark conflicts with an existing trademark for the trademark registration purpose. 
 
 

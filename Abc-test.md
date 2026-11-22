@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The ABC test is used in some states to determine whether a person is an employee or an independent contractor for the purpose of determining state unemployment tax. Some courts using this test look at whether a worker meets three separate criteria to be considered an independent contractor:
 
 

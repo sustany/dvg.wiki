@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 De Facto is a legal term meaning "in fact" or "in reality", which is used to qualify many legal concepts, even when the formal legal requirements have not been met. De facto law refers to a legal practice or formality that is not specifically enumerated by law. 
 
 

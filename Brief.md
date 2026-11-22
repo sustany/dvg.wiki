@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A brief is a written argument submitted to the court. Lawyers often prepare briefs which highlight and clarify certain information or provide legal comparisons in an attempt to persuade the courtroom to rule in favor of that lawyer’s client. 
 
 

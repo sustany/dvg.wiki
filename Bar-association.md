@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A bar association is a professional organization for lawyers. For example, in the United States, one such organization is the American Bar Association. It is an organization composed of licensed attorneys who share common interests.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A blog–short for weblog–is a website where one or more writers (called bloggers) share their personal insights in news articles or journal-like entries. Blog entries–also called blog posts–can contain text alone or include photos, videos, or links to other internet sources. Blog posts are generally released at regular and frequent intervals, though this is not always the case. Most blogs are formatted with the most recent entries listed first and the rest displayed in reverse chronological order. Blogs often contain comment sections where readers can voice thoughts, concerns, or criticisms about blog posts. Comments can usually be viewed and replied to by both the blogger and other readers.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Constructive means something is legally declared, even if not technically true in a given case. Lawmakers and judges can decide to make things constructively true so that the intent of the laws cannot be easily thwarted by a loophole or lack of personal responsibility.
 
 

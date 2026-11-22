@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An arrest warrant is a document issued by a judge or magistrate that authorizes the police to take someone accused of a crime into custody. An arrest warrant is issued by the competent authority upon a showing of probable cause, which means a warrant may be issued if a reasonable person would believe the information at hand is sufficient to suggest criminal activities.
 
 

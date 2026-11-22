@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Ballot has a variety of meanings: 1) a method or process of casting a vote, 2) the actual paper, card, or machine that indicates a voter’s choices in an election, 3) the total number of votes cast in an election, and 4) a list of candidates running for office.  
 
 

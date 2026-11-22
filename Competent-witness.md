@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A competent witness is one who has the sufficient mental capacity to perceive, remember, and narrate the incident they have observed. A competent witness must also be able to understand and appreciate the nature and obligation of an oath. For example, a child who is unable to understand the meaning of an oath because of their young age is not a competent witness.
 
 

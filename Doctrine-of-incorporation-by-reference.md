@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The doctrine of incorporation by reference, under the law of wills, means that unattested papers (papers not present when the will was executed) can still be regarded as part of the will by incorporation. A writing that is not valid as a will but is in existence when a will is executed may be incorporated by reference into the will if the will manifests an intent to incorporate the writing and the writing to be incorporated is identified with reasonable certainty. 
 
 

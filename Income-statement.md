@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The income statement (statement of income, statement of earnings, statement of operations, statement of comprehensive income) reports the accountant’s primary measure of performance of a business, revenues less expenses during the accounting period. The income statement includes three elements:
 
 

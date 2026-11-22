@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Administrative forfeiture is an in rem (against the property) action that allows the property to be forfeited to the United States without filing a case in federal court. The administrative forfeiture process occurs before the agency seizes the assets if no one has filed a claim to contest the seizure. Many procedures are taken in place, including strict time limits and noticing requirements designed to protect the interests as well as rights of property holders. Any seizure of property subject to administrative forfeiture must result from probable cause. The major benefit of administrative forfeiture is to avoid the burden of the courts with judicial actions if no one contests the forfeiture of the seized property.
 
 

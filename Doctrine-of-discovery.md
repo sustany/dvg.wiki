@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The doctrine of discovery refers to a principle in public international law under which, when a nation “discovers” land, it directly acquires rights on that land. This doctrine arose when the European nations discovered non-European lands, and therefore acquired special rights, such as property and sovereignty rights, on those lands. This principle disregards the fact that the land oftentimes is already inhabited by another nation. In fact, this doctrine was used in order to legitimize the colonization of lands outside of Europe.
 
 

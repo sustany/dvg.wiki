@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Legal proceedings started with malice and without good case.  Vexatious litigation is meant to bother, embarrass, or cause legal expenses to the defendant.  A plaintiff who starts such litigation either knows or should reasonably know that no legal basis for the lawsuit exists.  To obtain a remedy for vexatious litigation, the injured party often files a claim for malicious prosecution.

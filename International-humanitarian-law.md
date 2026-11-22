@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *International humanitarian law* (law of war) is a field of international law regulating armed conflict between states, and more recently, between states and informal groups and individuals.  *See* Jean Pictet, Development and Principles of International Humanitarian Law (1985).  International humanitarian law governs both the legality of justifications for war (*jus ad bellum*, or when states can resort to war) and the legality of wartime conduct (*jus in bello*, or how states must behave themselves during war).  
 
 

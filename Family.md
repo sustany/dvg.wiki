@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A family is a group of people that are connected by either genetics or legal systems. This might include biological parents, children, siblings, or any extended blood relatives. Those not connected by consanguinity might become family through legal methods such as marriage, adoption, or fostering. 
 
 

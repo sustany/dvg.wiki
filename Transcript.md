@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A transcript of a court record is the verbatim, official or certified record of all proceedings that transpired in the trial court. The transcript must also be taken by a court reporter. 
 
 

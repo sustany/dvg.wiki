@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Chapter 13 of the United States Bankruptcy Code allows individuals with regular income to develop a plan to repay some or all of their debts. Debtors are required under this chapter to propose a repayment plan to make installment payments from the debtor’s future income over a span of three to five years. If the debtor's monthly income is less than the state median, the plan will be for three years unless the court approves a longer period "for cause." However, if the debtor's monthly income is greater than the state median, the plan generally must be for five years. Monthly income is measured as the average monthly income the debtor received over the six calendar months prior to the commencement of the case.
 
 

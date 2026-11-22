@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Effective assistance of counsel is a right guaranteed for criminal defendants under the Sixth Amendment. The purpose of this guarantee is to increase the fairness and likelihood of justice ultimately being reached in a criminal justice system that places private individuals and the government in an adversarial position. The accused defendant must be assisted and represented by either a retained or appointed attorney, who makes decisions about defense strategy without interference from the government.
 
 

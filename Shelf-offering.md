@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Shelf offerings are a public offering of securities where the issuer can make multiple offerings based on the same prospectus, known as the core prospectus, as opposed to filing a new registration statement with every offering. Also referred to as “shelf registration.” The term “shelf offering” derives from the notion that the securities are available for the issuer to offer whenever they want to take them down from the shelf. That is, the issuer may issue a portion of the securities at the time they file the core prospectus and issue the remaining securities later without filing a new prospectus. 
 
 

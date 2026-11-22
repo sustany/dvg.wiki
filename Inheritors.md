@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Inheritors are individuals who are to be given at least some portion if not all of the estate of an ancestor upon the ancestor’s or benefactor’s death as stated by the ancestor’s or benefactor’s will. Normally, if it is an ancestor, the ancestor is a parent or some other familial close relation as recognized by the laws regarding descent.  
 
  However, an individual could also even "inherit" said estate even if there was not a will, but only if those individuals were the legal heirs. Heirs are not necessarily always the same as inheritors. Inheritors are those who are specified in the will and who inherit the estate.    

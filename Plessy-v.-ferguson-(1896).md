@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Plessy v. Ferguson* (1896) is the Supreme Court case that had originally upheld the constitutionality of “separate, but equal facilities” based on race. It was subsequently since overturned by Brown v. Board of Education (1954).
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A divorce formally dissolves a legal marriage. While married couples do not possess a constitutional or legal right to divorce, states permit divorces because doing so serves public policy. To ensure that a particular divorce serves public policy interests, some states require a "cooling-off period," which requires spouses seeking to initiate divorce proceedings to wait a specified time period, typically 60 days, after legally separating before a divorce is granted. In the event of a fault divorce, however, this “cooling-off period” may not be required. Issues related to divorce are typically resolved in family court. 
 
 

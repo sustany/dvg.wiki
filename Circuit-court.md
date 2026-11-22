@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Once the federal district court has decided a case, the case can be appealed to a United States court of appeals. There are twelve federal circuits that divide the country into different regions. The Fifth Circuit, for example, includes the states of Texas, Louisiana, and Mississippi. Cases from the district courts of those states are appealed to the United States Court of Appeals for the Fifth Circuit, which is headquartered in New Orleans, Louisiana. Additionally, the Federal Circuit Court of Appeals has a nationwide jurisdiction over very specific issues such as patents.
 
 

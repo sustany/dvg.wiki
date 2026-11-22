@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Casual labor is defined as a term of art used to refer to work that does not further the business of the employer, typically done on a one-time or very sporadic basis.
 
 

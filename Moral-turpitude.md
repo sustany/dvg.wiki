@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A phrase that describes wicked, deviant behavior constituting an immoral, unethical, or unjust departure from ordinary social standards such that it would shock a community.
 
 

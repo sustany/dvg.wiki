@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Title I of the Digital Millennium Copyright Act, the “WIPO Copyright and Performances and Phonograms Treaties Implementation Act of 1998” added Chapter 12, Copyright Protection and Management Systems, to the Copyright Act.
 
 At the time of the DMCA, there was great hope that digital rights management systems would provide a way of preventing copyright infringement while allowing authorized uses of a work. However, because rights management systems might be circumvented, Section 1201 makes it a violation to traffic in circumvention devices or provide a circumvention service. It was hoped that this would make circumvention appear illegitimate, and make it more difficult for the average user to find.

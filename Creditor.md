@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A creditor is someone (or an entity) to whom an obligation is owed. Most commonly, the obligation owed is an obligation to pay money for some prior services or to pay off a loan. The person who owes a creditor an obligation is known as a debtor. 
 
 

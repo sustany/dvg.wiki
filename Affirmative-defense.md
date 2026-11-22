@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An affirmative defense is a defense in which the defendant introduces evidence, which, if found to be credible, will negate criminal liability or civil liability, even if it is proven that the defendant committed the alleged acts. The party raising the affirmative defense has the burden of proof on establishing that it applies. Raising an affirmative defense does not prevent a party from also raising other defenses. 
 
 

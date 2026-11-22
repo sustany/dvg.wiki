@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A phrase that refers to a provision sometimes contained in a special needs trust which requires the trust, upon the death of the beneficiary, to use remaining trust funds to repay Medicaid for any benefits the beneficiary received while alive. Since the purpose of a special needs trust is to set aside funds that cannot be considered assets or income for the purposes of SSI or Medicaid disbursement calculations, the type of funds used may subject the trust to additional restrictions. For example, if the funds used to establish the special needs trust were the beneficiary’s own, then a payback provision must be included in the trust instrument. If the funding was provided by a third party instead, then no payback provision is necessary. 
 
 

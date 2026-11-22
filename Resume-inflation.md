@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Resume inflation is to include false or misleading information on one's resume to make oneself a more attractive candidate for a job. Also referred to as “resume fraud.” Examples include adding degrees or awards one never received or positions one never held. Whether an individual may be liable for resume inflation depends on the jurisdiction. If an individual faces legal liability for inflating their resume, such liability would most likely be predicated on fraud. If an individual is acting within the jurisdiction of the executive, legislative, or judicial branches of the federal government, under 18 U.S.C. § 1001, they could be fined or imprisoned if that person “knowingly and willfully . . . makes any materially false, fictitious, or fraudulent statement or representation. . .” 
 
 

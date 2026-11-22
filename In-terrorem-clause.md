@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In terrorem clauses, also known as a no-contest clauses (NCC), are clauses in a will that impose a condition upon a devisee or legatee that they will not dispute the provisions of a will. Such clauses are used to discourage challenges to a will by revoking a beneficiary's interest or inheritance if the beneficiary violates the clause. These clauses are generally enforceable but are also subject to strict construction, such that they do not grant or hold absolute authority over the distribution of the testator's interests. 
 
 

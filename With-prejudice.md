@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 When a court dismisses an action, they can either do so “with prejudice” or “without prejudice.” Dismissal *with prejudice* means that the plaintiff *cannot* refile the same claim again in that court. 
 
 

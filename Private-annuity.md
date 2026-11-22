@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A private annuity is an arrangement where an individual (the “annuitant”) transfers assets to another (the “obligor”) in exchange for regular payments for the remainder of the annuitant’s life (an “annuity”). A private annuity is distinguished from a regular annuity in that in a private annuity the obligor is not in the business of selling annuities. Often private annuities are created between family members, for example, from a parent to a child.
 
 

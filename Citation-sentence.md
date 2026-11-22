@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A citation sentence is a sentence consisting entirely of one or more citations. A citation sentence is used to cite sources and legal authorities that refer to the entire preceding sentence. Citation sentences always begin with a capital letter and end with a period. Semicolons divide multiple sources in a citation sentence. The sentence may or may not begin with a signal.
 
 

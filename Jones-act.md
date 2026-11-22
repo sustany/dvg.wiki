@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Jones Act, also known as the Merchant Marine Act of 1920, is a federal statute establishing support for the development and maintenance of a merchant marine in order to support commercial activity and serve as a naval auxiliary in times of war or national emergency (see 46 USC § 50101). 
 
 

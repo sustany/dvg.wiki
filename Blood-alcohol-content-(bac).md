@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Blood Alcohol Content (BAC) is the level of alcohol (understood as ethanol) circulating in the bloodstream. For example, a BAC level of 0.20% means that a person’s bloodstream contains 0.20g/dL (milligrams per deciliter) of alcohol for every 100 ml of blood.
 
 

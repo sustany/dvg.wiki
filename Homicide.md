@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Homicide is a manner of death, when one person causes the death of another. Not all homicide is murder, as some deaths caused by another person are manslaughter, and some are lawful; such as when justified by an affirmative defense, like insanity or self-defense.  
 
 

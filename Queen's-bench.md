@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Queen’s Bench is one of three divisional courts in the United Kingdom’s High Court that serves both as a court of original and appellate jurisdiction. Queen’s Bench (called Queen or King’s bench depending on who is reigning) covers a wide range of cases from contracts and torts and more specific areas of law. The court typically sits in the Strand, but some of the court’s cases can be heard in a District Registry. The court is the largest division of the High Court, consisting of 73 judges and headed by the President of the Queen’s Bench. Decisions from the court can be appealed to the Court of Appeals or in significant cases, directly to the Supreme Court. In the United States, the decisions of the Queen’s Bench may be cited in U.S. cases because the Queen’s bench used to serve as the highest court in the U.K. and promulgated important common law decisions that impacted American common law. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Rule 144A (formally 17 CFR § 230.144A) is a Securities Exchange Commission (SEC) regulation that enables purchasers of securities in a private placement to resell their securities to qualified institutional buyers (QIBs) under certain conditions. 
 
 

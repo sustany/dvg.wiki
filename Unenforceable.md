@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Description for a contract that will not be enforced by a court even though it is valid.  An unenforceable contract provision is not void, and if the parties perform as stated in the contract, the court will not object.  However, because of reasons such as dubious benefit to any party, or extreme physical hazard to one party, the court will not award any damages for breach.

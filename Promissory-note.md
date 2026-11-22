@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An unconditional promise to pay a certain amount of money to a named party or the holder of the note, or to deposit that money as such persons direct.  A promissory note must be in writing and signed by the maker of the promise.

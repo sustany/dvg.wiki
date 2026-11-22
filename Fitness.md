@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Fitness is the ability and intention of a parent to take care of and raise their child well. The ability of a parent to care for their child is a measure of their ability to provide things such as adequate food, shelter, health care, education, and a safe and supportive environment for the child. A court may also consider aspects of the parents’ lives such as financial, marital, and career stability, physical and mental health, and criminal history. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Ademption by extinction refers to when an intended gift of property through a will fails to transfer those property rights because the property as described in the will no longer belongs to the testator when the will takes effect. 
 
 

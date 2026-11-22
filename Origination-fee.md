@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An origination fee (sometimes referred to as origination “point”) is a fee paid to a lender to process a loan application. The borrower agrees to pay this upfront fee to the lender for setting up the loan or mortgage. The fee is typically a percentage of the loan amount, and typically the fee amount is based on the type of loan and amount of costs associated with the loan’s preparation. 
 
 

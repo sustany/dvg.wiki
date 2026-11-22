@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A court or administrative agency may engage in a rehearing as a subsequent hearing based on the motion or appeal of one of the parties to a lawsuit, petition, or criminal prosecution. Rehearings are usually requested due to newly discovered evidence, an unfortunate and possibly unintended result of the original order, a change of circumstance, or a claim that the judge or agency simply erred in their orders from the original hearing.
 
 

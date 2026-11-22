@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A consumer report is background information collected by consumer reporting agencies and used by employers and creditors in determining whether to hire or loan to an individual. A consumer report can contain a wide variety of information including credit history, past bankruptcy, judicial records, employment records, and even online activity. This information can only be accessed with approval from the individual and is highly regulated by the Fair Credit Reporting Act (FCRA). Some states add restrictions to what can be collected by employers such as credit history. 
 
 

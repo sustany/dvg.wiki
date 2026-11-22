@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Watkins v. United States (1957) is the U.S. Supreme Court case holding that the Due Process Clause of the Fifth Amendment limits Congress’s ability to conduct investigations, namely its ability to require testimony on inquiries unrelated to the charge for which Congress summoned the witness to testify. Find a full opinion here.
 
 

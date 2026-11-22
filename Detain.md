@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In criminal law, to detain an individual is to hold them in custody, normally for a temporary period of time. Police in the United States, under Supreme Court precedent in Terry v. Ohio, may temporarily detain an individual if there is reasonable suspicion that the individual is armed, engaged in, or about to be engaged in criminal conduct. 
 
 

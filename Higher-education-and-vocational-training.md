@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 * Alabama (see generally Title 16)
 * Alaska (see generally Title 14)
 * Arizona (see Title 15, Chapter 13)

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Under the right of survivorship, each tenant possesses an undivided interest in the whole estate. When one tenant dies, the tenant’s interest disappears and the others tenants’ shares increase proportionally and obtain the rights to the entire estate.
 
 

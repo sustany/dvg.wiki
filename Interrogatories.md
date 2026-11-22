@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Interrogatories are written questions sent by one party to another as part of discovery–i.e. the gathering of information in preparation for trial. (The compilation of questions and the individual questions themselves may be referred to as interrogatories.) In federal courts, Federal Rule of Civil Procedure Rule 33 governs the taking of interrogatories.
 
 

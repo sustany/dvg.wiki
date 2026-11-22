@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A memorandum of points and authorities is a document that is filed with a court by a party to support the party’s motion. The submission of a memorandum of points and authorities is usually mandatory whenever a party files a motion. The memorandum generally must include a statement of facts, an introduction of evidence and arguments, a discussion of the relevant case law, statutes, or other secondary materials, a conclusion and signature block.
 
 

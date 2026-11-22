@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 After the monetary final judgment of a lawsuit is issued, the judgment creditor is entitled to collect the judgment debt. If the judgment debtor fails to pay the judgment debtor, the creditor can request the court to enforce the judgment. The court will issue a writ of execution, and a court officer, usually a sheriff in the county where the property is located, will take the judgment debtor’s money or property to pay the creditor. If there’s not enough cash, the court will sell the debtor’s property to pay the debt. This sale is called judicial sale.
 
 

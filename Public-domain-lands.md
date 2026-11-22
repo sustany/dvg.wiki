@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Public domain lands include any land or interest in land owned by the United States and administered by the Secretary of the Interior through the Bureau of Land Management (BLM). Compare with public domain. The BLM timeline describes how the first public domain lands were lands that the Second Continental Congress, under the Articles of Confederation, convinced the states to cede to the federal government. According to the Public Land Foundation, two-third of the original 1.8 billion acres of U.S. public domain lands were transferred to individuals, corporations, and states.
 
 

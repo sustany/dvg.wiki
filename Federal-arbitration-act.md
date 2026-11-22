@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Federal Arbitration Act is a federal statute, codified at 9 U.S.C. §§ 1-16,  that protects the integrity of many arbitration agreements by deeming them valid, irrevocable, and enforceable. As a result of this law, courts do not have the authority to set aside arbitration awards if the arbitration agreement is valid. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A contractual agreement that designates the court and location where the parties would like to have their legal dispute decided is commonly known as a "forum selection clause."
 
 

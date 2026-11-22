@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Note: This article addresses the international humanitarian law, or law of war. For information on immigration and links to the 1951 Convention and 1967 Protocol Relating to the Status of Refugees, see the article about Immigration.*
 
 

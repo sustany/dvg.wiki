@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An installment contract is a single contract that is completed by a series of performances–such as payments, performances of a service, or delivery of goods–rather than being performed all at one time. Installment contracts can provide that installments are to be performed by either one or both parties. For example, a contract could provide that a buyer would pay a lump sum for goods that would be delivered over a period of time, that a seller would deliver products but receive payment over a period of time, or that a seller would deliver products over a period of time and receive payment after each delivery.
 
 

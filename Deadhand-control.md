@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Deadhand control refers to individuals controlling how their property will be used after their death through different mechanisms. Historically, deadhand control has been criticized and limited as wealthy individuals attempted to make their wealth carry on for many generations. The rule against perpetuities is the most famous way laws reduced the ability to use legal mechanisms like wills to control the use of property after death. The rule prevents perpetual control of property after death and has been in existence for hundreds of years. Many states no longer use the rule against perpetuities, but generally, states still prevent endless deadhand control in their laws. Individuals have many ways though to extend control of their property after their death including the use of specialty trusts like dynasty trusts that attempt to carry on wealth to multiple generations. 
 
 

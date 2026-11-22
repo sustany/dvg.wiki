@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The informed consent doctrine is a legal principle that holds healthcare providers accountable for ensuring that their patients are fully informed about any medical procedures or treatments before they agree to them. The idea behind this principle is that individuals have the right to make informed decisions about their own health and that these decisions should be based on accurate and complete information.
 
 

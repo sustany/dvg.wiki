@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Generally, a majority means a number greater than half of the total, in other words more than 50%. During elections, this is called an absolute majority. Candidates could also only require a relative majority or a qualified majority, depending on the office a candidate is running for. A relative majority–also known as a plurality–means a candidate needs the most votes to win, which is does not always require over 50%. A qualified majority–also called a super majority–requires a greater percentage than an absolute majority and is generally required when voting on particularly important issues.
 
 

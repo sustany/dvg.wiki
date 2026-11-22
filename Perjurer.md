@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A perjurer is a person who has committed the crime of perjury; that is, they have knowingly lied or given misleading testimony–either written or verbal–after swearing an oath to be truthful. According to 18 U.S.C. § 1621, this oath must have been administered “before a competent tribunal, officer, or person” in the course of any case that authorizes the administration of an oath. This can include courts, grand juries, and Congress, among other agencies. Further, a person can become a perjurer if they sign a document “under penalty of perjury” stating that all of its contents are “true and correct,” pursuant to 28 U.S.C. § 1746.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Section 8 refers to the Housing Choice Voucher Program, a federally funded program that seeks to help low-income families rent housing in the private market. The Housing Choice Voucher Program is administered at the federal level by the Department of Housing and Urban Development (HUD) and at the state local level by Public Housing Agencies (PHA).
 
 

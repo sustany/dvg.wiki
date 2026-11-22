@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Administrative expenses are defined under §507(a)(1) of the U.S. Bankruptcy Code which states that claims that are given first priority distribution are those claims allowed as administrative expenses under §503(b). Administrative expenses have the highest priority among creditor claims in bankruptcy.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A shareholder (stockholder) derivative action (suit) is a lawsuit brought by a shareholder or group of shareholders on behalf of the corporation against the corporation’s directors, officers, or other third parties who breach their duties.The claim of the suit is not personal but belongs to the corporation. A shareholder can only sue when the corporation has a valid cause of action but has refused to use it, and the damage awards of the suit come to the corporation instead of the shareholder. The shareholder may ask for a reasonable cost paid for litigation.
 
 

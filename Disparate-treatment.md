@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Disparate treatment occurs when individuals who are members of a protected class are treated differently than others by an employer. The term disparate treatment has been defined by courts in varying manners. For example, in Monson v. Rochester Athletic Club, the court noted that “in ‘disparate treatment’ discrimination, the employer simply treats some people less favorably than others because of their race, color, religion, sex, or national origin”.  In DeJung v. Superior Court, the court defined disparate treatment as “intentional discrimination on prohibited grounds.”
 
 

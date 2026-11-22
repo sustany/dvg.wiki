@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Force majeure is a provision in a contract that frees both parties from obligation if an extraordinary event directly prevents one or both parties from performing. A non-performing party may use a force majeure clause as excuse for non-performance for circumstances beyond the party's control and not due to any fault or negligence by the non-performing party. However, mere impracticality or unanticipated difficulty is not enough to excuse performance. Indeed, courts generally do not recognize economic downturn as a force majeure event. This is because economic hardships occur regularly in business, and as a result, may be appropriately and preemptively dealt with by allocating its risk through the terms of the contract. As such, force majeure events are often labeled as "acts of god" and include both natural and man-made events like fires, floods, storms, war, and labor disputes. 
 
 

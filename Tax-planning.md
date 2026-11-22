@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Tax planning is when a taxpayer makes use of the tax law to pay the least amount of taxes possible. Tax planning consists of the analysis of the tax payer’s financial situation in order to pay the lowest tax. Usually, tax planning consists in maintaining the taxpayer in a certain tax bracket in order to reduce the amount of taxes to be paid, which can be done by manipulating the timing of income, purchases, selecting retirement plans, and investing accordingly.
 
 

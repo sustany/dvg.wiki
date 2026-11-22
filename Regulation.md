@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A Regulation is an official rule. In the Government, certain administrative agencies have a narrow authority to control conduct, within their areas of responsibility. These agencies have been delegated legislative power to create and apply the rules, or "regulations". Derived from "regulate".

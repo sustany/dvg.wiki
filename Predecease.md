@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Predecease means either to die before another person does, or to fail to survive another person. It is significant within the field of estates and trusts law when someone who is intended to be included as a beneficiary in a will predeceases the person drafting that will, the testator. Most jurisdictions have adopted some form of antilapse statute in order to prevent a bequest from lapsing in this scenario. 
 
 

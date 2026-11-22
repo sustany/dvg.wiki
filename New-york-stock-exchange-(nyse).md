@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The New York Stock Exchange (NYSE) is a New York City-based public marketplace for trading stock. It is the largest stock exchange in the world based on market capitalization. 
 
 

@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A response to a Wells Notice.  A Wells Notice warns a person or business of possible enforcement action by the U.S. Securities and Exchange Commission (SEC).  In a Wells Submission, the person or business so warned has the opportunity to present facts and legal arguments to convince the SEC that no action should be brought.

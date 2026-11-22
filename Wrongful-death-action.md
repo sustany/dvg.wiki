@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A civil action against someone who can be held liable for a death.  Any tortious injury that caused someone's death may be grounds for a wrongful death action.  Under the common law, a claim for wrongful death had to be brought by the decedent's survivors (usually close relatives only); modern wrongful death statutes have modified that rule.

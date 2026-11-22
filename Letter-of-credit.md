@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Letter that a bank issues that authorizes the bearer to draw a certain amount of money from the bank, its branches, or other banks or agencies with which it is associated.  In the law of secured transactions, letters of credit are not accounts.

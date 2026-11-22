@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *A fortiori* signals an argument that it is based on an even stronger argument. In Latin, the term literally means ‘from [the] stronger’. A fortiori is generally used to suggest that an argument is based on another argument so strong as to make it unanswerable. An argument *a fortiori* may be rebutted, however, by challenging whether such a conclusion may truly be drawn from the stronger argument.
 
 

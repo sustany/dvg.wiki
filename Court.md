@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A court is any official tribunal presided over by one or several judges in which legal issues and claims are heard and determined. The U.S. system is composed of federal courts and state courts. Article III, Section I of the U.S. Constitution establishes the U.S. Supreme Court as the highest court of the land. The Supreme Court has appellate jurisdiction over almost any case involving a constitutional or federal issue. The Supreme Court also has original jurisdiction over cases between two or more states and involving ambassadors and other public ministers.
 
 

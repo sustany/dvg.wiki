@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A field sobriety test helps determine if a person has been driving while intoxicated. A law enforcement officer who suspects intoxicated driving has the driver pull over to the side of the road and exit the vehicle. Afterwards, the driver performs a series of tasks that measure if the driver has the physical and mental proficiency to operate a motor vehicle, such as balance, coordination, and multitasking. 
 
 

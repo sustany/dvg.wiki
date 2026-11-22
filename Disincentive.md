@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A disincentive is a something that persuades parties not to engage in certain conduct. Laws often create intentional and unintentional disincentives through criminal penalties, civil liability, and tax provisions. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Corporate opportunity refers to the fiduciary duties of senior executives and directors of corporations to not take business opportunities away from the corporation for their own benefit. The doctrine of corporate opportunity dictates the broad principle that executives should not abuse their positions within the corporation as it is their job to act in the best interests of the corporation. 
 
 

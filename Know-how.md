@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Know-how refers broadly to any non-public information that individuals or companies acquire regarding how to or more easily use something in a business. The term is extremely broad and its nature depends on the knowledge being discussed. Usually, know-how describes knowledge that increases the benefits or reduces the burdens of using something. This can describe the actual creation of a product or something more strategic like the management of a business.
 
 

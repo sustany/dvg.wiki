@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Grantor-Retained Unitrust (GRUT) is a form of Grantor-Retained Trust set up by individuals to reduce taxes on an estate. To create a GRUT, a grantor creates an irrevocable trust that is for a limited period of time, paying taxes at the outset of the trust. The grantor receives annuity payments equal to a percentage of the fair market value of the trust assets, according to rates set by Internal Revenue Service (IRS) regulations (in contrast to GRATs which receive a non-variable amount as annuities). At the end of the trust’s lifetime, the assets are passed to the beneficiaries without estate or gift taxes. 
 
 

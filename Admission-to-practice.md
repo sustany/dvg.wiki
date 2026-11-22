@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Admission to the practice of law (admission to the bar of a state) is governed by rules and regulations promulgated solely by a state's courts, legislatures, and/or bar association. The rules must not violate the constitutional requirements of due process and equal protection in the Fourteenth Amendment or be unrelated to one's ability to practice law.
 
 

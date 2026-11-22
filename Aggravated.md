@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An aggravated crime or tort is one that is committed under circumstances that allow for increased punishments over what the crime/tort would usually receive. Circumstances necessary to raise a standard crime to the aggravated variant of that crime are typically laid out in statute. 
 
 

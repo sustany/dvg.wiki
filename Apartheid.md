@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Apartheid refers to the implementation and maintenance of a system of legalized racial segregation in which one racial group is deprived of political and civil rights. Apartheid is a crime against humanity punishable under the Rome Statute of the International Criminal Court. 
 
 

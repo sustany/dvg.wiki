@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Common property refers to property owned by more than one entity. Because of this shared ownership, an individual party’s degree of control over common property is less than it would be if they owned that property alone. Common property is found in a variety of scenarios:  
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Dissolution of marriage is the legal process that terminates a marriage. Divorce and dissolution are often used interchangeably, but these terms have different legal meanings. Dissolution of marriage can be thought of as being similar to no-fault divorce - meaning that when a couple files for a dissolution, neither of them are required to show any evidence of wrongdoing. 
 
 

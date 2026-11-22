@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Marginal tax rate is a percentage of tax that a person incurs on the next dollar of income, as opposed to flat taxes that charge the same rate regardless of one’s income. A system that uses marginal tax rate requires a taxpayer with a higher income to pay a greater percentage of tax as specified in the income tax bracket. This way, the system seeks to place a higher tax burden on households with greater income and protects low-income taxpayers.
 
 

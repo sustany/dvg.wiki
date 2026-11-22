@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Inurement is an older term for “benefit.”  See inure. The specific difference between the inure and inurement is that inure refers to the action granted, specifically to vest. On the other hand, inurement is the actual aspect itself, or in other words, the benefit.
 
 

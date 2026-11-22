@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Condemnation in the legal sense refers to when a government exercises its eminent domain powers to seize private property for public use. Both local/state governments and the Federal Government have the authority to condemn property.  
 
 

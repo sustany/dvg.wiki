@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Where two or more defendants acting in concert injure the plaintiff or when two or more defendants acting independently injure the plaintiff and the resulting damage cannot be allocated to a particular defendant all of the defendants are liable for entirety of plaintiff’s injury as well as the entire amount of  judgment. So, each defendant is severally and fully responsible for the harm, even though all defendants are jointly responsible for it.
 
 

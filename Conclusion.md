@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 We here at the Legal Information Institute hope you enjoyed this quick review of some of the highlights of the 2014 – 2015 Supreme Court term, used to elucidate the various roles our Supreme Court plays within the American system of justice. We look forward to providing you with previews of the issues and arguments at the center of each case for the upcoming term. And, as always, we will re-publish and transmit out via email, Facebook, and Twitter each decision as soon as the Court rules.

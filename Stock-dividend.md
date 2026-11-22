@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A Stock dividend refers to corporate dividends compensating shareholders or employees in the form of stocks instead of money. Companies issue stock dividends typically in the form of a certain percentage per share. For example, a company may issue a stock dividend of 3%, meaning that someone with 100 shares would receive three more shares. Stock dividends may be an attractive form of compensation for corporations because it does not involve spending cash, and stockholders may prefer a stock dividend because it can receive capital gains tax treatment, unlike cash dividends. 
 
 

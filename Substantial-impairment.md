@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Under Article 2 of the Uniform Commercial Code, when dealing with installment contracts for the sale of goods, substantial impairment is the standard used to determine if a buyer has the right to reject tender by the seller, where tender is not perfect. A buyer has the right to reject an installment if the defect in the installment substantially impairs the installment and cannot be cured. Furthermore, if a defect in the installment substantially impairs the value of the entire contract, then the buyer has the right to reject the entire contract.

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Domestic partners refers to two persons engaged in a commitment (generally, a civil union) that is legally equivalent to marriage. Individuals generally decide to enter domestic partnership because they wish to avoid marriage or because they are barred from marriage. Entering into civil union allows such individuals to obtain benefits and protections that are identical to or that resemble those available to married couples.
 
 

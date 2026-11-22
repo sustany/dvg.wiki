@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In general, a partner is a co-owner or investor in a business, called a partnership, who shares profits from that partnership with at least one other person and is involved with its operations. Partners are agents of the partnership and may enter into contracts on behalf of the partnership.
 
 

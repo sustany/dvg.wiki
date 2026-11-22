@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Transsexual is an antiquated term used for someone whose gender identity/sex does not match their sex assigned at birth. As explained by the Gender Equality Law Center, someone who is “transsexual is a person who identifies psychologically as a gender/sex other than the one to which they were assigned at birth. Transsexuals often wish to transform their bodies hormonally and surgically to match their inner sense of gender/sex.”
 
 

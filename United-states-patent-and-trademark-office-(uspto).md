@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The United States Patent and Trademark Office (USPTO) is the federal agency responsible for granting U.S. patents and registering U.S. trademarks. The USPTO is the sole entity capable of granting patents and trademarks legally recognized in the United States. 
 
 

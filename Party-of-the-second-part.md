@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Party of the second part indicates the party mentioned second in documents such as deeds and contracts in order to avoid repeating their names. The first party is referred to as the “party of the first part”.
 
 

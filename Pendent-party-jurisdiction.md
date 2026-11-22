@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Pendent party jurisdiction is a form of supplemental jurisdiction codified by 28 U.S.C. § 1367. Pendent party jurisdiction was a doctrine asserting that, if federal jurisdiction exists for a claim, the federal district court has the power to decide not only the federal question involved but also any other questions – whether federal or state in nature – that must be resolved in order to decide the claim. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The audit committee is a committee composed of a company’s board of directors in charge of overseeing the company’s auditors, financial reporting, and disclosures. 15 U.S.C. § 78c(a)(58) defines an audit committee as “a committee (or equivalent body) established by and amongst the board of directors of an issuer for the purpose of overseeing the accounting and financial reporting processes of the issuer and audits of the financial statements of the issuer.” 
 
 

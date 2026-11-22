@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Writ of attachment refers to court approved seizures of defendant property early in a case to ensure the plaintiff can receive adequate damages. In order to receive a writ of attachment, a plaintiff must meet certain requirements, and the court must ensure that the due process protections of the defendant are protected. If the requirements are met, the court will order a writ of attachment that allows a sheriff or marshal to seize property or place a lien on property until the end of the case. If the plaintiff wins, the property will be used to pay damages to the plaintiff. Often, plaintiffs will be required to post a bond in case the plaintiff loses and the defendant becomes harmed by the writ of attachment.
 
 

@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A pleading that sets forth transactions or occurrences or events which happened since the date of the pleading, with the purpose of supplementing it. The court may permit these through motion. Even if the original pleading was defective, it may still be supplemented.

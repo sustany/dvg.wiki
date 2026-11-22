@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Incompetency is a lack of physical or intellectual ability, or to be deemed unqualified of doing something or taking responsibility. Such inability is usually caused by a mental illness or disability. 
 
 

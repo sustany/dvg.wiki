@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An offset is something used to counter-balance something else.  This is often seen in a financial context where one sum offsets another amount.  It can also be referred to as a “setoff” especially when concerning money. For example, if Party A owes Party B $30, but Party B owes Party A $20, the second amount would offset the first (money owed against money owed), which reduces the amount of money that Party A owes B to only $10.  In the context of a lawsuit, this would be raised by a counterclaim filed by a defendant.  By claiming an offset, the defendant does not necessarily deny the plaintiff's original demand, but seeks to reduce the amount of money owed to the plaintiff by the amount that the plaintiff owes to the defendant.  If not raised as a counterclaim, an offset could also be used as a defense to reduce damages by an amount that the defendant already paid the plaintiff. In business, an extra reserve may be used to offset a loss.
 
 

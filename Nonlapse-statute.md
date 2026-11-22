@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A phrase interchangeable with lapse statute or more commonly referred to as an antilapse statute; a statute under estates and trusts law that sets forth the procedure that applies when a devisee predeceases a testator to prevent a bequest from lapsing. In other words, when a beneficiary named in a will dies before the person who is devising that property, the gift intended for that beneficiary passes through succession to the beneficiary’s descendants.
 
 

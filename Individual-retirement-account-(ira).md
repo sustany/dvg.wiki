@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Individual retirement accounts (IRA) allow employees to create personal retirement accounts that receive the tax benefits of an employee sponsored 401k plan. IRAs can be created at many banks and investment companies with a variety of investment options unlike employer controlled 401ks. An employee can contribute up to a certain amount each year set by the Internal Revenue Service (IRS) that does not incur taxes until the person withdraws the money from the account. The limits are $6,000 for employees in 2022, and individuals aged 50 and over can contribute an extra $1,000 each year. 
 
 

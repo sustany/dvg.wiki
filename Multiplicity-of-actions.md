@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In civil procedure, the term “multiplicity of actions,” or “multiplicity of suits”, refers to the bringing of multiple lawsuits that raise the same issue(s) and that could have been brought in one action.  The law generally seeks to avoid multiplicity of actions because inconsistent outcomes could result.  Additionally, allowing for unnecessary multiple suits is “a harm to society's legitimate interest in judicial efficiency. Courts are a public resource, providing publicly financed resolution of private disputes.”  
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A contract implied in fact consists of obligations arising from a mutual agreement expressed not through words but implied through actions. To support a contract implied in fact, facts and circumstances surrounding the actions must show a mutual intent to contract. Contracts of this sort are legally enforceable and are true contracts, meaning they can supersede or modify written contracts on the same topic. 
 
 

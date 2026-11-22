@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Title VII of the Civil Rights Act of 1964 is a federal employment law that prohibits employment discrimination based on race, color, religion, sex (including pregnancy), and national origin. Title VII gives employees a private right to action. However, such claims cannot be brought against a specific individual, such as a supervisor. Rather, employers are subject to vicarious liability to violations caused by its managing employees. Adverse employment actions and hostile work environments are examples of circumstances that can support a claim under Title VII. 
 
 

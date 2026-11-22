@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A type of contract that is verbally created or verbally modified without being recorded in writing. Such contracts are sometimes called parol contracts. Oral contracts may fail under different circumstances as set forth by the various statutes of frauds in each state or under the UCC, which each require that certain oral contracts or certain terms included therein be memorialized in writing to be considered valid.    
 
 

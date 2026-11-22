@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Quasi-community property is the property spouses acquired when they were not domiciled in a community property state. Community property states (i.e. Arizona, California, Idaho, Louisiana, Nevada, New Mexico, Texas, Washington, and Wisconsin - Alaska allows spouses to choose whether to apply the community property approach or not) apply quasi-community property to regulate property located outside the court’s jurisdiction in probate or divorce. Like community property, the quasi-community property will be allocated equally between spouses.
 
 

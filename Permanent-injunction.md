@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A permanent injunction is a court order requiring a person to do or cease doing a specific action that is issued as a final judgment in a case. A court will issue a permanent injunction only where money damages will not suffice. Failure to comply with an injunction may result in being held in contempt of court, which in turn may result in either criminal or civil liability.
 
 

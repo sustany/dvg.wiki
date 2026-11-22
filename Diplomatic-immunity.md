@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Diplomatic immunity is a status granted to a diplomat that exempts them from the laws of a foreign jurisdiction. It must be noted that immunity is a privilege of the state that a diplomatic agent represents. As such, a person cannot allege breach of immunity if the sending state does not contest a violation. 
 
 

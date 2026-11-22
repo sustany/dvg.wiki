@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Constitutional avoidance is the doctrine that, if possible, the Supreme Court should avoid ruling on constitutional issues, and resolve the cases before them on other (usually statutory) grounds.
 
 

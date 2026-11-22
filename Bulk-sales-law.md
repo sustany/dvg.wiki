@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Bulk sales laws are the regulations applicable to a bulk sale, which may contain special rules and procedures that buyers and sellers must follow when a bulk sale transaction takes place. 
 
 

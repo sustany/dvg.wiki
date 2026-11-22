@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Internal Revenue Code (IRC)  is the domestic portion of federal statutory tax law in the United States, and is under Title 26 of the United States Code (USC). The IRC has 11 subtitles, including income taxes, employment taxes, coal industry health benefits, and group health plan requirements. The implementing agency of IRC is the Internal Revenue Service (IRS).
 
 

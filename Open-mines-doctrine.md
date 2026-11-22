@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In property law, a doctrine that permits a tenant to commit voluntary waste on a piece of land by depleting it of natural resources when mining was previously done on the land and mines were currently open at the time the tenant took possession of the land. In this situation, a tenant is allowed to continue mining on the land, but can only continue to mine in the open mines already in existence and cannot open any new mines on the land.

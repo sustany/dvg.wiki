@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Justiciable refers to a matter which is capable of being decided by a court. Justiciable means that a case is suitable for courts to hear and decide on the merits. On the other hand, if a case is not justiciable, the court must dismiss it. 
 
 

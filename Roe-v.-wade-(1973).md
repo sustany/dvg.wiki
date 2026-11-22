@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Roe v. Wade* is the Supreme Court case that held that the Constitution protected the right to an abortion prior to the viability of the fetus. In 2022, the Supreme Court reversed *Roe* and*Planned* *Parenthood of Southeastern Pennsylvania v. Casey* (see entries on *Dobbs v. Jackson* (2022) and abortion for further details).
 
 

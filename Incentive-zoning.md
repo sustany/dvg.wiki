@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Incentive zoning is a land-use regulation strategy that allows property owners to receive certain benefits or exemptions from zoning restrictions in exchange for meeting certain public goals or objectives. It essentially provides an economic incentive for property owners to undertake certain activities that benefit the community.
 
 

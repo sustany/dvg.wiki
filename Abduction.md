@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Abduction means the taking of a person against their will, generally by means of persuasion, fraud, or force. Some jurisdictions also require that the abductee (the person who is abducted) be a child or that that the abductor intend to marry or harm the abductee or subject them to prostitution or trafficking. Generally, states will differentiate abduction from child abduction depending on age. For instance, in California jury instructions, the essential factual elements disseminated to jurors for abduction require the plaintiff to be 65 years of age or older/a dependent adult.  
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Out of court means “not before the court.” Actions, including negotiations between parties or their attorneys, without any direct involvement of a judge or the judicial system.  For example, a settlement between the parties made out of court which they may present to the court for inclusion in a judgment. Additionally, in criminal cases, identification made at lineup is referred to as “extrajudicial or out-of-court identification,” whereas identification at trial is referred to as “judicial or in-court identification.” 
 
 

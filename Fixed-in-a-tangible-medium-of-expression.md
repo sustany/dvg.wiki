@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 “Fixed in a tangible medium of expression” is one of the requirements for receiving copyright protection for a work under the Copyright Act in 17 U.S.C. § 102(a). In order to apply for copyright protection, a work must fulfill all the requirements of being fixed in a tangible medium of expression which has different elements that may be confusing for different types of works. 
 
 

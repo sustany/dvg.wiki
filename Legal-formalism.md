@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A theory that legal rules stand separate from other social and political institutions.  According to this theory, once lawmakers produce rules, judges apply them to the facts of a case without regard to social interests and public policy.  In this respect, legal formalism differs from legal realism.  Either theory can be understood in a descriptive way, prescriptive way, or both ways at once.

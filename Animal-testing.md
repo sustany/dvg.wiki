@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Animal testing refers to the use of animals for scientific research. They can be used in scientific research for a variety of purposes, including studying biology, psychology and disease, testing pharmaceutical products, and cosmetics, among other products. Because such experiments are likely to cause suffering and death to animals, they are regulated to varying degrees in different countries and have generated ethical controversy.
 
 

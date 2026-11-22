@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Armed Career Criminal Act (ACCA) of 1984 imposes a minimum sentence of 15 years in prison for anyone with at least 3 previous violent felony or serious drug offense convictions who illegally possesses a firearm. Like other “three strikes” laws, this statute was designed to deter and punish recidivism. 
 
 

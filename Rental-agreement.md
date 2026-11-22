@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A rental agreement is a contract (written or oral) under which a landlord allows a tenant to use and occupy its property for short time periods. Commonly, a rental agreement has a monthly duration to the extent it expires and is renewed by the parties each month. In exchange for the tenancy, the tenant makes the agreed rental payment to the landlord.
 
 

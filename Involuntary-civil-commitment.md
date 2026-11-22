@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Involuntary civil commitment refers to the legal process by which individuals are admitted into a treatment facility or supervised outpatient treatment against their wishes. This can be done for various reasons, including mental illness, serious developmental disability, and/or substance abuse as defined by current statutes.
 
 

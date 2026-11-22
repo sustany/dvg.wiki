@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A penalty clause is a contractual clause that imposes liquidated damages that are unreasonably high and represent a punishment for breach, rather than a reasonable forecast of damages for the harm that is caused by the breach, are referred to as penalty clauses.  These clauses allow parties, at the time of contracting, to agree to their respective damages liability if they later breach. While liquidated damages clauses are generally enforceable, courts do not enforce penalty clauses. 
 
 

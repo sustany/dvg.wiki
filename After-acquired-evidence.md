@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 After-acquired evidence is evidence discovered after an employee is fired, that shows the employee’s misconduct during their employment would have eventually led to termination. In Mckennon v. Nashville Banner Publishing Co., the Supreme Court held that after-acquired evidence can be presented by the employer to limit the amount of damages the employee receives in a lawsuit. For example, if an employer found out the employee was embezzling funds from the company, this could limit the amount of damages the employee would receive in a subsequent discrimination claim against their employer.
 
 

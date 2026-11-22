@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Fair use is a type of affirmative defense in copyright law. Regulated under 17 USC §107, the congress list four factors in deciding if a use of the original work is a fair use. The four factors are: 1) the character and purpose of the use; 2) the nature of the original work; 3) the amount taken from the original work; and 4) the market effect to the original work. Court will weigh the four factors before making a decision. Because none of the factor is determinative, court will balance each factor. If the court found fair use, the defendant would be not liable for the infringement.
 
 

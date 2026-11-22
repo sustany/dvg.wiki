@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 #### 1. EU Treaties and Charters
 
 A foundational statement of European values in relation to privacy vis-à-vis electronic communications, telecommunications, and commercial solicitation is set forth in Articles 7 and 8 of the Charter of Fundamental Rights of the European Union. Article 7 provides for the European analog to the U.S. "right to be left alone": "Everyone has the right to respect for his or her private and family life, home, and communications." Article 8 sets forth basic rights relating to personal data protection. Strong rights of personal data protection and "respect for private life" are thus enshrined in the Charter under the overarching concepts of personal dignity and freedom. This "respect for private life" is also enshrined in Article 8 of the European Convention for the Protection of Human Rights and Fundamental Freedoms.

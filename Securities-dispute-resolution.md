@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Dispute resolution methods, including mediation and arbitration, are non-judicial processes for settling disputes between two or more parties. In the securities industry, mediation and arbitration are very common. Formal litigation in court is rarely available to investors. The Court’s decision in Shearson/American Express, Inc. v. McMahon, 482 U.S. 220, 107 S.Ct. 2332 (1987), authorized the use of arbitration for the settlement of disputes relating to the securities industry. Additionally, SEC Rule 12 provides for arbitration of “any dispute, claim or controversy between parties … arising in connection with the securities business of such parties.” Since then, most new account agreements include an arbitration clause that refers the matter to arbitration.
 
 **Mediation**

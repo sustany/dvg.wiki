@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Excise Tax is a tax on a specific item, belonging to a special class of items. The classes of items are frequently specialty or luxury items, such as tobacco, fuel, and alcohol. Such taxes may be imposed on the manufacturer, retailer, or consumer, depending on the specific tax. Some excise taxes, such as property taxes and excise tax penalties on certain retirement account activity, can be levied directly from the customer.
 
 

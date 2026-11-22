@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 If a power is mandatory, then there is a duty to exercise it. A mandatory power of appointment can be contrasted with a discretionary power of appointment. If the power holder fails to exercise the mandatory power of appointment, the court must step in and execute the power by distributing all of the property in favor of the persons in whose favor the power may have been exercised. 
 
 

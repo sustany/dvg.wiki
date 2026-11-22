@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Doing business is a term used when an out-of-state entity operates in a state extensively enough to where they can be subject to that state’s jurisdiction. It is often found in states’ long-arm statutes.  
 
 

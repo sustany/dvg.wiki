@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A C corporation is any corporation that does not qualify or elect to be an S corporation under the Internal Revenue Code. A C corporation is a legal structure for a corporation where the company’s assets are separate from the owners’ assets. The owners of a C corporation are the shareholders. Shareholders contribute the money or assets the corporation uses to conduct its business and the corporation issues shares of its stock to shareholders as evidence of ownership.  Shareholders are entitled to any dividends the corporation pays, and if the corporation liquidates, they are entitled to all of the corporation's assets after all creditors are paid. 
 
 

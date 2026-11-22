@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Pretrial Discovery is a stage in civil and some criminal actions where parties exchange information on the evidence that will be presented in court. The broad purpose of pretrial discovery is to ensure that parties in a lawsuit have mutual knowledge and access to all relevant facts that are essential to litigation. This makes certain that lawsuits are decided on the basis of the facts themselves, rather than whether facts have been concealed. 
 
 

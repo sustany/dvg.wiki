@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A Real Estate Investment Trust (REIT) is a company that invests in income-generating real estate. REITs are held by shareholders, who receive dividends from the various real estate investments that the company makes. One main draw for investors to become shareholders in a REIT is that they enable smaller investors who cannot made diversified real estate investments on their own to purchase a securitized share in a REIT, which does have a diversified portfolio of real estate assets. That is, just as a mutual fund allows an investor to buy a share in the fund—which has a diversified stock portfolio, instead of purchasing all the share represented in the fund—so to a REIT enables investors to buy a share in the REIT, which has diversified real estate asset holdings, so that investors do not have to purchase all the real estate assets that the REIT holds.
 
 

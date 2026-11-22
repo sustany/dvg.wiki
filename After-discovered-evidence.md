@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 After-discovered evidence, or newly discovered evidence, is evidence which existed at the time of the original trial but was only discovered after the conclusion of the trial. After-discovered evidence is an issue predominantly in criminal proceedings and may be used as the basis for a motion for a new trial. 
 
 

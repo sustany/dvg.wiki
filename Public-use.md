@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The right of the public to use property that was once privately owned after it has been taken by the federal or state government through its eminent domain power. The Takings Clause of the Fifth Amendment establishes the government’s power to take privately owned land, so long as the owner is fairly compensated, and it mandates that any property taken (or “condemned”) must be for a *public use*.
 
 

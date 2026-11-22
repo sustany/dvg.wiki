@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Documentary evidence is a broad term in evidence law that can include almost any document introduced in trial that is on paper. For example, GA Code § 17-5-32 contains an extensive list of what the state considers documentary evidence: “the term ‘documentary evidence’ includes but is not limited to writings, documents, blueprints, drawings, photographs, computer printouts, microfilms, X-rays, files, diagrams, ledgers, books, tapes, audio and video recordings, and papers of any type or description.”
 
 

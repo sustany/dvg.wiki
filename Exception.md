@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Exception is a thing, concept, or person that does not follow the rule, or is excluded from the general statement/condition. Some common uses of the term “exception” in a legal sense include: 
 
 

@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A Latin term meaning the "law of [the] place".  The principle that the law of the place giving rise to particular rights is the law that governs the rights of parties to a legal proceeding.

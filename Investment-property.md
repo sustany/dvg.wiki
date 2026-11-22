@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Property that is not occupied by the owner, but is generally  purchased specifically in order to generate profit through rental income and/or capital gains.  Under the Uniform Commercial Code, Article 9, such property is not considered an account.

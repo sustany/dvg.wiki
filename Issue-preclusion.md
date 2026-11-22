@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Issue preclusion, also called collateral estoppel, means that a valid and final judgment binds the plaintiff, defendant, and their privies in subsequent actions on different causes of action between them (or their privies) as to same issues actually litigated and essential to the judgment in the first action. The four essential elements to decide if issue preclusion applies are: 1) the former judgment must be valid and final; 2) the same issue is being brought; 3) the issue is essential to the judgement; 4) the issue was actually litigated.
 
 

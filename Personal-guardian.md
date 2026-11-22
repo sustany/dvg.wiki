@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A personal guardian is an individual, appointed by a court, who has custody of the ward (generally, a person who is a minor or legally incompetent) and the authority to make personal decisions for the ward. 
 
 

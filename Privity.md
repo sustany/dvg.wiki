@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Privity is established when there is a substantive legal relationship between two or more parties. Typically, this relationship involves a mutual interest, such as the same loss, the same measure of damages, or the same or nearly identical issues of fact and law. 
 
 

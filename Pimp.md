@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 “Pimp” is a non-legal term used to refer to a person who procures a prostitute for a customer and receives earnings from the prostitute’s services. Pimps are also commonly referred to as “panderers” and “procurers.” 
 
 

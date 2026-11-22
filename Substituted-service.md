@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 When filing any documents with the court, the party filing the paper(s) must “serve” the other party with a copy of it. Serving a document means making sure that the person whose rights are being litigated (i.e., fought over) receives a copy of the document. The purpose of service is to make sure that anyone whose rights are at stake has notice of what is going on in court regarding those rights. Keeping all the parties informed of events affecting their rights is a critical aspect of due process. 
 
 

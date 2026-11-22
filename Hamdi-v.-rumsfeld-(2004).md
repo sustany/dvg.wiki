@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Hamdi v. Rumsfeld, 542 U.S. 507*, is a U.S. Supreme Court case in which the Court ruled that even people detained as enemy combatants have the constitutional right to challenge their detention before a neutral decision maker. 
 
 

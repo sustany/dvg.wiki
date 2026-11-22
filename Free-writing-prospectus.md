@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A free writing prospectus (FWP) is a written communication regarding securities being publicly offered disseminated by the issuer during the waiting period of an initial public offering (IPO)  that discloses information that would not be included in the registration statement. Rule 405 of the Securities Act defines a free writing prospectus as any written offer to sell securities made by means other than a final prospectus, a preliminary prospectus, a written communication made in reliance of Rule 167 or Rule 426, or any written communication delivered together with the final prospectus. 
 
 

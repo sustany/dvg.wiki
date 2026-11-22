@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Quiet enjoyment is the right to inhabit or use certain property without disturbance. This term is most frequently used in property law, where the right to quiet enjoyment protects tenants from intrusions and guarantees certain basic necessities of a home. Moreover, in states such as California, quiet enjoyment protects tenants from not only landlords personally, but neighbors under the landlord as well. 
 
 

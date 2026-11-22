@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Clear title is a title free of claims or disputes about the ownership. Claims, doubts, or disputes about ownership often arise from liens or encumbrances. 
 
 

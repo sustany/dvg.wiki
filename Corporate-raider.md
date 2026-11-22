@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Corporate raider refers to the practice of obtaining a controlling share of a corporation, then proceeding to sell off that company’s assets or force a merger with another company. The proceeds of any sold assets are subsequently divided among the shareholders. A corporate raider occurs when a party believes a company’s parts are worth more than the sum of its whole. 
 
 

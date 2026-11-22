@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Accounting is the practice of accurately and timely recording, analyzing, summarizing, and classifying financial transactions of a business. Commonly, those financial transactions are recorded in a set of financial records called financial statements. 
 
 

@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A fact that must be accepted for a claim or defense to prevail.  For instance, a jury must accept the ultimate fact that X caused Y's death to convict X of a homicide offense.  An ultimate fact is usually inferred from a number of supporting evidentiary facts.

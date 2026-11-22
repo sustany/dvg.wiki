@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 344 U.S. 590 (1953)The Supreme Court held that the Attorney General did not have the authority to order the permanent exclusion and deportation of a lawful permanent resident of the United States without providing notice of the charges against him and the opportunity to be heard. Read the opinion here.
 
 The petitioner in the case was a permanent resident alien who was temporarily excluded on the basis of a regulation that gave the Attorney General authority to do so based on confidential information and without a hearing. The Attorney General later made the exclusion permanent, claiming that his entry was prejudicial to the public interest.

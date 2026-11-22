@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Civil contempt of court refers to disobedience of an order of the court which carries quasi-criminal penalties rather than direct criminal penalties. The goal of civil contempt of court charges is to persuade the party subject to the charges to comply with the court order(s). Unlike other civil penalties, however, civil contempt of court can result in jail time. 
 
 

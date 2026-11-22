@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 1) Money or property that is given to the court clerk to be distributed after a lawsuit is concluded. Typically, the person making payment into court is a defendant who may be found liable to the plaintiff; the payment into court is meant to satisfy any potential liability. If the defendant is found liable, the payment into court goes to the plaintiff. If the defendant is found not liable, then the defendant receives the payment into court back. Under Federal Rule of Civil Procedure Rule 67, payment into court is referred to as “deposit into court.” Also, certain states, for example Massachusetts, require that money paid into court be held in an interest-bearing account. Massachusetts Superior Court Rule 22. If the defendant or person who paid money into court is found not liable, they receive their money with interest.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A whistleblower protection act is a federal or state law that protects employees from retaliation, such as termination or discrimination, for properly disclosing employer wrongdoing. Also termed as the whistleblower act. An employer's wrongdoing includes violations of law or regulation, gross waste of funds, gross mismanagement, abuse of authority, or specific and substantial danger to public health or safety.
 
 

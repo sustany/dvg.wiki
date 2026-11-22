@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In criminal law, a crime of passion is a crime committed in the "heat of passion" or in response to provocation, as opposed to a crime that was premeditated or deliberated. Provocation serves as a partial defense to a charge of murder because while it does not completely excuse the defendant of the killing, it can downgrade the degree of the crime, and therefore the associated punishment. For example, successfully showing that a killing occurred in the heat of passion may lower a murder charge to a manslaughter charge. 
 
 

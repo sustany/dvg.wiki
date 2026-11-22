@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A hidden or concealed defect; one which could not be discovered by reasonable and customary observation or inspection. The concept of “latent defects” can relate to both personal property (a defect to the clutch in a lawnmower) and real property (a hidden defect in the title to a piece of land or asbestos in ceiling tiles). Injured parties may be able to recover damages for a latent defect or may be entitled to a refund or a non-defective replacement. In contrast, a patent defect can be discovered by the kind of inspection made in the exercise of ordinary care and prudence.
 
 

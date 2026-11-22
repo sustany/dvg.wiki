@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Probative value is the probability of evidence to reach its proof purpose of a relevant fact in issue. It is one of the main elements of admitting evidence, as the admitted evidence must be relevant, tending to make the fact in issue more likely or less likely to happen, no matter how slight its probability is. However, there are exceptions to admitting relevant evidence. If the probative value of evidence is substantially outweighed by the dangers of “unfair prejudice, confusing the issues, misleading the jury, undue delay, wasting time, or needlessly presenting cumulative evidence” then this evidence might be excluded. See F.R.E. Rule 403.
 
 

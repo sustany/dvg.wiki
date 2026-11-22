@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Incentive stock options (ISO) refer to a set of stock options used by corporations to compensate major employees in a way that generates limited tax obligations for the employee. If structured and used correctly, an ISO can be taxed as capital gains instead of regular income, greatly reducing the tax liability that increased salary otherwise would generate. However, like with other stock options, the employee runs the risk of losing money if the stock value drops below the price set in the option. 
 
 

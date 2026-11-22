@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Chief Justice is the title of the presiding judge of a supreme court. The term can apply to state or federal chief justices, but is mostly used in reference to the Chief Justice of the U.S. Supreme Court. 
 
 

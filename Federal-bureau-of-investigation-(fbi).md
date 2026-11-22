@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Federal Bureau of Investigation (FBI) is the principal law enforcement agency and a national security service of the federal government. The FBI is housed under the Department of Justice and additionally reports to the Director of National Intelligence. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A qualified individual with a disability is a term of art used by the Americans with Disabilities Act (ADA). A qualified individual with a disability is a person with a disability who meets the necessary skills, experience, education, and other job-related requirements of the position they hold or seek to hold, and can perform the essential functions of the position with or without a reasonable accommodation. Essentially this means that an individual should not be disqualified solely because of an inability to perform incidental job functions. 42 U.S.C. § 12111(8)
 
 

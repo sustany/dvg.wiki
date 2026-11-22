@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Marital settlement agreements, also known as divorce settlement agreements, marital termination agreements, separation agreements, or stipulations of settlements, are written contracts between divorcing spouses of their responsibilities and rights after divorce. Once formed, both parties are legally bound to them. If one party is not willing to obey their obligations, the other can file the agreement with the court to enforce it. If the judgment of divorce has not yet been issued, the court will incorporate terms from the agreement.
 
 

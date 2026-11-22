@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The redress or assistance that a party seeks from a court.  Essentially synonymous with remedy, but sometimes meant to convey a broader concept.  Whereas a remedy typically redresses obvious injuries, the term relief better captures situations where no tangible injury exists and yet one party seeks a court order to protect its legal rights (e.g., in a declaratory judgment).

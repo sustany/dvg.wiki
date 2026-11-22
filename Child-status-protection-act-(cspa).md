@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Child Status Protection Act (CSPA) is an act amended in 2002 to facilitate young people who turned 21 years old before the U.S. Citizenship and Immigration Service (USCIS) and the U.S. Department of State (DOS) approved their green card applications. The CSPA amends the Immigration and Nationality Act by permitting an applicant for certain benefits to retain classification as a “child” under the Act, even if they have reached the age of 21.
 
 

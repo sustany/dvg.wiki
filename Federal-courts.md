@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Federal Courts are courts of limited jurisdiction which have the authority to hear cases that fall both within the scope defined in Article III Section 2 of the U.S. Constitution and Congressional statutes (See 28 U.S.C. §1251, §1253, §1331, §1332). Collectively, these give Federal Courts jurisdiction over cases and controversies:
 
 

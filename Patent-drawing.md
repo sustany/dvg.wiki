@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A patent application or patent may contain drawings, which are called patent drawings. The United States Patent and Trademark Office (USPTO) requires that an application for a patent should be furnished with drawings when it is necessary to promote the understanding of the patent.
 
 

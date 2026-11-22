@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 “Time served” is a term colloquially used by courts when imposing a sentence that is deemed to be completely satisfied by the defendant's previous time spent in custody while awaiting sentencing. When a judge sentences a defendant to “time served,” the sentence is the same as the time the defendant has spent in jail, and the defendant is set free. 
 
 

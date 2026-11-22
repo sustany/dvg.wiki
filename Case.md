@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A case is a civil or criminal proceeding at law or in equity. It can also be referred to as an action, suit, or controversy, depending on the jurisdiction and the nature of the dispute.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In rem, a Latin term for "*against a thing*," refers to courts’ power to adjudicate matters directed against property. In rem jurisdiction is one of the two forms of personal jurisdiction, with the other being in personam jurisdiction.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An unlawful detainer, also known as an eviction lawsuit, is a summary proceeding to determine the right to possession of real property. Moreover, the sole issue in an unlawful detainer action is possession of the premises, and no other issue may be tried without the consent of all parties. Generally, in order to pursue an unlawful detainer, the landlord must demonstrate that they complied with procedural requirements, such as properly providing the tenant with a three-days notice to pay rent or quit the premises. 
 
 

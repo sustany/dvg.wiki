@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Plain view doctrine is a rule of criminal procedure which allows an officer to seize evidence of a crime without a warrant when the evidence is clearly visible. This doctrine acts as an exception to the Fourth Amendment’s right to be free from searches without a warrant. Also referred to as clear-view doctrine or plain sight rule. 
 
 

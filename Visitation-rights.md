@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Visitation rights are limitations or restrictions on child custody. When a couple divorces, they may either have shared custody, joint custody, split custody, or one parent can have sole custody. When sole custody is granted by the court to one of the parents, the non-custodial parent maintains the right to see and visit the child, absent extraordinary circumstances—this is what is called “visitation rights.” It is a right given by the court to the non-custody parent allowing them to see their children after they lose custody in a divorce dispute. 
 
 

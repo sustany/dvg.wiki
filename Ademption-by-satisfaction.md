@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Ademption by satisfaction occurs when a party gives someone a gift initially intended to be included in their will while that party is still alive. In cases of direct familial relationships, ademption by satisfaction is presumed as established by common law. 
 
 

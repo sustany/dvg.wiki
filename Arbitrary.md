@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 1. When used in reference to a judge’s ruling in a court case, arbitrary means based on individual discretion rather than a fair application of the law. For example, finding someone guilty of a crime simply because they have a beard would be an arbitrary decision. However, a discretionary decision is not always arbitrary. Although, the law sometimes gives judges discretionary powers, it also requires them to act within boundaries when applying general principles of law to the facts of a particular case. As a result, a judge cannot act in disregard of the evidence or ignore established precedent. Such disregard would be arbitrary.
 
 

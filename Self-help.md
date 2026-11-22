@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In legal contexts, the term “self-help” refers to a form of redress outside the regular legal process, under which one takes matters into one’s own hands and uses lawful means in an attempt to protect or restore a legal right; attempting to protect one’s interests without a court order, and of one’s own initiative by doing what one may legally do to protect those interests. An example of self-help is repossession. As long as it does not involve unlawful actions or a breach of the peace, self-help is legal. 
 
 

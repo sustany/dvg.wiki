@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 “Taking a motion off calendar” means canceling a hearing on a motion that has already been noticed. There are many circumstances in which attorneys may decide that a motion does not need to be heard.  It can be a unilateral decision by one party, or it can be made after consulting with opposing counsel. Where a pleading has been marked off the calendar and there is no litigation-related activity thereafter, the court may decline to restore the case to the calendar and may regard it as abandoned. 
 
 

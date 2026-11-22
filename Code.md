@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In the practice of law, a code is an organized compilation of existing laws. It is a collection of all the laws in force, including the enacted laws and case law, covering a complete legal system or a specific area. A code can make the formulation of legal principles and rules more concise, clear, and thorough, so that people can understand the rules more quickly and comprehensively.
 
 

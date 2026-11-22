@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Hearsay rule is the rule prohibiting hearsay (out of court statements offered as proof of that statement) from being admitted as evidence because of the inability of the other party to cross-examine the maker of the statement.  
 
 

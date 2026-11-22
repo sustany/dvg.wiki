@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Under Rule 24(a) of the Federal Rules of Civil Procedure, intervention allows a person who is not a party to an action, who has interests in subject of an action to be joined, instead of waiting to be forced into action, if he or she timely applies to the court to intervene, assuming his interest is not adequately represented by one of the parties. This is called "intervention of right." Under Rule 24(b), the court at its discretion may join a person to an action. This is called "permissive intervention."

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Section 1244 stock is a stock transaction pursuant to the Internal Revenue Code provision that allows shareholders of an eligible small business corporation to treat up to $50,000 of losses (or, in the case of a husband and wife filing a joint return, $100,000) from the sale of stock as ordinary losses instead of capital losses. The statutory text of Section 1244 can be found at 26 U.S.C. § 1244. 
 
 

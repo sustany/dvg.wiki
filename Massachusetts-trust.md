@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Massachusetts trusts (also known as common-law trusts, business trusts, or unincorporated business organizations) are a unique type of trust used by individuals to run a business outside the normal legal entities such as a corporation or partnership. Massachusetts trusts can be made in many states and in other countries, not just in Massachusetts. Generally, Massachusetts trusts are characterized by being owned by multiple individuals with each having liability only up to the amount of their investment, similarly to shareholders of a corporation. The trust is managed by a set of trustees that must follow extensive rules in the creating documents and often bylaws that may not exist in other kinds of trusts. These trusts differ greatly from most other types of trusts, having characteristics resembling corporations, trusts, and partnerships. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Computer and internet fraud entails the criminal use of a computer or the Internet and can take many different forms. While some argue that “hacking” is a neutral term (see *United States v. Thompson (2022)*) illegal hacking is when a perpetrator unlawfully gains access to a computer or system, or intercepts an electronic transmission unintended for the interceptor, such as passwords, credit card information, or engages in other types of identity theft through the interception or misuse of an electronic transmission. 
 
 

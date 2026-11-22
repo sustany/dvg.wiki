@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Name for a category of liens that stem from admiralty law and do not necessarily depend on a contract or local statute for their existence.  A common feature of maritime liens is that they attach to the item of property itself (most often, a ship or other seafaring vessel).  As a result, maritime liens may continue to stay in effect even after the property is sold in good faith to a bona fide purchaser without knowledge of the lien.

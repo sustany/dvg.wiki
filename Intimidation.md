@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Intimidation is an act or course of conduct directed at a specific person to cause that person to fear or apprehend fear. Usually, an individual intimidates others by deterring or coercing them to take an action they do not want to take. The intimidation may become a civil or criminal offense unless that behavior serves a “legitimate purpose.” See 18 U.S. Code § 1514.
 
 

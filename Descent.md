@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Descent means the succession to the estate property by inheritance, or by any act of law. These are the rules of inheritance established by law for cases in which there is no will naming the persons to receive the property of a person who has died. Therefore, title by descent is the title by which one person, upon the death of another, acquires the estate property of the latter as an heir at law. This manner of acquiring property stands in complete contrast to acquiring property through purchase. 
 
 

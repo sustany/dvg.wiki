@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Near v. Minnesota (1931) is a landmark Supreme Court case revolving around the First Amendment. In this case, the Supreme Court held that prior restraint on publication violated the First Amendment. This holding had a broader impact on free speech generally.
 
 

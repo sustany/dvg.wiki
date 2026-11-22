@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Qualified domestic trust (QDOT) is a trust created for a surviving spouse who is a non-U.S. citizen to qualify for the marital deduction. It allows a non-U.S. citizen married to a U.S. citizen to be eligible for an unlimited marital deduction that keeps the decedent's estate from being taxed federally at the time of their death.
 
 

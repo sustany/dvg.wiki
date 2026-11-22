@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Alien is a legal term that refers to any person who is not a citizen or a national of the United States, as listed in the Immigration and Nationality Act (INA). There are different categories of aliens: resident and nonresident, immigrant and nonimmigrant, asylee and refugee, documented and undocumented.
 
 

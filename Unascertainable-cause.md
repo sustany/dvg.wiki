@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In this situation, multiple defendants are simultaneously negligent, but only one injury results, leaving a state of uncertainty over which defendant's breach caused the plaintiff's injury and which defendant should be held liable. In this case, the court deals with this situation by shifting the burden of proof on each of the defendants to provide evidence to prove that their breach of duty did not cause the plaintiff's injury. If neither defendant can satisfy this burden of proof, then both defendants can be held joint and severally liable.

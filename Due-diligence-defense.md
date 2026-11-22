@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The due diligence defense is a defense against claims of securities fraud under Section 11 of the Securities Act. The rationale for the due diligence defense is that parties involved in drafting the registration statement who conducted sufficient investigation should not be liable, even though they did not uncover the misrepresentation. 
 
 

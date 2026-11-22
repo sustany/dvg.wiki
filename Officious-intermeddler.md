@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A person who confers a benefit on another without request or without a legal obligation, and is therefore not entitled to compensation from the recipient. The officious intermeddler rule protects those who have unsolicited benefits thrust upon them and punishes those who thrust benefits upon others.
 
 

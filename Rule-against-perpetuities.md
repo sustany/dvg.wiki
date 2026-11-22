@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A common law property rule that states that no interest in land is good unless it must vest, if at all, not later than twenty-one years after some life in being at the creation of the interest.  Because the meaning of this rule is virtually impossible to decipher, many states have modified it, and some have abolished it altogether.

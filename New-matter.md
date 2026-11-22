@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 (1) New facts or arguments raised in a pleading that go beyond just denying the allegations and present new issues. Federal Rule of Civil Procedure, Rule 15 governs when parties may amend, thereby incorporating the new matter into their pleadings. As a general matter under Rule 15, as the proceedings approach trial, it is more difficult for a party to amend their pleadings.
 
 

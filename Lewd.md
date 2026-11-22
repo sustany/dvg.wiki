@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Conduct that is indecent, obscene, or lascivious. The term is commonly used in statutes to refer to pornography, prostitution, indecent exposure, and other sexual conduct. For example:
 
 

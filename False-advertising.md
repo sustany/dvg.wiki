@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 False advertising is an actionable civil claim under Section 43(a) of the Lanham Act. A party who successfully sues for false advertising may be entitled to either damages or injunctive relief. 
 
 

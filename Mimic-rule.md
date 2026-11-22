@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Under Rule 404(b) of the Federal Rules of Evidence, the court will allow evidence of specific acts of misconduct or prior crimes of a defendant not for the purpose of showing criminal disposition, but for the purpose of proving some relevant purpose other than disposition. The acronym MIMIC identifies relevant purposes for admitting such evidence- Motive, Intent, Mistake, Identity, or Common scheme or plan.

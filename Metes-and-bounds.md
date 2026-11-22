@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Metes and bounds are the boundaries of a parcel of real estate that identified by its natural landmarks. Metes and bounds landmarks are often used in a “legal description” of a land. Legal description is the geographical description of a land that identifies its precise location, and is kept with the deed of the land. In legal descriptions, metes and bounds are considered as the most accurate description of a piece of land in some jurisdictions.
 
 

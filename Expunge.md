@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 To expunge means to destroy, obliterate, or strike out records or information in files, computers, and other depositories. A well-known example of this is the expungement of criminal records. The majority of states allow people to have their criminal records expunged, depending on the laws within the jurisdiction. Some states completely remove the arrest record from all databases, so a person can deny they have ever been arrested for the crime while other states will still maintain public records of the arrest even after it has been expunged. 
 
 

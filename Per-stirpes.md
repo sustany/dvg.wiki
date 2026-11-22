@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Per stirpes is a Latin phrase that means “by roots” or “by branch.” This phrase often appears in the context of wills and retirement accounts to define how your assets should be passed down in the event a beneficiary passes away before you do. 
 
 

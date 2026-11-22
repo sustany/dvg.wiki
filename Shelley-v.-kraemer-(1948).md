@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Shelley v. Kraemer (1948) is a U.S. Supreme Court case that held that restrictive covenants in real property deeds which prohibited the sale of property to non-Caucasians unconstitutionally violate the equal protection provision of the Fourteenth Amendment. Find the full opinion here. 
 
 

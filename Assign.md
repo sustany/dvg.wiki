@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Assign is the act of transferring rights, property, or other benefits to another party (the assignee) from the party who holds such benefits under contract (the assignor). This concept is used in both contract and property law. 
 
 

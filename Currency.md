@@ -1,3 +1,13 @@
+A currency is a system for standardized legal agreements ([money](https://github.com/sustany/dvg/wiki/Money)) under one unit of account.
+
+---
+
+*Definition above: original text of this project, last edited December 31, 2022 (commit 6779e28).*
+
+### Imported reference text
+
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Currency can be defined as a system of money issued by a State on a national territory, used by people in that nation, allowing to carry out monetary exchanges.
 
 
@@ -8,5 +18,3 @@ Some common currencies used today are: U.S dollars, Euros, Rupees, Yen, Pounds S
 
 
 The central bank of each country has the power to circulate the currency throughout its territory. The Federal Reserve is the central bank of the United States. In some cases, a currency is used by a group of countries, as is the case with the euro, in which case the currency is issued by an international organization, here the European Central Bank (ECB). On another note, some countries abandoned their currency in favor of a foreign currency. It is oftentimes the case with the U.S. dollar, which was adopted by countries like Panama, Ecuador or El Salvador. The euro was also adopted by countries outside the European Union, such as Monaco or Andorra.
-
-

@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The consideration paid for an insurance contract by someone seeking protection from predefined risks.  A premium payment may consist of one lump sum or, as is more common, periodic installments for the life of the contract.

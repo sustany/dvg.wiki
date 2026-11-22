@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In bankruptcy, a reaffirmation is an agreement that a debtor and a creditor enter into after a debtor has filed for bankruptcy, in which the debtor agrees to repay all or part of an existing debt after the bankruptcy proceedings are over and the property subject to the reaffirmation is not subject to partition in the proceedings. Also referred to as reaffirmation agreement. This reaffirmation agreement essentially serves as a new contract which reaffirms existing debt. For instance, a debtor might make a reaffirmation agreement with the holder of a car note to prevent the partition of the car. This would allow the debtor to keep the car in exchange for his promise to continue paying the debt after the bankruptcy proceedings.
 
 

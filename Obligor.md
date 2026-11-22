@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In the law of secured transactions, a person that, with respect to an obligation secured by a security interest in or an agricultural lien on some collateral owes payment or other performance of the obligation, has provided property other than the collateral to secure payment or other performance of the obligation, or is otherwise accountable for payment or other performance of the obligation.

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Appellate procedure consists of the rules and practices by which appellate courts review trial court judgments. Appellate review performs several functions, including correcting errors committed by a trial court, developing the law, and achieving uniformity across courts. Appellate procedure focuses on several main themes: which judgments are appealable, how appeals are brought before the court, what will be required for a reversal of the lower court (such as a showing of "abuse of discretion” or "clear error"), and what rules will govern the appeals process.
 
 

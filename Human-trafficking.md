@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Human trafficking is the illegal transportation or receipt of a person with the intent to exploit or hold that person captive. The Victims of Trafficking and Violence Protection Act of 2000 is Congress’s framework for combating human trafficking. Section 102(b) describes human trafficking as “not limited to the sex industry,” but also including forced labor. It describes how “[t]raffickers often transport victims from their home communities to unfamiliar destinations, including foreign countries . . . leaving the victims defenseless and vulnerable.” 
 
 

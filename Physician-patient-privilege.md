@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Physician-patient privilege–also called doctor-patient privilege–is a protection that ensures the privacy and confidentiality of communications between a medical professional and their patient. The purpose behind this privileged relationship is to allow for full disclosure between patients and physicians without fear of later facing legal repercussion. This protection applies only to legal proceedings; it prevents medical professionals from testifying as to a patient’s medical information unless the patient waives this privilege. However, information shared between a patient to their physician that is not related to their direct medical care may not be privileged.
 
 

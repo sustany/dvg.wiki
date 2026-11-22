@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Hearsay is an out-of-court statement offered to prove the truth of whatever it asserts, which is then offered in evidence to prove the truth of the matter. The problem with hearsay is that when the person being quoted is not present, it becomes impossible to establish credibility. As a result, hearsay evidence is generally not admissible in court. However, there are exceptions to the hearsay rule, which are explained below.
 
 

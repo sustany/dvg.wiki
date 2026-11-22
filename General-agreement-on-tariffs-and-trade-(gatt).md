@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The General Agreement on Tariffs and Trade (GATT) is a legal agreement first signed by 23 countries on October 30, 1947 in Geneva, Switzerland. The GATT aimed “substantial reduction of tariffs and other trade barriers and the elimination of preferences, on a reciprocal and mutually advantageous basis”, so that the economic recovery after World War II can be boosted.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Assignment for the benefit of the creditors (ABC)(also known as general assignment for the benefit of the creditors) is a voluntary alternative to formal bankruptcy proceedings that transfers all of the assets from a debtor to a trust for liquidating and distributing its assets. The trustee will manage the assets to pay off debt to creditors, and if any assets are left over, they will be transferred back to the debtor. 
 
 

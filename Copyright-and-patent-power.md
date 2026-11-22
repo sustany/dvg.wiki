@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Copyright and patent powers refers to the federal government’s ability under Article I, Section 8, Clause 8 of the Constitution to create and control a federal copyright and patent system. Under this clause, Congress may "promote the Progress of Science and useful Arts, by securing for limited Times to Authors and Inventors the exclusive Right to their respective Writings and Discoveries". 
 
 

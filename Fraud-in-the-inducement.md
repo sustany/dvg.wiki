@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Fraud in the inducement occurs when a person tricks another person into signing an agreement to one’s disadvantage by using fraudulent statements and representations. Because fraud negates the “meeting of the minds” required of a contract, the injured party can seek damages or terminate the contract. When fraud occurs after the agreement, the law usually requires the injured party to file only breach of contract claims, but the party may add fraudulent inducement claims because the two claims relate to two different actions by the defendant. A contract made by fraud is termed “voidable” rather than “void” and the injured party can choose to proceed with the contract even after learning about the defendant’s fraudulent inducement.
 
 

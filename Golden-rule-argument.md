@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Golden rule argument is an argument made by a lawyer during a jury trial to ask the jurors to put themselves in the place of the victim or the injured person and deliver the verdict that they would wish to receive if they were in that person's position. For example, if the plaintiff in a personal injury case has suffered severe scarring, the plaintiff's lawyer might ask the jury to come back with the verdict they themselves would want to receive had they been disfigured in such a manner. Generally, the Golden Rule Argument is condemned by the judges and is considered improper in some states because jurors are supposed to consider the facts of a case in an objective manner free from personal bias. 
 
 

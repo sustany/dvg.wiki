@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Even if a defendant fails to fully complete a crime, they can still be charged with the *attempt* of that crime, i.e. in the case of an uncompleted or inchoate offense. The requirements for proving attempts vary by jurisdiction, though a party must always cross the line from mere thoughts or preparation to be found guilty of an attempted crime. Attempts can either be completed or incomplete. 
 
 

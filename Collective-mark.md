@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Collective mark is a mark used only by the members of an association, cooperative or other collective organization. A collective organization may include an association, union, cooperative, fraternal society or other organized groups. Like trademarks and service marks, collective marks may consist of words, names, designs, symbols or any combination thereof and require an application for registration under the Lanham Act/trademark law.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The U.S. Constitution (including its Amendments) is made up of hundreds of clauses. Some of the clauses are more important than others; the scope, meaning, and effect of which are the subject of widespread debate. For convenience, these clauses are given names by which they may be referred.
 
 

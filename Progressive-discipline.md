@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A process for dealing with employee behavior and performance that involves higher and higher levels of discipline when an employee's performance fails to improve after the employer gives the employee notice. This typically including a verbal warning. After the initial warning, the employee typically is given at least one warning before termination.

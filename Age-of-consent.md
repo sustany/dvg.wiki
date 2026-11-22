@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In family law, age of consent refers to the age one can give meaningful consent. If over the age of 18 years, meaningful consent is presumed. However the presumption may be negated if the person lacked capacity due to developmental disability, illness or duress. It may also be the age at which a person is considered legally old enough to consent to participation in sexual activity. The age of consent varies between the states from 16 to 18-years old.
 
 

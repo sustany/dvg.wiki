@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Under common law, larceny is the trespassory taking and carrying away of the personal property of another with the intent to steal. Larceny by trick is distinguishable in that a defendant who commits larceny by trick obtains only possession of the personal property of another, not title of that property. Also, the defendant who commits larceny by trick obtains possession of the property by intentionally making a false statement to the victim.

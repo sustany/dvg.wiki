@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Overrule is used in two circumstances: (1) when an attorney raises an objection to the admissibility of evidence at trial and (2) when an appellate court issues its ruling.
 
 

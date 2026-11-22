@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Last antecedent rule is a doctrine where a court interprets a qualifying clause to refer to the immediately preceding words or phrases. For example, when interpreting the phrase “letters or emails drafted by a clerk,” a court would read the qualifying modifier “drafted by a clerk” as referring to “emails” but not “letters.”  
 
 

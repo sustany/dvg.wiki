@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Strategic Lawsuit Against Public Participation (SLAPP suit) refers to lawsuits brought by individuals and entities to dissuade their critics from continuing to produce negative publicity. By definition, SLAPP suits do not have any true legal claims against the critics. People bring SLAPP suits because they can either temporarily prevent their critics from making public statements against them or more commonly to make critics spend all of their time and resources defending the SLAPP suits. Given their ability to stop individuals from exercising their right to free speech, over 30 states have adopted Anti-Slapp statutes that make it easier for defendants in SLAPP lawsuits to have the case dismissed at the outset, before spending lots of money on attorney fees. In egregious SLAPP cases, an Anti-SLAPP statute may even require the plaintiff to pay legal fees of the defendant. 
 
 

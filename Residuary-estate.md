@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 When a person dies and leaves their estate to various parties, the residuary estate is made up of the assets that remain after the specifically devised assets are taken out of the total estate.

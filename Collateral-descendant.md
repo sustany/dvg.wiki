@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A collateral descendant, also referred to as a collateral heir or collateral kin, descends from the same common ancestor as the decedent, but does not descend directly from the decedent. For example, siblings, cousins, nephews, nieces, aunts, and uncles are collateral descendants, while children and grandchildren are direct descendants.
 
 

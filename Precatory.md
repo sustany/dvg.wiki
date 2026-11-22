@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Precatory means recommended, expected, or expressing a hope or wish. Precatory expressions are commonly used in wills and trust and are not binding. Examples of precatory words include “wish,” “want,” “desire,” “ask,” “request,” and “should.” In contrast, mandatory words direct, command, or require something to be done.
 
 

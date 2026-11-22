@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Charitable lead trusts allow individuals to set-up trusts where some of the income goes to a charity, but when the trust ends, the assets do not go to the charity. The way these trusts operate is 1) the grantor sets up the trust for a specific amount of time 2) a charity receives a certain amount of the income produced by the assets 3) the assets go back to the grantor or whomever the grantor chooses when the trust terminates. A key part of charitable lead trusts is that the grantor cannot terminate the trust at will; they terminate on the date specified when created. 
 
 

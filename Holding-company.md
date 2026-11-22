@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A holding company is a corporation that owns sufficient voting stock in another corporation to control its policies and management. Holding companies are regulated by various laws, including the Securities Exchange Act of 1934 and the Investment Company Act of 1940.
 
 

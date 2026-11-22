@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A net lease is a type of lease agreement that is commonly used in a commercia real estate lease. In a lease agreement, the basic element is the base rent, which is the amount of money that the tenant must pay for occupying the real estate, and another important element is the operating and maintenance expenses for the property, such as taxes, insurance, utilities, etc. In the situation which the tenant is responsible for these other expenses, this lease is a net lease.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A genuine issue of law or controversy that can be originally adjudicated within a United States federal court because it concerns U.S Constitutional law, federal statutory law, a treaty, or international law.
 
 

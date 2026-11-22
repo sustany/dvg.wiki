@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An asset purchase agreement is a contract under which a seller transfers to a buyer a portion or all of the assets of an entity.
 
 

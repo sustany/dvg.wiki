@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In the context of patents, an interference was a process used to determine which of two parties claiming a common invention was the first to invent it, also known as priority. Interference proceedings were necessary because the U.S. patent system followed a first-to-invent structure, rather than the first-to-file rule used in most other countries. The process could involve two applications or an application and an existing patent. Claims of interference had to be made within one year of the date that the application was published or that a patent was granted.
 
 

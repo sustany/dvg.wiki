@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A res gestae witness is an individual who has experienced an event firsthand and can therefore directly testify about what happened. The term derives from the Latin res gestae, meaning “things done.” Under the common law, res gestae witness testimony was inadmissible evidence as hearsay. For example, in Calderon v. O’Donahue, a 1891 Southern District of New York case, the Court ruled that where “a lawyer took a contract in his own name for the benefit of his client, anything which he may have said about the transaction to others, which was no part of it, is not admissible as part of the res gestae.” 
 
 

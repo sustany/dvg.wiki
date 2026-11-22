@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A motion to strike is a request to a judge that part of a party’s pleading or a piece of evidence be removed from the record. During the pleading stage, this can be accomplished by a tool such as Rule 12(f) of the Federal Rules of Civil Procedure or a state equivalent. Under Rule 12(f), a part of a pleading can be removed if it is redundant, immaterial, impertinent, or scandalous. The motion can be made by a party within an allotted time frame, or can be raised by the court, called sua sponte.
 
 

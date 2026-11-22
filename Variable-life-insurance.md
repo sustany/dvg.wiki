@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Variable life insurance is a form of whole life insurance that accumulates cash value on a tax-deferred basis. Variable life insurance operates similarly to a mutual fund because the insured pays premiums that go into a separate investment account owned by the insured. The variable life insurance policy yields a minimum death benefit to the insured like other life insurance policies. In addition, variable life insurance will have cash value that varies based upon the performance of the investments and part of the death benefit may be variable as well. Variable life insurance policies are securities and must follow federal securities laws as well as state insurance regulation. 
 
 

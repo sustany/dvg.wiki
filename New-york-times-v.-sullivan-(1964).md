@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *New York Times v. Sullivan (1964)* is a landmark U.S. Supreme Court decision holding that First Amendment freedom of speech protections limit the ability of public officials to sue for defamation. The case emerged out of a dispute over a full-page advertisement run by supporters of Dr. Martin Luther King, Jr., in *The New York Times* in 1960. The advertisement described civil rights protests in Montgomery, Alabama, lauded Dr. King’s leadership, and criticized various Southern officials for violating the rights of African Americans. The advertisement contained several factual inaccuracies which became the basis for a suit for defamation by a Montgomery police commissioner. After a jury trial that found in favor of the plaintiff and a denial for the defendants’ motion for a new trial, the Supreme Court of Alabama sustained the holding on appeal, stating that “[t]he First Amendment of the U.S. Constitution does not protect libelous publications.”
 
 

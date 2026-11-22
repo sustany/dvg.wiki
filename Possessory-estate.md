@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Also known as a present possessory estate.  The holder of this has the present or current right to possess the real property.  This may be contrasted with a future interest which is a future right to possess.  Present estates are divided into Non-Freehold Estates (in which the tenant does not hold possession - rents or leases) and Freehold Estates (in which the tenant does hold ownership).  There are three kinds of Freehold Estates:  
  
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Under the Tucker Act of 1887, the United States waived its sovereign immunity as to certain kinds of claims. Although the government is immune to lawsuits as a general rule, the Tucker Act exposes the government to liability for certain claims. Specifically, the Act extended the original Court of Claims’ jurisdiction to include claims for liquidated or unliquidated damages arising from the Constitution (including takings claims under the Fifth Amendment), a federal statute or regulation, and claims in cases not arising in tort. The relevant text of the Act is codified in 28 U.S.C. §§ 1346(a) and 1491.
 
 Specifically, the Tucker Act permits three kinds of claims against the government: (1) contractual claims, (2) noncontractual claims where the plaintiff seeks the return of money paid to the government and (3) noncontractual claims where the plaintiff asserts that he is entitled to payment by the government.

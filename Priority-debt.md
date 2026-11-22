@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Priority debt is a phrase referring to the most urgent or important debts that must be paid off in bankruptcy. Listed in the order of priority, these include alimony, child support, trustee fees, bankruptcy attorney fees, court fines, employee wage debt. Such debt is to be paid in accordance to the claim priority of a creditor, which allows some creditors to collect debts before others.
 
 

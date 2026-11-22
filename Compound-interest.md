@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Compound interest refers to interest earned on prior interest from an investment. This occurs where an investor continuously earns interest on an outstanding debt owed to them or an investment compounds in value. This is in contrast to simple interest where an investor receives the same amount of interest at every interval. Compound interest is a foundational part of modern-day financing and trading. 
 
 

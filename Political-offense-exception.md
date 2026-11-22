@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Most countries do not allow for extradition for political crimes, which is known as a political-offense exception. The political-offense exception is a clause that limits a sovereign state's responsibilities under an extradition treaty or legislation. If the requesting party's authority determines that the requesting party seeks assistance to prosecute a political offense, such provisions allow the requested party to refuse to hand over a suspect to or collect evidence on behalf of another state (the requesting party).
 
 

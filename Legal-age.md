@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The legal age is also known as the age of legal majority. This is the age at which a person gains the legal status of an adult. The legal age is set by state law and can differ from state to state. However, almost all states set the base legal age as 18 years old. This is the age at which a person gains control over their own actions and affairs and becomes responsible for the decisions they make. Those past the age of legal majority are usually tried as adults when charged with crimes. Once this age is reached, any existing parental, guardian, and child support obligations are considered terminated. However, minors may obtain the status of legal adulthood *before* reaching the legal age of majority if they are granted a court order for emancipation, or if they meet statutorily defined exceptions such as getting married as a minor or obtaining certain educational degrees.
 
 

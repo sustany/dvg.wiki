@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Senior lien refers to security interests in an investment that get repaid before other liens. Typically, senior liens are the first liens issued with debt on an investment. Later investors also have a lien on the property, but if the debtor becomes insolvent, the liens by the later investors can only receive payment after the senior liens become paid. There can be multiple senior liens, and there can be multiple tiers of liens, meaning that one lien may be “more” senior than another but not the most senior lien. 
 
 

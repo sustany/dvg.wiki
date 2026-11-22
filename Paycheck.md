@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A paycheck is a check that an employer gives to the employee for the payment of wage. The employee may cash the check to receive the money or deposit the check into a bank account. Commonly, paychecks are printed on paper and have a pay stub attached. The paystub contains detailed information regarding the wage paid by the employer to the employee.
 
 

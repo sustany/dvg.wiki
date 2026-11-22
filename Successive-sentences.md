@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 When a criminal defendant gets convicted of a crime, the judge will impose a sentence appropriate for the conduct. If the defendant gets convicted on multiple charges, they will face multiple sentences. The sentences can be applied either concurrently or successively. A concurrent sentence is when the defendant serves time for both charges at once. A successive sentence is when the defendant serves time for both charges, one after the other.
 
 

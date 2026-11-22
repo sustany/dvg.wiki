@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Cannibalism is defined as the consumption of another human's body matter, whether consensual or not. In the United States, there are no laws against cannibalism per se, but most, if not all, states have enacted laws that indirectly make it impossible to legally obtain and consume the body matter. Murder, for instance, is a likely criminal charge, regardless of any consent. Further, even if someone consents to being eaten and ends their own life, the cannibal may still be liable for criminal or civil actions based on laws governing the abuse or desecration of a corpse, which vary by jurisdiction.
 
 

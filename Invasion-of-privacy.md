@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Invasion of privacy involves the infringement upon an individual's protected right to privacy through a variety of intrusive or unwanted actions. Such invasions of privacy can range from physical encroachments onto private property to the wrongful disclosure of confidential information or images.
 
 

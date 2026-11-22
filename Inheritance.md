@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Inheritance refers to property acquired through the laws of descent and distribution. Though sometimes used in reference to property acquired through a will, the legal meaning of inheritance includes only property that descends to an heir through intestacy, when a person has died intestate. Any part of a person’s estate not disposed of by a valid will or trust is overseen by a probate court following each state’s laws of intestate succession.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A jury is a group of people empowered to make findings of fact and render a verdict for a trial. The judge decides questions of law, including whether particular items of evidence will be presented to the jury. The parties may, however, request a bench trial, where the judge decides issues of fact and law. 
 
 

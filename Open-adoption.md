@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An open adoption is an arrangement in which biological parents are allowed to have some form of contact with their child and the child’s adoptive parents. Today, this is the predominant adoption arrangement, as opposed to closed adoptions where the biological and adoptive families have no contact and no personal information is shared.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A highway is any public street, road, or turnpike that any member of the public has the right to use. A highway is defined in 23 CFR § 924.3 as:
 
 

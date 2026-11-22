@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Unissued stock is the stock that has been authorized for use in the company’s charter but that the company has not sold (issued) either to the shareholders or other investors in the market.
 
 

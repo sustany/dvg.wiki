@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An accomplice is defined as a person who knowingly, voluntarily, or intentionally gives assistance to another in (or in some cases fails to prevent another from) the commission of a crime. An accomplice is criminally liable to the same extent as the principal. An accomplice, unlike an accessory, is typically present when the crime is committed. 
 
 

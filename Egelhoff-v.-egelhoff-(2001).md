@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A 2001 Supreme Court holding that a woman who was named as the beneficiary of her former husband's 401(k) plan was entitled to inherit the money in the plan, even though state law said that the divorce had automatically revoked her right to inherit. As 401(k) plans are governed by federal law (ERISA), it pre-empted the state law that interfered with ERISA’s objectives.
 
 

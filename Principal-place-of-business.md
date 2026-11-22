@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A principal place of business generally refers to where a corporation's officers direct, control, and coordinate the corporation's activities. It is also often referred to as the corporation's "nerve center." Determining a corporation's principal place of business is important for the purposes of asserting diversity jurisdiction. Under 28 U.S.C.A. § 1332(c) "a corporation shall be deemed to be a citizen of every State and foreign state by which it has been incorporated and of the State or foreign state where it has its principal place of business." 
 
 

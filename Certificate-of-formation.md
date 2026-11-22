@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A certificate of formation is a legal document that must be filed to legally create a limited liability company (LLC); it serves the purpose of proving the company’s establishment, and contains all information about the formation of the company. Each state has its own requirements for forming a limited liability company. In some states, it is filed with the Secretary of State.
 
 

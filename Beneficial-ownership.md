@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A beneficial ownership is a trust arrangement whereby the beneficial owner of a security has the power to vote on and influence decisions regarding that security, and receives the benefit afforded by the security, even though in street name the security may be held by someone other than the true owner, such as a broker, for safety or convenience reasons.
 
 

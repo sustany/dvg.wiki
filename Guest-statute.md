@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A guest statute is a law in only a few states that prevents a non-paying automobile passenger from suing the driver when the passenger is hurt as a result of the simple negligence of the driver. In general, the passenger can sue the driver only if the driver's actions constitute gross negligence or extreme negligence. Examples might include drunk driving, playing "chicken," driving a car knowing that the brakes are faulty, or continuing to drive recklessly after the passenger has asked the driver to stop or asked to be let out.
 
 

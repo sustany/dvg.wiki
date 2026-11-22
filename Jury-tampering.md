@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Jury tampering refers to improper communications with a juror with the purpose of influencing the juror’s deliberative process via private communication or contact regarding matters directly related to the case being tried. Examples of jury tampering may include providing outside information to a juror and bribing, threating or intimidating a juror to influence the verdict. Both lawyers and jurors themselves can be involved in jury tampering.
 
 

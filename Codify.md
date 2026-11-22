@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 To codify means to arrange laws, rules, or regulations into a systematic code. The process of codification can involve taking judicial decisions or legislative acts and turning them into codified law.  This process does not necessarily create new law, it merely arranges existing law, usually by subject, into a code. 
 
 

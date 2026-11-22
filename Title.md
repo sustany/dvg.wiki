@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Title is the aggregate of legal rights enjoyed by a person under law towards the ownership and possession of a property. Generally, title is associated with real estate and signifies absolute ownership. Title can be classified into two types:
 
 

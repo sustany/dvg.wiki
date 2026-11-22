@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Bowers v. Hardwick (1986) is a U.S. Supreme Court case in which the Court considered whether a person had a Constitutional right to engage in homosexual sex. In this case, Georgia passed a statute criminalizing both oral and anal sex. Hardwick–a homosexual man–was arrested after police observed consensual sex between Hardwick and another adult man in Hardwick’s home. Hardwick was charged with violating the statute, though the District Attorney declined to pursue the case. Hardwick then sued Georgia’s attorney general in a federal district court, arguing that the statute was unconstitutional and that–as a homosexual man–he was at risk of future arrest if the statute remained in effect. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The best interests of the child is a court doctrine used in custody proceedings when two parents are contesting custody of the child. Courts use this doctrine to make decisions regarding which parent will have custody of the child, the nature of visitation rights, and the nature of child support payments.  A list of factors is often used to make such a determination.  The list varies depending on the particular law of the state in question, but may include any of the following:  
 
 

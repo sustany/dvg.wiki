@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Commercial email and spam: 740 Ill. Comp. Stat. 7/1 et seq. (Anti-Phishing Act); 815 Ill. Comp. Stat. 511/1 et seq. (Electronic Mail Act)
 
 

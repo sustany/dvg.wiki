@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Assumption of risk is a common law doctrine that refers to a plaintiff’s inability to recover for the tortious actions of a negligent party in scenarios where the plaintiff voluntarily accepted the risk of those actions. Potential plaintiffs sometimes take the risk of injury onto themselves and absolve potential defendants from any liability.  Formerly, this was an affirmative defense available to defendants, but has since been subsumed by contributory and comparative negligence in most jurisdictions; for example, see Justice Ginsburg's dissent in *Honda Motor Co. v. Oberg, 512 US 415 (1994)*. Some courts, like those in California, have further interpreted assumption of risk to include scenarios in which the defendant does not have a duty of care to the plaintiff. 
 
 

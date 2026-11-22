@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 General intent is an actual intent to perform some act, but without a wish for the consequences that result from that act. Depending on the offense alleged, both tort plaintiffs and criminal prosecutors may need to prove that the defendant acted with general intent. 
 
 

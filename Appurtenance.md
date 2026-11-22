@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An appurtenance refers to something that, while technically detachable, is so fundamental to something else that it should be regarded as a part of the whole. In the event that property transfers hands, all appurtenances usually transfer as well. Determining whether something qualifies as an appurtenance is especially important when liens on property are at play. 
 
 

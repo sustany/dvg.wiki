@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Common stock is a class of stock that represents equity ownership in a corporation. Owners of common stock, called shareholders, are entitled to the following rights:
 
 

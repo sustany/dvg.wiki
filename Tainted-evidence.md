@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In a criminal trial, tainted evidence, also referred to as evidence of taint, is evidence that was acquired by illegal means.  For example, if authorities gather evidence using a wiretap without a proper warrant, the evidence will be deemed tainted. Because of Fourth Amendment implications, tainted evidence is generally inadmissible, and convictions supported solely by such evidence will be reversed. 
 
 

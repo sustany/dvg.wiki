@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The phrase “under the influence” refers to impairment, to any degree, of an individual’s ability to safely perform the activity in question as a result of the use of alcohol, drugs, or a combination of both. 
 
 

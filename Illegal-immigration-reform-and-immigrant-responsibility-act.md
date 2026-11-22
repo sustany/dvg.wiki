@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Illegal Immigration Reform and Immigrant Responsibility Act of 1996 (IIRIRA) strengthened U.S. immigration laws, increasing penalties for undocumented immigrants who commit crimes while in the United States or who stay in the U.S. for statutorily defined periods of time. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A partially secured debt is a form of secured debt in which debt is backed by collateral with a value lesser than that of the full debt owed. Also known as undersecured debt. Such a debt can be illustrated, for example, with a home valued at $750,000 used to secure a $1,000,000 mortgage on that home. It is generally not in the best interest of a business to seek unsecured or partially secured debt, as this can hinder efforts to reorganize via filing for Chapter 11 bankruptcy.
 
 

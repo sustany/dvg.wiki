@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Disability law refers to laws related to individuals with disabilities; specifically, these laws protect disabled individuals from certain kinds of discrimination. Disability laws are particularly concerned with employment, housing, education, and access to public services. Today, disability law is largely regulated by the Americans with Disabilities Act (ADA) of 1990. 
 
 

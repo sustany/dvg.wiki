@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 No-fault insurance primarily refers to no-fault auto insurance which requires the insurance company to indemnify its policyholder for certain losses resulting from an automobile accident regardless of who caused the accident. The three players in the no-fault system are the first party which is the policyholder, the second party which is the policyholder’s insurance company, and the third party which is the other party or parties involved in the accident.
 
 

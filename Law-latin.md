@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An altered form of Latin, historically used in legal documents and general legal practice.  Law Latin was a hybrid mixture of Latin, French, and English.  It gained popularity as a reactionary response to Law French, which was earlier forced upon England in the wake of the Norman conquest of 1066.

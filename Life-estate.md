@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An interest in land that lasts only for the life of the holder.  Thus, the holder of a life estate cannot leave the land to anyone in their will, because their interest in the land does not survive the person.  The holder of a life estate has a full right to possess the land or transfer their interest during their lifetime, but must refrain from engaging in waste, activity which would prevent the next person in line from putting the property to full use.  
 
 

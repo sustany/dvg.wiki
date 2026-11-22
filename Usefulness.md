@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Usefulness (officially referred to as utility) is the second of five requirements for patentability. Usefulness simply requires that the invention be “useful” for almost anything now. Applicants often can easily meet this goal by writing some way in which the invention helps achieve something. Many issues regarding the utility requirement are caused by the invention being described as useful but only with further development.
 
 

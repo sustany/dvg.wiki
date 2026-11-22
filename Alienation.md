@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Alienation refers to the process of a property owner voluntarily giving or selling the title of their property to another party. When property is considered alienable, that means the property is able to be sold or transferred to another party without restriction. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Rule 504 (formally 17 CFR § 230.504) is a Securities and Exchange Commission (SEC) regulation that enables issuers to sell under $5,000,000 in securities to an unlimited amount of purchasers in a private placement. 
 
 

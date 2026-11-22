@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Short sale in real estate refers to a sale of a house when the sale price is less than the outstanding mortgage on the property. Short sales occur when the homeowner is in financial trouble and needs the home sold quickly. In order for a short sale to occur, the lending institution must agree to the short sale. Often, lenders agree not to hold the homeowner liable for any outstanding balance, and in some states, lenders are required to waive the outstanding balance. For example, if Savannah sold her home for $150,000 but owed $200,000, the lender would waive the $50,000 if agreed to in the lease. 
 
 

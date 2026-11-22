@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 De novo is a Latin term that means "anew," "from the beginning," or "afresh." When a court hears a case “de novo,” it is deciding the issues without reference to any legal conclusion or assumption made by the previous court to hear the case. An appellate court hearing a case “de novo” may refer to the lower court’s record to determine the facts, but will rule on the evidence and matters of law without deferring to that court’s findings. A trial court may also hear a case “de novo” following the appeal of an arbitration decision.
 
 

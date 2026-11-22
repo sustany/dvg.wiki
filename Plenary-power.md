@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Complete power over a particular area with no limitations. This term is often used to describe the Commerce Power of Congress. Under the Commerce Clause (Article I, Section 8, Clause 3) Congress is granted full power over interstate commerce. The Court has found that states are not able to pass laws affecting interstate commerce without the permission of Congress.

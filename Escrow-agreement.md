@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The escrow agreement is a contract entered by two or more parties under which an escrow agent is appointed to hold in escrow certain assets, documents, and/or money deposited by such parties until a contractual condition is fulfilled. In general terms, the escrow agreement should include:
 
 

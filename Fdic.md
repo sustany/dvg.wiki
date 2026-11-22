@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Federal Deposit Insurance Corporation (FDIC) insures $250,000 of deposits for each individual’s accounts at over 5,000 banks. This reassures depositors that their money is accessible in the situation where their bank fails, reducing the threat of bank runs during financial crises. The FDIC insures multiple different types of accounts including single accounts, joint accounts, and retirement accounts. An individual will be insured for up to $250,000 for each account type. For example, if an individual had a trust account, single savings account, and a retirement account, they would have a total of $750,000 of FDIC insured deposits. Also, a person can have insured accounts at multiple banks as long as they are actually separately owned banks. So, if an individual owned both a savings account and a retirement account at two different banks, they would have $1,000,000 of insured deposits. 
 
 

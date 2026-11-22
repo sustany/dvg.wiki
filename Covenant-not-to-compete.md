@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A covenant not to compete, also called a "noncompete agreement" or "non-compete clause" - is an agreement where one party promises not to engage in conduct that would increase competition for the other party for a specific period of time. This conduct typically includes divulging trade secrets / privileged information obtained while working under that employer or entering employment with the employer’s direct business competitor. A covenant not to compete is often found in an employment contract or a sale of business contract.
 
 

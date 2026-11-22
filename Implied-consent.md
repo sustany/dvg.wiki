@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Implied consent, compared to express consent (where consent is directly and clearly given with explicit words), is the agreement given by a person’s action (even just a gesture) or inaction, or can be inferred from certain circumstances by any reasonable person. The person who gives consent can withdraw the consent anytime and should have the capacity to make valid consent. The actor who gets the consent is bound by the consent and cannot exceed its scope.
 
 

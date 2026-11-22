@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Appurtenant refers to rights or restrictions that run with the land. The term is generally used in the context of easements or covenants, and is distinguished from rights or restrictions in gross, which only benefit or burden a particular person. Appurtenant rights or restrictions, in contrast, are tied to a specified parcel of land and pass on to subsequent owners when the parcel is transferred. 
 
 

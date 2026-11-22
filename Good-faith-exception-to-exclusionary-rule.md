@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Good faith provides an exception to the Fourth Amendment exclusionary rule barring the use at trial of evidence obtained pursuant to an unlawful search and seizure. If officers had reasonable, good faith belief that they were acting according to legal authority, such as by relying on a search warrant that is later found to have been legally defective, the illegally seized evidence is admissible under this exception.
 
 

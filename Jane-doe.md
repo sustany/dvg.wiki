@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Jane Doe is a pseudonym used when a woman’s true identity is concealed or unknown. Similar variations include Jane Roe, John Doe or Roe for men, or Janie Doe, Johnny Doe, or Baby Doe for children. In a lawsuit, if a person’s identity is not known when the plaintiff files the suit, the plaintiff might list the defendant as “Jane Doe.” Further, those who wish to conceal their identity in a lawsuit due to the personal nature of the claims (such as sexual assault or abuse) might use a name such as Jane Doe if the court permits it.
 
 

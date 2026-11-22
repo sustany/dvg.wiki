@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Good title is an implied condition of a contract of sale of land that the seller must convey to the buyer a good, marketable title that has no defects, no burdens, and no hazardous litigation that may result from third parties with protected legal interests in the property.
 
 

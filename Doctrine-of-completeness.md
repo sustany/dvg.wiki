@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Under Rule 106 of the Federal Rules of Evidence, when an incomplete writing or recorded statement is introduced in a trial by one party, the adverse party may require the introduction of any other parts or any other writing or recorded statement which ought, in fairness, to be considered contemporaneously with the writing or recorded statement originally introduced. This *doctrine of completeness* is to ensure the jury views the incomplete statement in its full context. 
 
 

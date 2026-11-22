@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Parental Kidnapping Prevention Act of 1980 (PKPA) establishes national standards to determine jurisdiction in interstate custody disputes. PKPA does not impose a duty on the states to exercise jurisdiction over any child custody issues, but when a state wishes to exercise jurisdiction over a determination entered by a court of a sister state, the PKPA governs which states can exercise jurisdiction and when. If the state custody statute conflicts with PKPA, the federal statute controls. 
 
 

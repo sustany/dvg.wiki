@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Special immigrants are non-citizens from certain groups, including U.S. government or international organization’s employees and their families, religious workers, and some juveniles, who can apply for permanent workers’ visas under USCIS special immigrant programs. Once approved, they may work and live in the U.S. permanently with Green Cards. See: 8 U.S.C. § 1101(a)(27). The special immigrant programs are:
 
 

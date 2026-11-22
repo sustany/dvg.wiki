@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Latin for "for oneself, on one's own behalf." When a litigant proceeds without legal counsel, they are said to be proceeding "pro se."  See, e.g. Rivera v. Florida Department of Corrections, 526 U.S. 135 (1999).
 
 

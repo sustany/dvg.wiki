@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Plagiarism is the act of taking a person’s original work and presenting it as if it was one’s own. Plagiarism is not illegal in the United States in most situations. Instead it is considered a violation of honor or ethics codes and can result in disciplinary action from a person’s school or workplace. However, plagiarism can warrant legal action if it infringes upon the original author’s copyright, patent, or trademark. Plagiarism can also result in a lawsuit if it breaches a contract with terms that only original work is acceptable.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Home office in the legal setting most commonly arises regarding the potential tax deductions under § 280A(c) of the Internal Revenue Code. Since the Tax Cuts and Jobs Act of 2017 disallowed the employee business expenses deduction until 2026, only employers and self-employed individuals qualify for the home office deduction. The deduction has specific eligibility requirements that must be met. Firstly, the part of the house used for business purposes must be used exclusively for business, meaning the room claimed cannot also be used for personal activities. Secondly, business must regularly be conducted in the room, and this requirement will vary based upon the particular nature of the business. Lastly, the home office must be the principal place of business which can be satisfied by either being the location of decision making for the business or where the business owner conducts client meetings. 
 
 

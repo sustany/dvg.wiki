@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Information that increases a defendant’s probability of innocence or absolutely relieves them of liability. Often used to describe evidence in a criminal trial that justifies, excuses, or creates reasonable doubt about a defendant’s alleged actions or intentions.
 
 

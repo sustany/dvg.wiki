@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 United States Court of Appeals for the Armed Forces (USCAAF) is a federal appellate court which exercises exclusive and worldwide jurisdiction over active members of the armed forces subject to the Uniform Code of Military Justice. The USCAAF reviews decisions decided by the court of criminal appeals of each of the armed forces. 
 
 

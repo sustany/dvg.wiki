@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A corporation is an entity that acts as a single, fictional person. Much like an actual person, a corporation may sue, be sued, lend, and borrow. Additionally, a company which has been incorporated can easily transfer ownership through stock sales and exist indefinitely.  
 
 

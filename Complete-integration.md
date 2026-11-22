@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Complete Integration refers to a record of the full expression of two parties’ intent. An oral discussion or written document is a complete integration if it captures the full agreement between the parties on some subject matter. Complete integration is contrasted with partial integration, or an expression of some of the terms of an agreement. Whether integration exists is frequently a point of dispute in contract law. 
 
 

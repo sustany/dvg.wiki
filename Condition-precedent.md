@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A condition precedent is a condition or an event that must occur before a right, claim, duty, or interests arises. A condition precedent is contrasted with a condition subsequent.
 
 

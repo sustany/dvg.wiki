@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A letter of request is a document asking a foreign court to perform an judicial act, usually to seek assistance with taking evidence or serving process in a foreign jurisdiction. Letters of request are sent directly from the authority seeking assistance to the foreign nation’s Central authority, as opposed to letters rogatory which must be transmitted through diplomatic channels. 
 
 

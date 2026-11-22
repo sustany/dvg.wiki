@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Abandoned property is defined as personal property left by an owner who intentionally relinquishes all rights to its control.  Real property may not be abandoned; see adverse possession.
 
 

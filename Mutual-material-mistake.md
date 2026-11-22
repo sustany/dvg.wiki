@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In contract law, a defense used by one party to argue that a contract is invalid. In order to use the defense of mutual material mistake to argue that formation of the contract was improper, a party must argue that: (1) there was a mistake; (2) that the mistake must be material, meaning, that it must concern substantive characteristics of the subject of the contract; and (3) the mistake was mutual, meaning both parties had the same mistaken belief.

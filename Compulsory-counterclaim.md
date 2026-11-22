@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A compulsory counterclaim is a claim made by a defendant against a plaintiff that arises from the same transaction or occurrence as the plaintiff's claim, and which is forfeited if not raised in the same lawsuit. If the defendant fails to assert a counterclaim in their answer, they are thereafter precluded from asserting it against the plaintiff in the plaintiff's pending action or in an independent action. Compulsory counterclaims are governed by Federal Rule of Civil Procedure 13(a). 
 
 

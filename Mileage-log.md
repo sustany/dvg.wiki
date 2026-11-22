@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A mileage log is a company’s record of the mileage driven in each of their vehicles. The main reason why companies should have a mileage log is because of the possibility of an Internal Revenue Service (IRS) audit. According to the IRS, an IRS audit is a review of a company’s accounts and financial information to make sure that such information is correct and to verify that the reported amount of tax is correct. 
 
 

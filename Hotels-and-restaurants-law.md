@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Hotel and Restaurant Law: An Overview
 During the middle ages in England, laws pertaining to inns and taverns favored guests. The most cited reason for such stringent laws was that innkeepers often colluded with robbers and in many instances helped to rob their guests. While today's innkeepers are in a different league than their medieval counterparts, they were still held in low regard by both the law and the public as late as the 1800s. Even today, most of the common law regulations protecting guests are still in effect. The rationale of legislators in allowing these archaic rules to remain on the books is probably the fact that as long as innkeepers are honest, then the old laws will not affect them.
 

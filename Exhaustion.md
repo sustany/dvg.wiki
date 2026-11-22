@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Exhaustion refers to the doctrine that states once a product is sold by a patent owner, the patent owner can’t sue the purchaser for having an authorized copy of the patented product. The patent owner’s exclusive rights of the patented product have been exhausted once a sale has been made. Therefore, the purchaser can use the product and resell the product without restriction. An example of this would be someone purchasing a laptop from a brand like Apple. With the sale, Apple has lost exclusive rights to that laptop and the person can use the laptop, lend the laptop to another party, or sell it without risk of a lawsuit. 
 
 

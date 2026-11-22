@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Alibi as a noun is defined as a defense to a criminal charge alleging that the accused was somewhere other than at the scene of the crime at the time it occurred. 
 
 

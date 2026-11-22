@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Comparative negligence is a tort principle used by the court to reduce the amount of damages that a plaintiff can recover in a negligence-based claim according to the degree of negligence each party contributed to the incident. Specifically, when an injured victim was partially at fault because of their own negligence, the court may assign a percentage of fault to both the injured victim and the defendant. For instance, if the court assigns 60% fault to the defendant and 40% to the plaintiff, the plaintiff may only recover 60% of the damages, rather than the full. 
 
 

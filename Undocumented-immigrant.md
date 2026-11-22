@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Undocumented immigrants are individuals who have either illegally entered the United States without inspection, or legally entered the United States with valid nonimmigrant visas but those visas have expired. For instance, an individual issued a student F-1 visa can become undocumented if they do not fulfill the minimum course of study requirement or if they work without authorization. *See:* *8 C.F.R. § 214.2(f).*
 
 

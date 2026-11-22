@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A contingent will is a will that takes effect only when a specific condition occurs. To determine whether a will is “contingent” one must look at whether the happening of the contingency is a condition precedent for the will to operate or if the language of the contingency was made to induce the drafting and execution of the will. If the condition fails to occur, the will becomes inoperative.
 
 

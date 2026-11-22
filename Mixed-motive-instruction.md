@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Courts use *mixed-motive jury instructions* in many discrimination and improper retaliation cases. These instructions usually take the following form: "If the plaintiff shows that the defendant did something that hurt her, and the action was motivated by an impermissible reason, there is a presumption that the defendant's conduct was wrong. The defendant may rebut this presumption by showing that it would have taken the action regardless of its impermissible motive."
 
 

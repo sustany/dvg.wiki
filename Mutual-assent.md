@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Agreement by both parties to a contract.  Mutual assent must be proven objectively, and is often established by showing an offer and acceptance (e.g., an offer to do X in exchange for Y, followed by an acceptance of that offer).

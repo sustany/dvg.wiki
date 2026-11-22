@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A trust instrument is a writing declaration or agreement to allocate a settlor’s property to their beneficiaries. It consists of the trust and regulates how the trust is executed. Trust instruments can be amended or revoked by the settlor at any time (but there are some exceptions, like irrevocable trusts). There are many types of trust instruments. For a trust to come into force, it should contain a certain form with necessary elements and get legal recognition (i.e., be recognized by an eligible official authority).
 
 

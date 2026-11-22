@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A concealed weapon is any deadly weapon, including a firearm, carried on or about a person hidden from the ordinary view of another person. Although the Second Amendment of the U.S. Constitution provides “the right of the people to keep and bear Arms,” certain states have laws prohibiting the carrying of concealed weapons unless the person carrying has a permit to do so.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 For the time being, the ability to make and edit contributions is loosely limited to a pool of invited author/editors, which you may join (*mailto:join-wex@liicornell.org*)].
 
 

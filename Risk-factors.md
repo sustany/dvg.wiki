@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Risk factors refer to Item 105 of Regulation S-K which requires the registrant’s management to discuss material risks to the registrant’s operations. Item 105 requires that the registrant write their risk factors in plain English and organize them logically with relevant headings. It discourages registrants from including risks that could apply generically. 
 
 

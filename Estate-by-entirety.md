@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An estate by entirety–also called tenancy by the entirety–is a type of property ownership unique to spouses. Under this form of ownership, if a married couple purchases property together, each has an equal, undivided interest in the joint property. One benefit of this structure is the right of survivorship, meaning that a surviving spouse automatically absorbs the interest of their deceased spouse without the need for a probate process. Another benefit is that estate by entirety structures prevent creditors from attaching liens on jointly owned property if the debt belongs to only one spouse. 
 
 

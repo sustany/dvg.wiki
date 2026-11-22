@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The medical certification is a document that an employer may require for an employee to take an FMLA leave year. Commonly, the employee will have fifteen calendar days to deliver the medical certification. A health care provider must issue the medical certification. The employee must bear the costs related to the issuance of the medical certification.
 
 

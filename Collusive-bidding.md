@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Collusive bidding refers to an agreement among two or more competitors to change the bids they otherwise would have offered absent the agreement. Where collusive bidding is well established, prices can rise substantially, in some cases by as much as several hundred percent. Under Section 1 of the Sherman Antitrust Act, collusive bidding is per se illegal.
 
 

@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A revocable trust is a will substitute, meaning that title of assets in the trust is transferred during the lifetime of the donor even though the benefits of the assets are not enjoyed by the beneficiary until after the death of the donor. Like all trusts, assets are passed on to a fiduciary that controls the assets for the benefit of a beneficiary. As the name suggests, a revocable trust can be revoked by the donor at anytime during the donor’s lifetime.

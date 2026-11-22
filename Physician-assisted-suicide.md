@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Physician-assisted suicide is an end of life measure for a person suffering a painful, terminal illness. It is considered a form of active voluntary euthanasia, also described as a mercy killing or the “right to die.” During a physician-assisted suicide, large doses of painkilling medication are administered by a licensed medical professional. This is in contrast to assisted suicide, where the patient is provided with the medication to end their own life.
 
 

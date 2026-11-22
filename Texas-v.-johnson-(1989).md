@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Texas v. Johnson (1989) is the U.S. Supreme Court case where the Court held that state laws which criminalize flag burning violated the First Amendment’s protection of freedom of speech. Find the full opinion here.
 
 

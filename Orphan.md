@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An orphan is a child whose parents have died. The term is sometimes used to describe any person whose parents have died, though this is less common. A child who only has one living parent is also sometimes considered an orphan. For example, USCIS lists a child with one parent who cannot properly care for them as an orphan.
 
 

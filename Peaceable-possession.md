@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In property law, peaceable possession refers to the character of possession of a piece of land. Possession is peaceable when it is held without any adverse claims made by another to recover the property. 
 
 

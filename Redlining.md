@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Redlining can be defined as a discriminatory practice that consists of the systematic denial of services such as mortgages, insurance loans, and other financial services to residents of certain areas, based on their race or ethnicity. Redlining disregards individual’s qualifications and creditworthiness to refuse such services, solely based on the residency of those individuals in minority neighborhoods; which were also quite often deemed “hazardous” or “dangerous.” 
 
 

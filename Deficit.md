@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Deficit broadly refers to a person or entity having more expenses than revenue. Typically deficit is used to refer to finances of a company or government where the entity is spending more money than it makes, having to borrow money to cover the deficit. Deficit, though, can refer to non-monetary items as well. Deficit is used in a variety of circumstances as a gauge of the performance, debt load, and financial safety of corporations and governments. 
 
 

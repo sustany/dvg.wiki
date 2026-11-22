@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An ADR method with attorneys for each side presenting their case as they would at an actual trial.  Minitrials are private, voluntary events attended by representatives from each side who have authority to settle.  Neutral third parties may also act as judges or jurors.

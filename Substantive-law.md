@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Law which governs the original rights and obligations of individuals. Substantive law may derive from the common law, statutes, or a constitution. For example, a claim to recover for breach of contract or negligence or fraud would be a common law substantive right. A state or federal statute giving an employee the right to sue for employment discrimination would also create a substantive right. Additionally, Sibbach v. Wilson (1941) illustrates how courts might approach the question of whether a law is substantive. There, the U.S. Supreme Court, in ruling that an order for a party to undergo a medical examination was a procedural and not a substantive matter, placed weight on the fact that no such substantive right existed in the common law and that no such statute touches on the matter. 
 
 

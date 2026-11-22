@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 When one party takes on the legal rights of another, especially substituting one creditor for another. Subrogation can also occur when one party takes over another's right to sue.  For example, when an insurance company compensates a policy holder for an injury, often the policy holder's right to sue the person who harmed him is subrogated, meaning it is transferred from him to the insurance company.

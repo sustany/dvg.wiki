@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Negligent infliction of emotional distress (NEID) is a tort, defined as emotional distress caused by negligent action. States differ greatly as to when they allow a cause of action for NEID and exactly how damages are calculated, unlike intentional infliction of emotional distress (IIED). 
 
 

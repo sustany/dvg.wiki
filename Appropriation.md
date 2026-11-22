@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Appropriation occurs when a defendant uses a plaintiff’s name, likeness, or image without their permission for commercial purposes. Appropriation is one of several torts falling under the category of invasion of privacy. When a defendant uses a plaintiff's name or likeness for a newsworthy purpose, however, this does not fall under the tort of appropriation and can be used as a defense by defendants.
 
 

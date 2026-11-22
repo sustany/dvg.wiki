@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A quiet title action is a special legal proceeding to determine ownership of real property.  A party with a claim of ownership to land can file an action to quiet title, which serves as a sort of lawsuit against anyone and everyone else who has a claim to the land.  If the owner prevails in the quiet title action, no further challenges to the title can be brought. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 345 U.S. 206 (1953)The Supreme Court held that the continued exclusion of an entrant noncitizen without hearing does not amount to unlawful detention, because a noncitizen seeking entry does not possess constitutional rights. The Court also held that courts may not temporarily admit a such a noncitizen into the United States pending arrangements for his departure abroad. (Read the opinion here.)
 
 The respondent noncitizen, a resident of the United States for 25 years, travelled to Hungary and stayed there for 19 months. Upon his return, the Attorney General, acting pursuant to immigration regulations, ordered him permanently excluded from the United States on national security grounds without a hearing. The order was made on the “basis of information of a confidential nature, the disclosure of which would be prejudicial to the public interest”. Because other nations refused to accept him, respondent’s exclusion on Ellis Island lasted 21 months.

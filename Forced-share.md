@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Forced share (also called elective share) refers to the amount state laws entitle a spouse or other person to regardless of what is in a will. Usually, forced share will refer to the amount a person will be able to receive when their spouse passes. They are termed forced shares because spouses cannot change the amount through a will as with intestacy laws. Instead, a person can either take what is in the spouse’s will or what the state forced share laws would give. States differ on how much spousal forced shares should be. The traditional share was one-third, but some states have specific dollar amounts, different percentages, or base the amount on length of marriage and amount of kids the couple had together.
 
 

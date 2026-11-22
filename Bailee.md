@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A bailee is a person who receives property from the owner, known as a bailor, and holds the property for the owner for a particular purpose such as custody or repair. Some examples of this include storage companies that hold people’s belongings, a dry cleaner holding someone’s clothing, and a mechanic holding someone’s car for repair.
 
 

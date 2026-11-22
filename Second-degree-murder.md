@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 There are no degrees of murder at common law. It is a modern statutory rule which divides murder into degrees according to its mens rea, but the exact definition of second-degree murder varies by jurisdiction.
 
 

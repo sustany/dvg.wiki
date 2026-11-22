@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Debt-management plan (DMP) is a term used in credit counseling to describe an agreement concluded between a debtor, a credit counseling firm and the debtor’s creditors. Under the DMP, the debtor makes a payment to the counseling firm, which after oversees the distribution of the amount among creditors. 
 
 

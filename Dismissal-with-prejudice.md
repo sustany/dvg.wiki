@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 When a court dismisses a claim and the plaintiff is barred from bringing that claim in another court. Under Federal Rules of Civil Procedure Rule 41(b), the default rule is that a dismissal is considered an “adjudication on the merits,” and therefore with prejudice. Contrast with dismissal without prejudice, where the plaintiff may subsequently bring their claim in another court.
 
 

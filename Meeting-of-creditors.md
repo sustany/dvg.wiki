@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A meeting of creditors is a meeting convened and presided by the United States trustees in a bankruptcy case. A meeting of creditors is regulated under Section 341 of Title 11 U.S. Code, and which is why this meeting is also called a “341 meeting”.
 
 

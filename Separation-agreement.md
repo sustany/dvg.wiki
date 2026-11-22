@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Voluntary agreement between spouses, made during divorce proceedings or formal separation, that may govern issues such as property division, alimony, maintenance, child support, and child custody.

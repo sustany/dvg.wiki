@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Clausula rebus sic stantibus is a clause in international conventions (international agreements or treaties) that provides for the unenforceability of a treaty due to fundamentally changed circumstances.  The doctrine is one of the oldest norms of customary international law.  *See* Elihu Lauterpacht, International Law: Disputes, War and Neutrality, pts. IX-XIV, at 14-15 (Cambridge, 2004).  A variant of this doctrine is codified in Article 62 of the Vienna Convention on the Law of Treaties.  It is commonly codified as a provision in individual treaties.

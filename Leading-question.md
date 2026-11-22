@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A type of questioning in that the form of the question suggests the answer. In general, leading questions are not allowed during the direct examination of a witness, however, they are allowed on the cross-examination of a witness. Rule Rule 611(c) of the Federal Rules of Evidence, lists the situations in which leading questions are appropriate, which include on cross-examination, when dealing with preliminary matters, when there is difficulty eliciting testimony from a witness, and when a hostile or adverse witness is being questioned.

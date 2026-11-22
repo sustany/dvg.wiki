@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In appellate cases, the document by which the court of appeals formally notifies the district court of its decision and by which jurisdiction for any necessary additional proceedings is conferred upon the district court.

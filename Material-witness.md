@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A witness who possesses information going to some fact that affects the merits of the case. Generally, the information the material witness possesses has strong probative value and few, if any, other witnesses possess the same information. Because of the importance of a material witnesses’ testimony, judges usually make every reasonable effort to have such witnesses made available to testify. For example, a continuance may be granted in the event that a material witness is unavailable.
 
 

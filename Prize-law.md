@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Prize law refers to the laws and regulations governing capture at sea during an armed conflict. In maritime law, the prize means a vessel, cargo, or other property captured in an armed conflict. The body of international customary law and treaties governing capture at sea in wartime is known as prize law, such as the rights of the captor, the distribution of the proceeds of capture, etc.
 
 

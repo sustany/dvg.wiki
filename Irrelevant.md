@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In civil and criminal litigation, a common justification for a motion to strike or objection is that evidence is irrelevant. Evidence is irrelevant when it does not relate to or affect the matter in controversy. For example, the court in Rashid v. Reed decided that evidence of a person being injured in an automobile accident was irrelevant in proving that the plaintiff was injured in the same accident, as one person’s injuries do not prove another’s.
 
 

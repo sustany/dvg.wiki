@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The duty of loyalty is one of the fiduciary duties owed by a company’s directors . The duty of loyalty requires the directors to place the interests of the company and the shareholders before any of their personal interests. The directors’ actions such as diverting corporate assets, opportunities, or information for personal gain can certainly violate their duty of loyalty. Additionally, the duty of loyalty can be also violated when a director usurps a corporate chance by taking advantage of information valuable to the company and instead gains profits from it for personal benefits.
 
 

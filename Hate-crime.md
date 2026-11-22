@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A hate crime is a criminal act motivated by another person's (usually the victim's) race, color, religion, national origin, sexual orientation, gender identity, or disability. It is also called a bias crime. A hate crime can be a crime committed against a person, property, or society as a whole. 
 
 

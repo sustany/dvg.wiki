@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 But cf. is a signal indicating that the cited source supports something similar to the opposite of the claim (proposition) just made by the author. In other words, the cited source probably conflicts with the author's claim. But cf. is the weakest of the major negative signals.
 
 

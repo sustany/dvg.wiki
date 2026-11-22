@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A bid is an offer to perform a contract for work, labor, or supplying materials at a specified price. A bid does not create rights in either the offeror or the offeree until the offeree voluntarily accepts the bid. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Habit evidence, as defined by the Federal Rules of Evidence, is evidence of a repetitive response by a person to particular circumstances, characterized by particularity and frequency. Under the Federal Rules of Evidence, habit evidence is admissible as an exception to the general rule that propensity evidence is not admissible to prove conduct on a particular occasion. Habit evidence can be used to prove how someone would act or react in a particular situation at issue.
 
 

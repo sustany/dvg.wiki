@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The term "Twinkie defense" is an umbrella term that, in the most general sense, refers to an unconventional defensive argument. The term originated from the 1979 trial of Dan White, a San Francisco politician, who was charged with first-degree murder. A testifying psychiatrist pointed out that White's consumption of sugary foods, such as Twinkies, could lead to diminished capacity. Using this testimony, White's lawyer was successfully able to persuade the jury that White lacked the premeditation and deliberation elements necessary to establish first-degree murder. As a result, White was ultimately convicted of a lighter offense of involuntary manslaughter. 
 
 

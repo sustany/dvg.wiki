@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Concealment is the act of intentionally or unintentionally not revealing information that should be disclosed and would otherwise affect the terms or creation of a contract.  A concealment can occur through either purposeful misrepresentation or withholding of material facts. Where the information could not have been known by the other party and it is known to be material by the concealing party, the concealment can give grounds for nullifying the contract.
 
 

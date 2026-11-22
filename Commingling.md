@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Commingling refers broadly to the mixing of funds belonging to one party with funds belonging to another party. It most often describes a fiduciary’s improper mixing of their personal funds with funds belonging to a client. This form of commingling violates Rule 1.15(a) of the Model Rules of Professional Conduct, which states that lawyers must keep their clients’ property separate from their own property. This District of Columbia Court of Appeals case explains that rules against commingling are not only to prevent an attorney’s misappropriation of client funds, but also to prevent the unexpected loss of client funds for reasons beyond the attorney’s control. 
 
 

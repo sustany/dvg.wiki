@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Compulsory joinder, also known as mandatory joinder, refers to the process of joining parties or claims, without which the suit could not proceed, to a single suit. Compulsory joinder is an aspect of both civil and criminal procedures. Failure or inability to join a compulsory party may result in dismissal of the lawsuit. 
 
 

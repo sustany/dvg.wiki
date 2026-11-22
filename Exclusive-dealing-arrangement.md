@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Exclusive dealing arrangements are contracts in which a seller agrees to sell all or a substantial portion of their products or services to a particular buyer, or when a buyer similarly agrees to purchase all or a portion of their requirements of a product or service from a particular seller. Because exclusive dealing arrangements restrict trade, they are subject to antitrust liability under the Sherman Act or the Clayton Act. 
 
 

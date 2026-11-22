@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A contingent fee, also known as a contingency fee, is a method of compensation for legal services. A lawyer who works on contingency receives a percentage of their client’s monetary award as compensation rather than billing a fixed hourly rate. Contingency fees are particularly common in personal injury cases, where the successful lawyer is typically entitled to around 33% of the recovery amount.
 
 

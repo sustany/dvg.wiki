@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Under the law, a child usually refers to an individual who is a minor, who is below legal age or the age of majority. The age of majority being 18 in most states. Being below the age of majority means that the child will have fewer rights but also less responsibilities than those who have attained the age of majority. It is important to note that the age of majority differs from state to state and from country to country. 
 
 

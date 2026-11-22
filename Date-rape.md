@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 “Date rape” is when someone is forced or coerced to have sexual intercourse with someone else who is considered to be an acquaintance, during or after a voluntary social engagement. This especially refers to a non-consensual sexual activity in which there has been some sort of romantic or potentially sexual relationship between two parties. More than half of all rapes are committed by relatives, current or former spouses, partners, or lovers. During a date rape trial, the biggest dispute is whether the alleged victim consented.
 
 

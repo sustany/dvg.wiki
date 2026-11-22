@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A fictitious business name is a name used by a natural person or entity for conducting business under such a name, which is different from its legal name. In the case of entities, such as corporations, a fictitious business name is any name different from that used in the articles of incorporation. For a natural person, an example is when Jane Doe (legal name) starts a catering business called JD Catering (fictitious business name).
 
 

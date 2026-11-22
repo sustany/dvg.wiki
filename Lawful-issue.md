@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In the law of trusts and estates, an issue is a lineal descendant of an individual. For example, a person’s grandchild will be considered an issue. Lawyers in these fields will often have to determine all living issues of a decedent. Determining all living issues is particularly important in cases where a person has passed away without having a will. In these situations, the decedent’s property will pass down according to the state’s intestate law.
 
 

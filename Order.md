@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A decision issued by a court or authoritative body. This includes final and non-final orders issued by a court. Also known as court order or judicial order. Outside of judicial orders, the executive branch has the power to issue executive orders. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A constable is a peace officer who has minor judicial duties such as serving legal papers and arresting lawbreakers. Some states, like Georgia, allow constables to be elected by the county governing authority. Other states, like Pennsylvania, allow constables to be elected by petition. States also provide different powers and responsibilities to their constables. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A court trial, or a bench trial, refers to the type of trial that does not involve a jury but is conducted by the judge alone, in which the judge both decides the facts of the case and applies the law.
 
 

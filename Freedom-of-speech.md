@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Freedom of speech is the right to speak, write, and share ideas and opinions without facing punishment from the government. The First Amendment protects this right by prohibiting Congress from making laws that would curtail freedom of speech.
 
 

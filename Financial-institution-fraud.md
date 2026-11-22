@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Financial Institution Fraud (FIF) is a wide category of fraud or embezzlement which occurs within or against financial institutions.
 
 

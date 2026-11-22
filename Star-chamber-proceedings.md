@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Star chamber proceeding is a phrase used in litigation to refer to an arbitrary and unfair adjudicatory proceeding. The term derives from the Star Chamber Courts of Medieval and early-modern England, which were at first used to try noblemen too powerful to be brought before common courts, but eventually became used to suppress anti-monarchical sentiment. Star Chamber Courts became seen as unfair, as they consisted of a committee of the king’s council, were conducted in secrecy, and especially during the reign of Charles I used torture to obtain confessions and suppress opposition. 
 
 

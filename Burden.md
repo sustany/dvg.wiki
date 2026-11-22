@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A burden is a generic term referring to a restriction on a use or activity. Often, the term arises in property law. For instance, real property may carry an intangible burden in the form of covenants or easements. These burdens generally prohibit certain activities, impose building restrictions, and obligate owners to perform certain duties like ensuring certain areas are exposed to sunlight or keeping a road in usable condition. 
 
 

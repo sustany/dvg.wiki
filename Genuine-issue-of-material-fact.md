@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A genuine issue of material fact is a disagreement between opposing parties on facts legally relevant to a claim.  The disagreement must be "genuine" in the sense that it must be plausible (e.g., one cannot logically dispute a contract date without also alleging that a copy of a contract with that date inaccurately reflects the agreement). 
 
 

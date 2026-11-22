@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Baker v. Carr* (1962) is the U.S. Supreme Court case that held that federal courts could hear cases alleging that a state’s drawing of electoral boundaries, i.e. redistricting, violates the Equal Protection Clause of the Fourteenth Amendment of the Constitution. In so ruling, the Court also reformulated the political question doctrine. Find the full text of the case here. 
 
 

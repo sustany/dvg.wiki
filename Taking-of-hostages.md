@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The taking of hostages, if perpetrated as part of an armed conflict, is a war crime under the Rome Statute of the International Criminal Court. The prosecutor must show the following elements:
 
 * the perpetrator seized, detained, or otherwise held the victim(s) hostage;

@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The settlor is the party that creates a trust, usually the donor. The settlor transfers legal title in some asset to the trustee. The settlor then provides in the trust instrument how that trust property is to be used for the beneficiaries. In the case of the inter vivos trust, the settlor can also be the beneficiary.  Additionally, The settlor can  be the trustee in the case of the self-declared trust.

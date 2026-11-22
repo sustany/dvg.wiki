@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An express warranty is a warranty as to the condition, quality, or nature of a good or property intentionally and clearly stated to the other contracting party. The Uniform Commercial Code § 2–313 provides that a seller can create an express warranty in the following ways: 
 
 

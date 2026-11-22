@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Carryover basis is a type of basis used when calculating the taxes of a gift recipient. Taxes based on capital gains require looking at the change in value of an asset over time, usually looking at the purchase price. However, for individuals who receive an asset as a gift, there is no purchase price to base the gain on. Carryover basis calculates the capital gains of a gifted asset by using the purchase price of the original grantor. This is to be contrasted with a step-up basis for inherited assets which looks at the market value at the time of inheritance. 
 
 

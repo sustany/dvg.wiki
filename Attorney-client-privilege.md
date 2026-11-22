@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Attorney-client privilege refers to a legal privilege that works to keep confidential communications between an attorney and their client private. Communications made to and by a lawyer in the presence of a third party may not be entitled to this privilege on grounds that they are not confidential. 
 
 

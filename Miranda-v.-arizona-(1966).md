@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Miranda v. Arizona* is the Supreme Court case where it was held that the custodial interrogation of an individual must be accompanied by an instruction that the person has the right to remain silent, any statements made can be used against the person, and that the individual has the right to counsel, either retained or appointed. Absent these safeguards, statements made in this context will be inadmissible in court. These rights have since become known as the Miranda rights. 
 
 

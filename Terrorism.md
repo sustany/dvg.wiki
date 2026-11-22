@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The word terrorism does not have a commonly agreed or legally adopted unique definition because defining its scope is politically complex, and its selective use is often the subject of controversy in and outside legal domestic and international arenas. 
 
 

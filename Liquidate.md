@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 To liquidate assets means to convert non-liquid assets into liquid assets by selling them on the open market. An individual or company can voluntarily liquidate an asset, or can be forced to liquidate assets through the bankruptcy process.
 
 

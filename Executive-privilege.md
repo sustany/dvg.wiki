@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Executive privilege is the power of the President and other officials in the executive branch to withhold certain forms of confidential communication from the courts and the legislative branch. When executive privilege is invoked in litigation, the court should weigh its applicability by balancing competing interests.  The Constitution is silent on the executive power to withhold information from the courts or Congress; the privilege is rooted in the separation of powers doctrine that divides the power of the United States government into legislative, executive and judicial branches.  
 
 

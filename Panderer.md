@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In criminal law, a panderer, sometimes simply called a pander or procurer, is someone who acts as a go-between for prostitutes and their clients and, as an agent of the sex act, collects part of the prostitute’s earnings. Colloquially, a male panderer is called a pimp, and a female one, a madam.
 
 

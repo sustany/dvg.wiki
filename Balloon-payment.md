@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Balloon payments refer to very large payments at the end of some short-term loans called balloon loans. Balloon loans are used in commercial settings and sometimes for personal loans, but since the balloon payment often is more than twice the regular payments, individuals rarely receive balloon loans. These loans usually begin with a fixed interest rate for the set loan period. Often, the loan will be refinanced before the balloon payment is due which usually results in a different interest rate. This is in contrast with adjustable rate loans and mortgages which automatically change interest rates after a certain time period, without refinancing or a balloon payment. 
 
 

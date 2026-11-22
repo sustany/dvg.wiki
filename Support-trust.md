@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A support trust is a trust that contains a provision directing the trustee to pay to the beneficiary as much of the income and principal as is necessary for the beneficiary’s education and support.  The beneficiary's interest is unreachable by creditors to the extent necessary to support the "support" purpose of the trust.  If a creditor claim would jeopardize the support function of the trust, then the attachment is void.

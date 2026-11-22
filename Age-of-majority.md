@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The age of majority refers to the age at which an individual will be legally considered an adult. It is the age at which one will be subject to the full legal rights and responsibilities of an adult, including the right to vote, the right to join the military or the right to sign a contract. After reaching the age of majority, one will become fully responsible for their own actions, contractual obligations and other undertakings. Parental duties of support will also cease. 
 
 

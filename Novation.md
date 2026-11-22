@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A novation is an agreement made between two contracting parties to allow for the substitution of a new party for an existing one. The original contracting party who is replaced by the new party with the novation is excused by the novation, and therefore the original party who is replaced gives up any rights it has against the other original party to the contract. Both original contracting parties must agree to the novation.

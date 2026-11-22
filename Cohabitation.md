@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Cohabitation is used primarily to denote the arrangement between two individuals who live together, either as spouses or unmarried partners. 
 
 

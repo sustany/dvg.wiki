@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An actual cause that is also legally sufficient to support liability.  Although many actual causes can exist for an injury (e.g., a pregnancy that led to the defendant's birth), the law does not attach liability to all the actors responsible for those causes.  The likelihood of calling something a proximate cause increases as the cause becomes more direct and more necessary for the injury to occur.

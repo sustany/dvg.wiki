@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Securities Act was Congress's opening shot in the war on securities fraud. Congress primarily targeted the issuers of securities. Companies which issue securities (called issuers) seek to raise money to fund new projects or investments or to expand their operations. These companies must attract potential investors. Therefore issuers have an incentive to present the company in a way that is attractive to investors. The Securities Act serves the dual purpose of ensuring that issuers selling securities to the public disclose material information, and that any securities transactions are not based on fraudulent information or practices. In this context, "material" means information that would affect a reasonable investor's evaluation of the company's stock. The goal is to provide investors with accurate information so that they can make informed investment decisions.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Emergency powers broadly refers to the authority given to individuals in the executive to act outside the traditional bounds of their authority in order to react to a danger that normal channels for approval could not address. The most important emergency powers are those given to the President through the National Emergencies Act. The Act enables the President to unilaterally declare a national emergency which allows them to use a plethora of powers such as deploying troops or cutting off telecommunication in the country. There are over 120 statutory provisions that may be used by the President during a national emergency.
 
 

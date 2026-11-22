@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Marital privilege, also known as spousal privilege, is recognized by the law of evidence and the Supreme Court to protect private spousal communications and prevent any testimony against a spouse from being used in judicial proceedings. Marital privileges comprise of two distinct privileges: marital communications privilege and spousal testimonial privilege. Usually, common law governs the claim of privilege unless it’s from a civil diversity case where the substantive law of the state applies (see: Fed. R. Evid. 501).
 
 

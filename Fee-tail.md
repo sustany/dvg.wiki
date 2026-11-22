@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A fee tail is a common law interest in land, which is now abolished in most states. The owner of land in *fee tail*is required to pass that land on to their children, who then may be required to pass it to their children. A fee tail is created when a deed uses the words "the heirs of his body," as in "to John Doe and the heirs of his body."
 
 

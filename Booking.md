@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Booking is the process where information about a criminal suspect is entered into the system of a police station or jail after that person’s arrest. Exact procedures may vary amongst jurisdictions, but most share similar features. Generally, police will gather fingerprints, photographs (called “mug shots”), and personal information including the crime the person is alleged to have committed. Further, police search through databases to see if the suspect has outstanding warrants. 
 
 

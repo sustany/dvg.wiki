@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Gun jumping refers to unlawful activities by a company awaiting regulatory approval for a transaction. The term arises in the context of (1) securities regulation and (2) anti-trust regulation.
 
 

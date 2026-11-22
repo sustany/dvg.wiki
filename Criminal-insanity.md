@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Criminal insanity refers to a mental illness or disease that makes it impossible for a defendant to know they were committing a crime or to understand that their actions are wrong. A defendant found to be criminally insane can assert an insanity defense. Insanity functions as a failure of proof defense where the defendant admits to having committed the wrongful act, but claims but argues they are not culpable because of their mental defect prevented them from establishing the required mental state.
 
 

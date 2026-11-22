@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An independent trustee is an individual or entity who has no interest relating to the trust. So, an independent trustee cannot be a beneficiary of the trust, contributor to the trust, or relatives of the beneficiary or contributor, and so on. Independent trustees should impartially follow the trust instruction and take responsibility for their administration behavior. 
 
 

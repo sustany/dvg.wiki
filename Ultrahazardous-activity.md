@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Ultrahazardous Activity (also known as abnormally dangerous or extrahazardous activity) refers to actions of individuals and entities that involve a high level of danger which typically carries strict liability. Ultrahazardous activity, by its nature, cannot avoid the likelihood of damaging property or individuals, and therefore, states in almost all instances hold defendants strictly liable for any damages resulting from the ultrahazardous activity, meaning no negligence must be proven. Blasting is the most common and is a useful example of ultrahazardous activity because blasting rocks tends to cause damage over large areas without complete control by the defendant. Courts may apply exceptions to strict liability for ultrahazardous activity in some circumstances where the plaintiff contributed to the activity or profited in some way from the activity. 
 
 

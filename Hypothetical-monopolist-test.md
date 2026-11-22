@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The hypothetical monopolist test is the test under the Horizontal Merger Guidelines to determine if a relevant product market is properly defined before it can be determined whether a company has monopoly power in that market, or has violated antitrust law.
 
 

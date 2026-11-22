@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An “accomplice witness” is someone who is both a witness to a crime and an accomplice in that same crime; one who participates with the defendant before, during, or after the commission of the crime. The participation must involve an affirmative act or commission by the accomplice witness to promote the commission of the offense. However, a witness is not an accomplice witness simply because they knew of the offense and did not disclose it, or even concealed it. 
 
 

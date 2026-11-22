@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Interest is a payment associated with borrowing or lending money. Generally, one party will lend another party a sum of money, called a loan. The receiving party is expected to repay that initial sum–called the principal amount–as well as an additional sum. This additional sum is the interest. Generally, the amount of interest a person must pay is determined by an interest rate, which is a percentage of the principal amount. As stated by the U.S. Securities and Exchange Commission, interest rates may be fixed, which means the rate is set and does not change. For example, if the principal amount of a loan was $100,000, and the interest rate was 10%, the borrowing party would be expected to repay the initial $100,000 plus an additional $10,000. Interest rates may also be variable or “floating,” in which case it may change over time.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A party granting a license. To grant a valid license, licensors must possess the legal power to convey the limited rights provided by the license. For example, a public entity must have the authority to grant marriage licenses for the licenses granted by the entity to be valid, and a company must possess complete ownership of a patent to license use of that patent to another entity. 
 
 

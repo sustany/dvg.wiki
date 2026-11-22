@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Right of way is the right to pass over or through real property owned by someone else, usually based upon an easement; also, “right-of-way.” The right of way may specify the parameters of the easement or may be a general right to pass over or through, known as a floating easement. Additionally, a right of way may be granted only for particular purposes—for example, to repair power lines or to make deliveries to the back door of a business. 
 
 

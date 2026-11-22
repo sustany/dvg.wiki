@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 “Ascertained” means something is found out with certainty, it is used after the “ascertain” is finished. “Ascertain” means to make certain; to establish with certainty, by the finding and judgment or decree of the court. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Tinker v. Des Moines Independent Community School Systems (1969)* was a Supreme Court case famous as a foundational case on protecting first amendment rights of students at publicly funded schools. The case arose when school administrators expelled five students for wearing black armbands to school that at the time symbolized opposition to the Vietnam War. Denouncing the war efforts then was very unpopular among many, and the school defended its policy against the wearing of the bracelets because they feared violence would result. The kids were not allowed back to school until they removed the bracelets, and the parents sued for an injunction against the school leaders. The district court and appellate court both decided in favor of the school district citing the need for schools to be able to prevent disruptive conduct.
 
 

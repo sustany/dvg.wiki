@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A notice of default is a statement sent by one contract party to notify another that the latter was in default by failing to fulfil the terms of an agreement and a legal action would follow if the latter continue to default.
 
 

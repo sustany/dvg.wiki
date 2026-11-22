@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A tax auditor is a financial professional who specializes in taxes and evaluates financial records to determine whether they comply with applicable laws and regulations. Tax auditors, applying accounting principles, examine companies, individuals, institutions and organizations for compliance with federal, state and local tax laws.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A finder’s fee is a commission paid to a person who identified for, brought to the attention of, or facilitated a business transaction between interested parties. In general, a finder’s fee is paid to a person that acted as an intermediary among parties that would not have made the deal or transaction without such intermediation.
 
 

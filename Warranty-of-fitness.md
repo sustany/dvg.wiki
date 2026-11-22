@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A warranty of fitness is a type of warranty that asserts that the goods are suitable for the special purpose of the buyer, and such warranty will not be satisfied by mere fitness for general purposes. While the good may be fit for its ordinary purpose, this warranty of fitness goes a step further by specifying that the good must be fit for a particular purpose.
 
 

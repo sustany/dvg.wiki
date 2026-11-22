@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 466 U.S. 210 (1984)The Supreme Court held that three factory surveys conducted by the Immigration and Naturalization Service (INS) did not constitute a seizure of the entire work force under the Fourth Amendment. The Supreme Court also held that the individual questioning regarding citizenship of the respondents, U.S. citizens and legal residents, did not constitute a seizure under the Fourth Amendment. (Read the opinion here.)
 
 The majority opinion written by Justice Rehnquist described how INS agents walked through factories and questioned workers about their citizenship in an attempt to find undocumented noncitizens. If the employee responded to the INS agents by saying that he was a U.S. citizen, the agents would move on to another employee. However, if the factory worker gave an unsatisfactory reply or admitted to being an alien, the INS agent asked for the employee’s immigration papers. 

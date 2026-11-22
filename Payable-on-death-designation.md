@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A payable-on-death (POD) designation, according to Keul v. Hodges Blvd. Presbyterian Church, is a “will substitute” that does not transfer ownership of the property until the death of the designator. POD designations often appear during estate planning because they are easy to set up. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A contract implied in law, also known as a quasi-contract or a constructive contract, is an obligation created by law for the sake of justice or to avoid unjust enrichment. A contract implied in law operates as a valid contract for purposes of remedy only; the general rules of contract do not apply to contracts implied in law. 
 
 

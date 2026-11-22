@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 School District of Abington Township, Pennsylvania v. Schempp (1963) is a U.S. Supreme Court case holding that mandatory religious activity as part of a public school’s curriculum, such as Bible readings and the recitation of the Lord's Prayer, violate the Establishment Clause of the First Amendment. Find the full opinion here. Bluebook citation: Sch. Dist. of Abington Twp., Pa. v. Schempp, 374 U.S. 203 (1963).
 
 

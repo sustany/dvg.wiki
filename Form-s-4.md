@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Form S-4 is the registration statement that the Securities and Exchange Commission (SEC) requires reporting companies to file in order to publicly offer new securities pursuant to a merger or acquisition.
 
 

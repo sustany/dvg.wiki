@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Descriptive marks consist of words that are indicative of the characteristics or qualities related to the goods or services associated with the mark. Unlike suggestive marks which require the consumer to use reasoning to understand the mark’s significance, descriptive marks receive less protection under the Lanham Act because they directly illustrate some characteristic of the products that require very little explanation to understand their meaning. Descriptive marks can come under protection if they acquire distinctiveness related to the seller’s goods or services.
 
 

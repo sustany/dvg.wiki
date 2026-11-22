@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Personal services, in contract law, refers to the special and oftentimes unique abilities and talents of individuals that cannot be replaced by the abilities and talents of another person. Therefore, personal services are more greatly valued than general labor. A contract for personal services usually imposes a duty to render the service, as well as a duty to forbear from rendering the service to a competitor. Some example of individuals who can perform personal services are actors, singers, athletes. 
 
 

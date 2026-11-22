@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Bureau of Alcohol, Tobacco, Firearms and Explosives (ATF) is a Department of Justice federal law enforcement agency charged with investigating violations of federal firearm, alcohol, and tobacco laws. The ATF’s mission is to protect the public from “crimes involving firearms, explosives, arson, and the diversion of alcohol and tobacco products; regulates lawful commerce in firearms and explosives; and provides worldwide support to law enforcement, public safety, and industry partners.” The ATF Director, whom the President nominates and the Senate confirms, heads the ATF, and ATF Special Agents conduct most ATF activities. 
 
 

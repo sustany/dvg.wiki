@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Necessaries refers to essentials necessary for a person to live a healthy and comfortable life. What constitutes a necessary depends on one’s socio-economic status, background, and standard of living. Thus, they may comprise things beyond the bare necessities. Some examples of necessaries include food, habitation, medical treatments, and legal services.
 
 

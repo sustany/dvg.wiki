@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Expenses of administration (also referred to as administration costs) are the required costs incurred by the administrator in carrying out the terms of an estate. These expenses can be deducted from the estate’s income, reducing tax liability. Examples of expenses include court and attorney fees. 
 
 

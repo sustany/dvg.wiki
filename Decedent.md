@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Decedent is a term that is generally used in the law governing estates and trusts, in reference to a person who has died. Decedents have rights that continue after their death and the authority to take certain actions/make certain decisions through third-party representatives. The assets of a decedent are known as the decedent’s estate. 
 
 

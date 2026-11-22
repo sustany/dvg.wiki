@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Assignment is a legal term whereby an individual, the “assignor,” transfers rights, property, or other benefits to another known as the “assignee.”   This concept is used in both contract and property law.  The term can refer to either the act of transfer or the rights/property/benefits being transferred.
 
 

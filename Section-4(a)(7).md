@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Section 4(a)(7) of the Securities Act is the codification of Section 4(1 ½). That is, Section 4(a)(7) allows an individual who holds a security issued in a private placement whose resale is restricted to resell that security in a subsequent private sale.  Find the statutory text in 15 U.S.C. 77d(a)(7), (d). 
 
 

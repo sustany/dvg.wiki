@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A false statement, usually made orally, which defames another person. Unlike libel, damages from slander are not presumed and must be proven by the party suing. See, e.g. TXO Production Corp. v. Alliance Resources, 509 U.S. 443 (1993).

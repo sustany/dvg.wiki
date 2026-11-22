@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Antitrust refers to the regulation of the concentration of economic power, particularly in regard to monopolies and other anticompetitive practices. Antitrust laws exist as both  federal statutes and state statutes. The three key federal statutes in Antitrust Law are;
 
 

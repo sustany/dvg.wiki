@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Custodial interrogation refers to the questioning of a detained person by the police in connection with a criminal investigation. A person qualifies as detained not only when under arrest, but also whenever they are not free to leave for other reasons. 
 
 

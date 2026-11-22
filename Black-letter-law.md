@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Black letter law, also known as hornbook law, refers to standard rules that are generally known and free from doubt. The black letter law on any subject consists of the principles so fundamental in that subject and contained so frequently in hundreds of years of common law that challenging them would be extremely difficult. 
 
 

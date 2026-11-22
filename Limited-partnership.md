@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Limited partnership (LP) is a type of partnership organization that limits the personal liability of some partners. In general partnerships, every partner remains personally liable for the debts and obligations of the partnership. The LP separates at least one general partner with unlimited personal liability from limited partners whose liability typically will not exceed their contribution to the partnership. LPs have been used since the 1800s as a way to allow some members to passively invest in a partnership without fearing reprisals for the actions of other partners. While limiting liability, LPs also keep the same flow-through tax treatment and much of the same contractual flexibility as a general partnership.
 
 

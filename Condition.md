@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A condition is a requirement or limitation involved in a contract, trust, law, or other legally recognized document that changes the rights and duties of those involved. Contracts often have numerous conditions which set out the parameters of the agreement, and if one party does not fulfill or follow a condition, the other party may have a right to damages or to terminate the agreement. Trusts often use conditions to control how the assets are to be delegated based upon the wishes of the grantor. Examples of conditions:
 
 

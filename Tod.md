@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 TOD (Transfer-on-death) refers to named beneficiaries receiving assets at the death of the property owner without the need for probate, facilitating the executor's disposition of the property owner's assets after his or her death. This is often accomplished through a TOD deed.
 
 

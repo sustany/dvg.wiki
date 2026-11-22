@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Occupational hazards are risks associated with working in specific occupations. The Occupational Safety and Health Administration (OSHA) describes five categories of occupational hazards: physical safety hazards, chemical hazards, biological hazards, physical hazards, and ergonomic risk factors. Physical safety hazards include anything that could lead to injury in a workplace accident. This could be slipping hazards, the operation of machinery, electrical hazards, or any other potentially dangerous condition that could exist in a workplace.
 
 

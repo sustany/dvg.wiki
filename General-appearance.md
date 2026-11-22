@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A general appearance is made when a party first comes into court and appears in the case. The party may come for any reason that recognizes the authority of the court. Some states follow common law and do not consider a general appearance made when a party comes into court purely to challenge the court’s personal jurisdiction over the defendant – this is instead known as a special appearance. The distinction is notable because in these states a general appearance is considered consent by the defendant to personal jurisdiction, and thereby waives the defendant’s right to challenge personal jurisdiction or service of process. However, Rule 12(b)(2) of the Federal Rules of Civil Procedure abolished the distinction between general and special appearances in federal courts, and many states also adopted this modification.
 
 

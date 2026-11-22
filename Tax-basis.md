@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Tax basis is the cost or value of an asset – used to determine equity or ownership for the purpose of tax assessment, exchange, or sale. It generally includes purchase price, taxes, transportation costs, and fees, and is increased or decreased based on what occurs to the property during its owner’s period of ownership in order to determine the owner’s adjusted basis. Basis creates a way for deciding what part of a sale of property or a business should be taxed. When the property is sold, the entity selling the property is only taxed for any amount of the sale that is above the basis. For example, if ABC Co. had a tax basis of $1,000,000 for a building and sold the building for $1,200,000, ABC Co. would only be taxed on $200,000 ($1,200,000-$1,000,000=$200,000).
 
 

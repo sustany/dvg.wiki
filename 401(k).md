@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 401(k) plans (also just called 401k) are types of retirement plans that an employer sponsors which allows employees to defer taxes. 401k plans originate from the Internal Revenue Code (IRC) section 401(k) which allows contributions to these plans to be tax-free until the person begins withdrawing the income during retirement. If their employer offers the plan, an employee can contribute up to a limit which changes each year along with contributions from the employer. Often, employers contribute a certain amount to a 401k plan based on the amount the employee contributes. For example, XYZ Co. may contribute 50 cents for every dollar an employee contributes to their 401k up to $10,000 every year. The employee usually has limited investment options to choose from for their 401k account depending on the employer.
 
 

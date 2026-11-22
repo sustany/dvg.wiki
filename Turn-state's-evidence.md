@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Turn state’s evidence (also known as “turn King’s evidence”) or to "flip” means the defendant chose to reveal valuable evidence to the prosecutor, in exchange for a reduction of the charge or the dismissal of some charges. When the defendant “flips” they are said to have "turned state's evidence.” 
 
 

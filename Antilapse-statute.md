@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Anti-lapse statutes are laws enacted in every state that prevent bequests from lapsing when the intended beneficiary has relatives covered by the statute. Without the statutes, if someone were to bequeath something to an intended beneficiary and the beneficiary dies before the testator, the gift would lapse, meaning it would be distributed amongst the rest of the testator's estate as if the gift never occurred. Anti-lapse statutes prevent this from occurring in many circumstances involving relatives. 
 
 

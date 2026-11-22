@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A month-to-month tenancy is a periodic tenancy that does not have an expiration date and thus runs for an indefinite time. The tenant continues as such and pays the monthly rent to the landlord until one of the parties gives notice to terminate the tenancy.
 
 

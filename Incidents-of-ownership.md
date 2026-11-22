@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An incident of ownership denotes the possession or retainment of certain rights or benefits over property. This term is often used in life insurance or property disputes. For example, the right to the rent that comes from a mortgaged property is one of the most common forms of incident of ownership. For example, in New Jersey, a mortgagor is entitled to all incidents of ownership, including the right to receive rent. However, if the mortgagor defaults or breaches any mortgage condition, then the mortgagee obtains all incidents of ownership (or common law title) and right to possession of the mortgaged premises. 
 
 

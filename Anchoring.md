@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In negotiations, “anchoring” refers to the common tendency of giving undue weight to the first value or number put forth, and to then inadequately adjust from or counter the first value or number, or the “anchor.” 
 
 

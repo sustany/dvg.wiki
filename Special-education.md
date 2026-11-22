@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Special education refers to the individualized educational program (IEP) designed to meet the special needs of a child (up to 21 years of age in this context) with a disability, to help them learn and succeed.  Disabilities might include physical, mental, behavioral, emotional, or learning difficulties. The Individuals with Disabilities Education Act (IDEA) requires that all public schools provide children with disabilities this individualized special education. Further, while private schools are not required to design an IEP, they must still adhere to Section 504 of the Rehabilitation Act of 1973 and thus must still make reasonable accommodations for a child’s disability. 
 
 

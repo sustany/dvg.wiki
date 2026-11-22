@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Garnishment refers to a court ordered process for collecting on a judgment, which takes money directly from the defendant’s wages or other third party who owes the defendant a debt. A garnishment order instructs a third-party who owes money to the defendant, typically the defendant’s employer or the defendant’s bank, to pay some or all of that money to the plaintiff instead of the defendant. This third party is called a garnishee.
 
 

@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A general intangible in which an account debtor's main obligation is to pay money.  Loosely, a non-physical asset that is not easily assessed but manifests itself as an income stream for a given commercial entity.  *See* UCC § 9-102(a)(61).

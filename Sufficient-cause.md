@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Sufficient cause, or good cause, refers to a legal determination that there exists sufficient reason to support a case or decision. Sufficient cause is tied to causation but varies depending on legal context. For example, in torts, sufficient cause for a negligence case requires the plaintiff to show that the defendant's failure to meet a certain standard of care directly caused the plaintiff's injury. Tort law also has a special rule for when multiple sufficient causes independently, but concurrently, produce a result. Namely, if a defendant causes a result that another actor would have caused regardless (e.g., fatally injuring a victim that is subsequently fatally injured by a third party), then the defendant will nonetheless be liable despite their actions not being the but-for cause of the result. 
 
 

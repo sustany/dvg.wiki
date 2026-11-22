@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Cancellation of a contract.  Rescission may be unilateral, as when a party rightfully cancels a contract because of another party's material breach.  Rescission can also be mutual, as when the contracting parties agree to discharge all remaining obligations.  Finally, courts can use rescission as a synonym for voiding a contract, as for reasons of public policy.

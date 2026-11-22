@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An invitee is a person who enters another's property with the owner's express or implied invitation. For example, this could be a situation such as a customer entering a store or a guest attending a social event at a private residence. The duty owed by a property owner to an invitee is typically one of reasonable care to keep the premises in a reasonably safe condition and to warn of any known dangerous conditions that are not open and obvious.
 
 

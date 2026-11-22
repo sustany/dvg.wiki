@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A criminal procedure that is adversarial.  It is conducted (often by a magistrate) to determine if the prosecution has enough evidence to continue the prosecution. Witnesses present evidence for the prosecution and the defendant may also present witnesses. Both sides are allowed to question, or cross-examine, the witnesses of the opposing side. The court may dismiss the charges after the hearing if not supported by probable cause.

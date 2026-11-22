@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 1) A provision in a deed which creates a new right or interest for the grantor in the conveyed real property. For example, if a grantor is selling lots that have a private road traversing it, which the grantor wants to maintain access to, the deed might contain a reservation similar to the following: "grantor reserves to himself an easement of access to lots."
 
 

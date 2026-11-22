@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Fighting words are words meant to incite violence such that they may not be protected free speech under the First Amendment. The U.S. Supreme Court first defined them in *Chaplinsky v New Hampshire (1942)* as words which "by their very utterance, inflict injury or tend to incite an immediate breach of the peace. It has been well observed that such utterances are no essential part of any exposition of ideas, and are of such slight social value as a step to truth that any benefit that may be derived from them is clearly outweighed by the social interest in order and morality."
 
 

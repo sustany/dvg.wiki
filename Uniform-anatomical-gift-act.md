@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Originally enacted in 1968, the Uniform Anatomical Gift Act is a federal framework that sets how anatomical gifts can be made. Every state has enacted the provisions of the act in some form. The act allows a decedent or surviving relatives to donate certain parts of the decedent's organs for certain purposes, such as giving to those in need or for medical research. The act was revised in 1987 and again in 2006. The revisions made in 2006 aimed to address shortages and encourage donation. The 2006 revised act: expanded the list of persons who can consent to organ donation on behalf of an individual; gave every individual the opportunity to donate their organs at or near death; and stated that individuals who refuse to donate must explicitly state so.
 
 

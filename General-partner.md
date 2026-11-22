@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 General partners are two or more persons engaged in a business for the purpose of joint profit, thereby creating a general partnership. General partners assume unlimited joint and several personal liability; as such, a general partner may be personally liable for the actions of other general partners. 
 
 

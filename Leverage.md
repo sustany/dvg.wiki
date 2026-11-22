@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Leverage is the use of borrowed money or debt to purchase assets or undertake an investment, often in real estate. Leveraging is a high risk, high reward strategy, used by both individuals and corporations. Leveraging allows a buyer to purchase assets worth more money than they have available, thus increasing the potential for returns on investment. Leveraging works when the returns outweigh the costs of borrowing, resulting in profits for the buyer. However, if a leveraged investment underperforms or decreases in value, buyers could lose a lot of money.
 
 

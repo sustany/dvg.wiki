@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In civil cases, damages are the remedy that a party requests the court award in order to try to make the injured party whole. Typically damage awards are in the form of monetary compensation to the harmed party. Damages are imposed if the court finds that a party breached a duty under contract or violated some right. The sum of money included in the damages can be compensatory damages that are calculated based on the harmed party’s actual loses, or punitive damages intended to punish the wrongdoer.  The term "actual damages" is synonymous with compensatory damages and excludes punitive damages. 
 
 

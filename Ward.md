@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Courts may appoint guardians to care for people who cannot properly take care of themselves, due to age or legal incompetence.  These protected people are the *wards* of their guardians.

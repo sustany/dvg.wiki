@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Mirandize refers to the act of reading or reciting a Miranda warning. The requirement to give Miranda warnings came from the Supreme Court decision, *Miranda v. Arizona, 384 US 436 (1966)*. In *Miranda*, the Court held that a defendant cannot be questioned by police in the context of a custodial interrogation until the defendant is made aware of the right to remain silent, the right to consult with an attorney and have the attorney present during questioning, and the right to have an attorney appointed if indigent. Note the changes to Miranda warning consequences in *Vega v. Tekoh*. In *Vega v. Tekoh (2022)* the Supreme Court held that violating Miranda Rights does not provide a basis for a § 1983 claim. Meaning, officers who fail to Mirandize individuals prior to an interrogation have qualified immunity. 
 
 

@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Also known as the Credit CARD Act.  Federal legislation that ends some deceptive practices used by credit card companies.  Some of these practices result in consumers being trapped in expensive debt.

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A confidence game is when a person defrauds a victim of their money, property, or information through tricks. The perpetrator is able to defraud the victim of their possessions through gaining the victim’s trust.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 To construe means to determine the meaning of the text of a written document (a statute, regulation, court decision, etc.) based on the rules of legal interpretation.
 
 

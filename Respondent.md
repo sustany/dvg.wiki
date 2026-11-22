@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The respondent is the party against whom a petition is filed, especially one on appeal. The respondent can be either the plaintiff or the defendant from the court below, as either party can appeal the decision thereby making themselves the petitioner and their adversary the respondent. Formerly, in the equity courts of common law, the defendant was always called the respondent. see also petitioner.

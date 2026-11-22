@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A loan given to homeowners in exchange for equity in their homes.  The loan does not have to be repaid until the homeowner dies, sells the house, or moves.  Under the FHA's reverse mortgage program, homeowners must be at least 62 years of age, own the property completely or have only a small mortgage, and meet various other conditions to qualify.

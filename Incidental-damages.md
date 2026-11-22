@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Typically available to buyers or sellers, courts will often award incidental damages to the party injured by the breach of another party for the costs of transporting the goods or arranging to cover the contract after the breach occurs, or any other damages reasonably related to the damages caused by the breach.

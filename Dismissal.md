@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A dismissal refers to the court’s decision to terminate a court case without imposing liability on the defendant. The court may dismiss a case in response to a defendant’s motion to dismiss or do so sua sponte. According to Federal Rules of Civil Procedure (FRCP) 41(a), a plaintiff may also voluntarily dismiss an action by choosing to drop the case or by reaching an out of court settlement with the defendant. 
 
 

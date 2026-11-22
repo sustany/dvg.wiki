@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Title III of the Digital Millennium Copyright Act, the Computer Maintenance Competition Assurance Act, broadened Section 117 of the Copyright Act to allow third-party maintenance organizations to used software licensed to a computer’s owner or lessee as part of their maintenance activities, overriding the Ninth Circuit’s 1993 decision in *MAI v. Peak*.
 
 That case held that "the loading of software into a computer constitutes the creation of a copy under the Copyright Act," and because Peak, as a third-party maintenance company, did not have permission under the licenses to the computer owners to load the MAI's maintenance software in preparation for running it, Peak infringed MAI's copyrights.

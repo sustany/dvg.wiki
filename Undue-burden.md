@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An undue burden arises if the purpose or effect of the state restriction on abortion has placed a substantial obstacle on a someone seeking an abortion of a non-viable fetus. If the person seeking an abortion of a non-viable fetus can prove that they would endure an undue burden as a result of a state restriction on abortion, then the statute imposing an undue burden will be struck down either entirely or partially. On the other hand, the government could pursue its interest in protecting the health of the pregnant person as long as the government’s interest has a rational relation and does not impose an undue burden. 
 
 

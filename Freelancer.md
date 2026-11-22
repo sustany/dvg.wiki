@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A freelancer is not an employee for any organization and is essentially an independent contractor who gets paid on a per-job basis. Unlike an employee, a freelancer has the freedom to complete different jobs simultaneously given there is no exclusive contract between the freelancer and the client. A freelancer is still required to pay income taxes and the self-employment tax mandated by the Internal Revenue Service (IRS). A freelancer enjoys the benefits of working at home, having flexible hours, and choosing projects that interest them. However, freelancers do not enjoy the benefits of working for an employer which includes insurance and retirement plans. 
 
 

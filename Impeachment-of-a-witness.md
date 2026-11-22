@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Impeachment of a witness refers to the process of discrediting or undermining the credibility of a witness during a trial, by presenting evidence or asking questions that contradict their testimony or reveal a bias, inconsistency, or falsehood in their statements. It is a common strategy used by attorneys to challenge the veracity of a witness and to cast doubt on the reliability of their testimony. In federal court, Federal Rules of Evidence 607 provides that any party may attack the credibility of a witness by introducing evidence that reflects on the witness's character for truthfulness, prior inconsistent statements, bias, interest, or other reasons.
 
 

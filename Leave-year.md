@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 According to the Family and Medical Leave Act (FMLA), a leave year is a right an employee has to take an FMLA leave, provided the employee works for a covered employer. Generally, the FMLA covers private employers with 50 or more employees, government agencies, and elementary and secondary schools. However, the FMLA does not cover private employers with less than 50 employees. 
 
 

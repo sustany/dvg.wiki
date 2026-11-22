@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The "automobile exception" is an exception to the general requirement of a warrant for searches and seizures under the Fourth Amendment.  Under the exception, a vehicle may be searched without a warrant when evidence or contraband may possibly be removed from the scene due to the mobility of a vehicle such that it is not practical to secure a warrant without jeopardizing the potential evidence.
 
 

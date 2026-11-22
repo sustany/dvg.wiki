@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A verdict that shocks the conscience of the court because it appears to stem from factors extraneous the judicial proceedings.  For instance, the jury may have been prejudiced against the defendant or overly swayed by emotionally draining evidence.  Most verdicts are deemed excessive because the money damages awarded far exceed the compensation given in similar cases; the typical result is a judge-ordered decrease of the award.

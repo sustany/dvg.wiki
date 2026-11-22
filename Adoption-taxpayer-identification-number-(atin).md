@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An Adoption Taxpayer Identification Number (ATIN) is a unique nine-digit number issued by the Internal Revenue Service (IRS) as a temporary taxpayer identification number for a child in a domestic or foreign adoption process. Taxpayers must provide in their federal tax returns a valid identifying number for any persons listed as dependents. Therefore, while the adoption process is finalized, if the prospective adoptive child qualifies as a dependent for tax purposes, the adopting parents may use the ATIN to identify the child in their federal income tax returns.
 
 

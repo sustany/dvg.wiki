@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A suspect is a person who is believed to have committed a crime, but has not yet been found guilty. If a suspect received an arrest warrant, they might then be identified as a defendant; and after the suspect was convicted or found guilty, they would be called an offender.
 
 

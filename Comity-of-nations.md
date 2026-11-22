@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The “comity of nations” doctrine permits recognition of foreign proceedings to the extent that such proceedings are determined to be orderly, fair, and not detrimental to another nation’s interests. Unlike enforcement of judgments between states in the United States (which is governed by the Comity Clause of the Constitution - Article IV, § 2, Clause 2), there is no Constitutional obligation on a U.S. court to recognize or enforce a foreign judgment. Neither is comity of nations embodied in international law. However, sovereign nations still use comity of nations for public policy reasons.
 
 

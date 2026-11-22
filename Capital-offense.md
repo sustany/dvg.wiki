@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A capital offense is a criminal charge that is punishable by the death penalty. It is not necessary that the actual punishment imposed was the death penalty, but rather a capital office is classified as such if the permissible punishment prescribed by the legislature for the offense is the death penalty. Although crimes punishable by death vary from state to state, generally, capital offenses include first degree murder, or murder with special circumstances. 
 
 

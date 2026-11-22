@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A sheltered workshop is a place of employment that provides opportunities for people who are developmentally, physically, or mentally impaired. According to the United States Social Security Administration (SSA), a sheltered workshop serves to prepare people for work in the general economy and includes services such as physical rehabilitation, basic training (e.g. handling money), specific job skill training, and providing work experience. 
 
 

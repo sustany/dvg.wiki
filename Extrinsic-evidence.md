@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Extrinsic evidence, as used in the context of contract construction, is evidence relating to a contract but not appearing on the four corners of the contract because it comes from other sources involving the setting in which the parties negotiated the contract. 
 
 

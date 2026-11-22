@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Nonconforming use refers to when local governments change zoning laws and allow existing property some form of exemption from abiding by the new regulations. Zoning is an important tool used by city leaders, but often, new zoning regulations would not receive support and would devastate particular individuals if they apply to pre-existing property. Without nonconforming use, a business may have to level their entire business just because an area becomes rezoned as residential only. To avoid this predicament, city governments weave nonconforming use clauses into zoning laws that grant some exemptions for property developed before the regulations. 
 
 

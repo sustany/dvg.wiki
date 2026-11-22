@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Notorious possession is typically a common law requirement of the doctrine of adverse possession.  The requirement establishes that acts of ownership must be observable by others, and not be secret or hidden.  The exact name of the requirement and the standards used to establish what acts of ownership are notorious vary by jurisdiction.  For example:
 
 

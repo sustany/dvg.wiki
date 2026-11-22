@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Damages awarded for losses suffered in reasonable reliance on a promise.  Reliance damages are calculated by asking what it would take to restore the injured party to the economic position occupied before the party acted in reasonable reliance on the promise.  Reliance damages may be awarded after a breach of contract or by way of promissory estoppel.

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Labor certification refers to the permanent labor certification (referred to as PERM) that employers must receive before applying for a visa for non-U.S. citizens that the employer wishes to employ within the U.S. The employer must go through a set of procedures attempting to hire U.S. employees and only if unsuccessful may they apply for a labor certification for a foreign applicant. If a job does not qualify for an exception like for national interests or for skilled-labor, a foreign employee must receive a labor certification to work long-term in the United States. 
 
 

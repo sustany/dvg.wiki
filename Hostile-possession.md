@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A hostile possession is the action of an occupier who does not have the true owner’s consent or permission, but possesses or occupies the real property of the true owner. Since such an action has the intent to claim the property rights against the owner’s right, it is hostile. To test whether hostility exists, an objective test is applied. The state of mind (e.g., intent, purpose) of the possessor is of no importance, and it doesn’t matter whether the possessor believes the property is his or her own.
 
 

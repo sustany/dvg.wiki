@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Obstruction of justice broadly refers to actions by individuals that illegally prevent or influence the outcome of a government proceeding. While the quintessential example of obstruction of justice involves tampering in a judicial proceeding, there are numerous laws on obstruction of justice, covering all branches of government and targeting different kinds of obstruction. Instead of one law, law on obstruction of justice is located in multiple federal and state statutes, given the numerous methods in which obstruction can be carried out. 
 
 

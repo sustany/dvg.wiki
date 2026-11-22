@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A contractual provision that operates as a catch-all for items, terms, or conditions that were not included in the instrument or provided by statute. Such clauses are primarily used in insurance contracts and in drafting a last will and testament.
 
 

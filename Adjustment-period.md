@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Adjustment period is the time within which the interest rate on an adjustable-rate mortgage (ARM) can reset. It is the scheduled amount of time between each adjustment date.
 
 

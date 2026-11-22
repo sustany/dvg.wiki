@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Age Discrimination in Employment Act (ADEA) was issued in 1967 and signed into law by President Lyndon B. Johnson and prohibits discrimination on the basis of age. While the Act permits certain age distinctions, it prohibits discrimination based on age, and provides special protection for employees of 40 years and older. The ADEA promotes equal employment opportunity for employees of all ages. The Act deals with all the stages of employment law, and prohibits discrimination during the hiring, promotion, discharge, compensation or term of employment. The ADEA applies to employers who employ at least 20 employees on a regular basis within the current or prior calendar year and is enforced by the Equal Employment Opportunity Commission. 
 
 

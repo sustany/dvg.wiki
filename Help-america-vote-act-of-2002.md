@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Help America Vote Act of 2002 (HAVA) was a major bipartisan piece of legislation that attempted to resolve many of the issues across the country in running elections highlighted by the 2000 presidential election. Some of the more important changes made by HAVA include mandating voting technology requirements, requiring state-wide voter registration databases, and increasing registration requirements. HAVA has been a foundational piece of legislation with many pieces of federal election legislation to this day being additions to or modifications of HAVA.
 
 

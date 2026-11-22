@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In this case, the United States Court of Appeals for the Ninth Circuit affirmed the grant of a summary judgment motion against an anti-spam plaintiff, James S. Gordon, Jr. The court held that Gordon lacked standing to bring claims under the CAN-SPAM Act of 2003, and that Gordon's claims under Washington's Commercial Electronic Mail Act ("CEMA") were preempted by the CAN-SPAM Act of 2003. Gordon also brought claims under Washington's Consumer Protection Act. However, because these claims relied primarily on Gordon's CEMA claims, the Ninth Circuit determined that they were also properly dismissed.
 
 

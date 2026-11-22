@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Reorganization is: 1) The implementation of a business plan to alter a corporation’s structure or finances because of financial duress, a desire to change strategy, or a government order. It may involve, among other tactics, changes in assets and liabilities; changes in ownership structure or corporate control; consolidating, selling, or eliminating departments or product lines; replacing or discharging employees; or renegotiating debt agreements. 
 
 

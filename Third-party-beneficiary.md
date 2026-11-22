@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A third-party beneficiary is a person who is not a contracting party of a contract but can still receive the benefits from the performance of the contract. The privity of the contract is between the contracting parties - the promisor and promisee. A promisor is a party that makes promises to benefit the third-party beneficiary. A promisee is a party who pays consideration to obtain the promisor’s promise. For instance, a mother purchased medical insurance for her son from an insurance company; the mother is the promisee, the son is the third-party beneficiary and the company is the promisor.
 
 

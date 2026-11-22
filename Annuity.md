@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Annuities are long-term contracts between individuals and insurance companies that individuals typically enter into as part of retirement planning.  Individuals make payments to the insurance company, which the insurance company will in turn invest.  Insurance companies will then make regular disbursements to the individual, which are guaranteed for an agreed upon period of time.  In essence, an individual pays for the guarantee of income during retirement years, for the insurance company to grow the payments, and to remove the risk that the individual outlives their retirement savings. 
 
 

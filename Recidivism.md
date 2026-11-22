@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Tendency to engage in repeated criminal behavior.  Usually refers to the condition of being convicted for a crime, serving the sentence, and then committing another crime that results in a new conviction and sentence.  High rates of recidivism in a jurisdiction may indicate that other jurisdictions have better correctional programs for persons convicted of a crime.

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A misrepresentation is a false or misleading statement or a material omission which renders other statements misleading, with intent to deceive. Misrepresentation is one the elements of common law fraud, and other causes of action for fraud, such as securities fraud.
 
 

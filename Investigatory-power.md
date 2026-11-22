@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Investigatory power refers to the legal authority granted to conduct investigations and gather information related to criminal activities, national security threats, and other matters of public interest.
 
 

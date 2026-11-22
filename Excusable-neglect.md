@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Excusable neglect is a term associated with legal proceedings, notably in bankruptcy cases, that includes inadvertence, mistakes, carelessness, or any other intervening circumstances beyond a party's control. A court has the discretion to allow a party to file a motion after the deadline if it finds excusable neglect. It is worth noting that the litigant and their attorney's conduct are considered as joint when deciding whether the neglect was excusable. In other words, clients are held accountable for the acts and omissions of their attorneys.
 
 

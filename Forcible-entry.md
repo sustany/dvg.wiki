@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Forcible entry means to enter a person’s property by force and against the occupants wishes. It usually involves taking possession of a house, other structure, or land by using physical force or serious threats against the occupants. This can include: 
 
 

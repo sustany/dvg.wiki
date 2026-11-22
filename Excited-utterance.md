@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Excited utterance, under the Federal Rules of Evidence, is defined as a statement that concerns a startling event, made by the declarant when the declarant is still under stress from the startling event. Excited utterance is an exception to the hearsay rule.
 
 

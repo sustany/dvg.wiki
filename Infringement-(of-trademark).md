@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A person infringes another’s trademark through unauthorized use of that trademark or service mark (or by using a substantially similar mark) on competing or related goods and services. The success of a lawsuit to stop the infringement turns on whether the defendant's use causes a likelihood of confusion in the average consumer. If a court determines that confusion is likely, the owner of the original mark can prevent the second user's use of the infringing mark and sometimes collect damages.
 
 

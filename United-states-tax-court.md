@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Established by Congress under Article I of the Constitution. 
 
 Upon a determination of a tax deficiency by the Commissioner of Internal Revenue, the taxpayer may dispute the deficiency in the Tax Court before paying any disputed amount. 

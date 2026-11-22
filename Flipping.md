@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Flipping is a slang term for a popular real estate investment strategy where someone buys a property at a low price and quickly resells it at a higher price. Typically, the person will make improvements to the property before attempting to resell it. 
 
 

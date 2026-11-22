@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A civil penalty is a non-criminal remedy for a party’s violations of laws or regulations. Civil penalties usually only include civil fines or other financial payments as a remedy for damages. An action seeking a civil penalty can be brought by the government, or by a private party in the shoes of the government.
 
 

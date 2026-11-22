@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Pretrial, also called pretrial conference or pretrial review, is a hearing prior to trial, which all parties involved in the trial attempt to determine the issues, laws, or facts matter, before the court trial. It would be held when all initial pleadings have been submitted.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The “clearly erroneous” standard is a standard of review in civil appellate proceedings. In the *United States v. United States Gypsum Co.* the Supreme Court stated that the Federal Rule of Civil Procedure 52(a) provides that “a finding is ‘clearly erroneous’ when although there is evidence to support it, the reviewing court on the entire evidence is left with the definite and firm conviction that a mistake has been committed.” Essentially, the appellate court must determine that a finding is unsupported by substantial, credible evidence in the record to meet this standard.
 
 

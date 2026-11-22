@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Disbarment is the most severe sanction for attorney misconduct, which involves the removal of an attorney's license to practice law. Since the court has exclusive responsibility to license lawyers, it has sole authority / discretion to remove the license; less severe sanctions like suspension, probation, and reprimand can also be used to sanction misconduct when appropriate.
 
 

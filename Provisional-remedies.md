@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Provisional remedies are pre-judgment or pre-trial court orders intended to preserve the status quo until the court issues a final judgment. Provisional remedies include attachment, garnishment, replevin, receivership, notice of pendency, and temporary injunctions such as temporary restraining orders or preliminary injunctions.
 
 The Due Process clauses of the Constitution apply to provisional remedies, because they cause deprivation of liberty or property. However, provisional remedies must have fewer procedural safeguards that final judgments do. Otherwise, they would be pointless.

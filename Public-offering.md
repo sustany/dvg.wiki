@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A public offering is an offering of a company’s securities to public markets. A company’s first offering of securities to the public is known as an initial public offering (IPO).  Subsequent offerings are known as follow-on offerings. In both cases, Congress and the Securities and Exchange Commission (SEC) regulate the process through which companies conduct a public offering. Compare with private placement, which are securities not offered to the public. 
 
 

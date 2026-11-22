@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Constructive discharge occurs when an employee quits their job in response to working conditions that are so poor that no reasonable person would stay. Like other “constructive” variants, constructive discharge functions in the eyes of the law as if the employee was terminated. 
 
 

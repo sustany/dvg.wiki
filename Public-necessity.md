@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In tort law, a defense that can be used against charges of trespass where a defendant interferes with a plaintiff's property in an emergency situation to protect the community or society as a whole from a greater harm that would have occured if the defendant had not committed trespass. Public necessity serves as an absolute defense, and a defendant is not liable for any damages caused by his trespass.  Contrast with private necessity.  See also necessity defense.

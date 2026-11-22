@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Generally, an infringement refers to the act of unlawful copying of material under intellectual property law. It is an act that interferes with the right of intellectual property ownership.
 
 

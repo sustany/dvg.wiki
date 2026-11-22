@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 444 U.S. 252 (1980)
 
 The Supreme Court held that the U.S. government must prove intent to surrender U.S. citizenship and not just the voluntary commission of a expatriating act and that the appropriate standard of proof for analyzing the citizen’s conduct would be proof by a preponderance of the evidence. The Court also held that it is permissible for the government to have a rebuttable presumption that the expatriating act was committed voluntarily. (Read the opinion here.)

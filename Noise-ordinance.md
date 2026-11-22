@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A municipal law that regulates the nature and level of sound that can be emitted in a given place at a given time.  Thus, people hosting a social party or an industrial plant might be penalized for sound that violates a noise ordinance.

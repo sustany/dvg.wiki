@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The sheriff commonly acts as the highest law enforcement officer of the county. The citizens of the county elect the sheriff. Sheriffs usually serve four-year terms. Although in a few states, sheriffs serve for two, three, and six-year terms. Each state has its required qualifications for a person to become sheriff. The list of qualifications may vary from state to state. 
 
 

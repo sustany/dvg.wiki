@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A term used to refer to Louisiana’s equivalent of a holographic will. These are wills that are handwritten, signed, and dated by the testator alone and as such are typically unattested and unnotarized, meaning that no third party witnessed the signing of the will or formally established its authenticity. In Louisiana, if such a will is valid, it can also be used to create a valid trust. *Succession of Payne*, 524 So. 2d 803, 806 (La. Ct. App. 3d Cir. 1988).
 
 

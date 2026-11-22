@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Holdover tenant refers to a renter staying in the property after their lease terminates without signing a new lease. In this situation, the landlord may take steps to remove the tenant from the property or bind the tenant to a new lease.
 
 

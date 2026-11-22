@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A counteroffer functions as both a rejection of an offer to enter into a contract, as well as a new offer that materially changes the terms of the original offer. Because a counteroffer serves as a rejection, it completely voids the original offer. Thus, the original offer can no longer be accepted.
 
 

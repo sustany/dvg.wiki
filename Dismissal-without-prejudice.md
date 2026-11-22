@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 When a court dismisses a claim but leaves the plaintiff free to bring a subsequent suit based on the same grounds as the dismissed claim. In *Semtek Intern. Inc. v. Lockheed Martin Corp.*, the Supreme Court pointed out that one of the main features of dismissal without prejudice is that it does not prevent refiling of the claim in the same court. Contrast with dismissal with prejudice. Under Federal Rules of Civil Procedure Rule 41(b), the default rule is that a dismissal, except in the case of voluntary dismissal by the Plaintiff (Rule 41(a)), is considered an “adjudication on the merits,” and therefore with prejudice. Ash v. Cvetkov illustrates too that, generally in the federal court system, District Courts possess discretion in determining whether to dismiss with or without prejudice.
 
 

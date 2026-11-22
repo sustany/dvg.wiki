@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 S corporations are corporations that are taxed on a "flow -through" basis. This means that tax liabilities from income (or deductions from losses) are passed onto the corporations' shareholders to be declared individually. This tax scheme is distinct from that of ordinary corporations, or C corporations, in which profits are taxed at both the corporate level and (again) when distributed to stockholders. As a result, those wishing to avoid the "double taxation" of an ordinary corporation would find electing S corporation status desirable. 
 
 

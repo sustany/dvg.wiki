@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The duty of care is a fiduciary duty requiring directors and/or officers of a corporation to make decisions that pursue the corporation’s interests with reasonable diligence and prudence. This fiduciary duty is owed by directors and officers to the corporation, not the corporation’s stakeholders or broader society. 
 
 

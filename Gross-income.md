@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Gross income refers broadly to any income an individual or company receives except that which is excluded by the internal revenue code (IRC) such as gifts and child support. 
 
 

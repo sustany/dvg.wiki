@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Executory refers to something (generally a contract) that has not yet been fully performed or completed and is therefore considered imperfect or unassured until its full execution. Anything executory is *started* and not yet finished, or is in the process of being completed in order to take full effect at a future time.
 
 

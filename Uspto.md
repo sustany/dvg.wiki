@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The US Patent and Trademarks Office (USPTO) is a federal agency that grants patents for the protection of inventions and registers trademarks for products and services.
 
 

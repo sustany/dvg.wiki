@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A flaw, dangerous condition, or other deficiency which is reasonably apparent to the ordinarily prudent person. (Contrast with a latent defect). The California Code of Civil Procedure, § 337.1(e) defines patent defect as “a deficiency which is apparent by reasonable inspection.” In the context of negligence, patent defects may exonerate a party from liability. That is, if the injured party seeking damages because of a defect on a premise suffered their injury as a result of a patent defect, then the potentially liable party may not be liable. To illustrate, the California Code of Civil Procedure, § 337.1(a)(3) states that, “no action shall be brought to recover damages from any person. . . for. . . [i]njury to the person or for wrongful death arising out of any such patent deficiency.”
 
 

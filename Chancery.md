@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Chancery originated in Medieval England as a distinct court of equity, named for the Lord Chancellor. In its earliest form, those who were unable to obtain an adequate common law remedy could petition the King of England, who would refer the case to the Lord Chancellor. Over time, Chancery grew from an administrative body within the King’s Council to a separate court with its own formalized procedures and doctrines. Compared to the increasingly rigid courts of common law, the Court of Chancery provided more adaptable remedies based on notions of moral fairness. While courts of common law were mostly limited to providing monetary damages, the Court of Chancery could order forms of equitable relief such as specific performance or injunctions. 
 
 

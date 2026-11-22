@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Judgement by default, also known as default judgment, is a judgment entered upon the failure of a defendant to appear before a court or answer a complaint. A default is a failure to perform a duty in legal proceedings. A default judgment is binding, and the defaulting defendant may not litigate his case or present any evidence. A civil action default judgment will grant the amount of relief sought in a plaintiff’s complaint. In the United States, the law governing default judgment can vary in different jurisdictions.
 
 

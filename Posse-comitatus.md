@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Posse comitatus* is a Latin phrase meaning “the power of the county.” *Posse comitatus* describes a group of citizens who are called upon to assist a sheriff in keeping the peace, to conduct a rescue, or to apprehend a criminal. The ability of a sheriff to assemble a posse and even the extent of powers that a sheriff can delegate to that posse vary depending on the jurisdiction. Some posses engage in volunteer services while others can act as reserve police officers, if needed. 
 
 

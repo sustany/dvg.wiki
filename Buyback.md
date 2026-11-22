@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A buyback refers to when a corporation repurchases its own outstanding stock. By doing so, the number of overall shares in the market drops and the value of each individual share tends to increase. Issuing a buyback offer is not binding on any individual shareholders and merely represents the corporation's offer to purchase shares at a given price. 
 
 

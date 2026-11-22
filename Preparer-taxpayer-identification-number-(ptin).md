@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A Preparer Taxpayer Identification Number (PTIN) is a unique eight-digit number preceded by the letter P, issued by the Internal Revenue Services (IRS) for enrolled agents and any person who prepares or assists in preparing federal tax returns for compensation. In general terms, persons who receive compensation for preparing, calculating, and filing federal income tax returns on behalf of other persons or entities will require a PTIN.
 
 

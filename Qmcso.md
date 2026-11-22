@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 QMCSO is an abbreviation for qualified medical child support order, which is an order made by a court or state administrative agency that an alternate beneficiary, such as a participant's child or stepchild, is entitled to be covered by the participant's group health plan.
 
 

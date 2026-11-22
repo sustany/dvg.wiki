@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A closely held corporation is a corporation which is owned by an individual or small group of shareholders, who are often members of the same family. Shares of a closely held corporation are generally not traded in the securities market(s). Just as in typical corporations, shareholders of a closely held corporation owe each other an implied covenant of good faith and fair dealing. 
 
 

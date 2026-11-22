@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The attorney of record is the lawyer who appears in court or receives pleadings and other formal documents on a party's behalf. Also known as counsel of record.
 
 

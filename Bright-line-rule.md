@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A bright-line rule is an objective rule that resolves legal questions in a straightforward, predictable manner. Because bright-line rules determine outcome entirely based on objective factors, they best allow parties to conduct their affairs in ways that won’t result in lawsuits at the cost of a lack of flexibility when dealing with individual nuances. This lack of flexibility can lead to what many consider inequitable outcomes. 
 
 

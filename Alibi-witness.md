@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An alibi witness is a witness that a criminal defendant calls upon to establish that they were somewhere other than at the scene of the crime at the time it occurred. It essentially allows the defendant to present evidence suggesting that they could have not have committed a crime because they were not at the location of the crime at the time that it happened. 
 
 

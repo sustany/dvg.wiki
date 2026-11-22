@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Bailiff is a legal officer who has authority to act a custodian. Some common usages of the term “bailiff” in a legal sense include: 
 
 

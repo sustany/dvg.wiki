@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An action for wrongful termination (or discharge) in violation of public policy gives a terminated employee the right to action against their former employer for wrongful termination. Although employment relationships are generally at will, and therefore may be terminated by either party without cause, this action for wrongful termination serves as a narrow exception to the at will principle. 
 
 

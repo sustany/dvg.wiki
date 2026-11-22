@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The United States Munitions List is a list of defense articles, services and related technical data designated as such by the federal government.  These defense items are controlled by the Arms Export Control Act.  The List is divided into twenty-one categories of defense articles, ranging from firearms to nuclear weapons.  The United States Munitions List can be found in Part 121 of the International Traffic In Arms Regulations (ITAR).

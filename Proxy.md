@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A proxy is a person who represents a member in the shareholders’ meeting of a company, with a legal document that could prove their authority. According to the Delaware General Corporation Law (DGCL) Title 8, Chapter 1, Section 211, the corporation shall implement reasonable measures to make sure the proxy holder has the same rights as the shareholder, to participate in the meeting, to vote, and to hear proceedings of the meeting; no matter the meeting is held remotely or in person. Each proxy also has the same rights as a stockholder to vote or to express consent or dissent in writing without a meeting, according to DGCL Title 8, Chapter 1, Section 212 (b).  
 
 

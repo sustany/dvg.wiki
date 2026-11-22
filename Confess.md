@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Confess has several meanings, but in the legal context, it is generally used to characterize the admission of wrongdoing. Additionally, the term is usually an adverse statement to that individual confessing. In criminal law, to confess is when one voluntarily states that one is guilty of a criminal offense. Essentially, it is an admission of guilt. 
 
 

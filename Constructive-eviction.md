@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Constructive evictions occur when a landlord does not physically or legally evict a tenant but takes actions that interfere with the tenant's use and enjoyment of the premises significantly enough to constitute “eviction in fact.” The doctrine of constructive eviction is based on a breach of the implied covenant of quiet enjoyment. 
 
 

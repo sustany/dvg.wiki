@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A deadly weapon is an object, instrument, substance, or device which is intended to be used in a way that is likely to cause death, or with which death can be easily and readily produced.
 
 

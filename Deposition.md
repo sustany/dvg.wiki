@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A deposition is a witness's sworn out-of-court testimony. It is used to gather information as part of the discovery process and, in limited circumstances, may be used at trial. The witness being deposed is called the "deponent."
 
 

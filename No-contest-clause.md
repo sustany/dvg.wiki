@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A no-contest clause (NCC), also known as in terrorem clause, is a provision added by the testator of a will which deprives a beneficiary of a legacy if they challenge the will after the testator’s death. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Contract for deed is a contract for the sale of land which provides that the buyer will acquire possession of the land immediately and pay the purchase price in installments over a period of time, but the seller will retain legal title until all payments are made. Also termed an installment land contract, a land contract, or a land sales contract.
 
 

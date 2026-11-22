@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A periodic tenancy is a tenancy that continues for successive periods until the tenant gives the landlord notification that he wants to end the tenancy. This tenancy can be created expressly, or by implication, such as when a lease does not mention the duration of the tenacy, but arrangements were made for payments to be made at certain intervals. For termination of a periodic tenancy, notice must be given at least equal to the length of the period of the tenancy itself, unless the parties agree to different terms for termination.

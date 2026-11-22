@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A cleaning fee is a nonrefundable fee charged by a landlord when a tenant moves in. The landlord uses this fee to clean the rental premises after the tenant moves out, regardless of whether the tenant left the place dirty or not. While most states do not have laws on cleaning fees, there are some states which make it illegal to charge cleaning fees. Also, the few states which do provide for cleaning fees, allow it to be charged only insofar as is necessary to bring the premises to the condition it was in when the tenant moved in.  
 
 

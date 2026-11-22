@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Statutory construction is the process of determining what a particular statute means so that a court may apply it accurately; also known as statutory interpretation. Although sometimes the words of a statute may have a plain meaning; in many cases there is some ambiguity in the words of the statute that must be resolved by the judge. To find the true meanings of statutes, judges use various tools of statutory interpretation, including traditional canons of construction, legislative history, and purpose.
 
 

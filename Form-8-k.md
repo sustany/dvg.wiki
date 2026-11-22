@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Form 8-K is a Securities and Exchange Commission (SEC) periodic report that public companies file to disclose material changes. Unlike Form 10-K and Form 10-Q, which are filed annually and quarterly, respectively, a public company files a Form 8-K whenever a material event occurs. This makes the Form 8-K one of the most filed SEC forms. 
 
 

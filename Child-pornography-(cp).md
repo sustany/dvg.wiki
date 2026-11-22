@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Child pornography (CP) is any sexual depiction of a minor. Title 18, Section 2256 of the U.S. Code defines child pornography as “any visual depiction, including any photograph, film, video, picture, or computer or computer-generated image or picture, whether made or produced by electronic, mechanical, or other means . . . of a minor engaged in sexually explicit conduct.” Sexually explicit conduct does not require that the minor be engaged in sexual activity. A picture of a naked child may constitute child pornography if it is sufficiently sexually suggestive. 
 
 

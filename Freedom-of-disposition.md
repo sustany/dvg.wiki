@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Freedom of disposition is the dominant principle of trusts and estates law which advocates that the law should grant people freedom to dispose of their property in any way they want once they pass away. Two schools of thought surround this theory: 
 
 

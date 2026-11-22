@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Behavior that resembles or matches that of vigilantes.  Vigilante justice often describes the actions of a single person or group of people who claim to enforce the law but lack the legal authority to do so.  However, the term can also describe a general state of disarray or lawlessness, in which competing groups of people all claim to enforce the law in a given area.

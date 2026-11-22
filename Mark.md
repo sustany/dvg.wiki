@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A shorthand term referring to trademarks, service marks, collective marks, and certification marks.  A mark may be a word, name, symbol, or device, or any combination thereof.  *See* 15 U.S.C. § 1127.

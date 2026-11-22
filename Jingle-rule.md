@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Under common law, in determining the extent to which partnership creditors whose debts are not fully satisfied by partnership property can assert claims to the assets of individual partners, the jingle rule gave partnership creditors priority in all partnership assets and assigned first priority to the separate creditors of individual partners in the individual assets of those partners. This approach was later modified under the Revised Uniform Partnership Act.

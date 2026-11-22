@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Export licenses refer to the licenses required under the Export Administration Regulations (EAR) and other export laws for items under certain categories to be exported outside of the United States. This export system allows the U.S. government to monitor what technology and other critical goods are being exported and prevent breaches of national security interests. Other countries around the world have similar export license requirements.
 
 

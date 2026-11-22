@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Administrative Office of the United States Courts (AO) is an administrative agency that is the central support entity for the judicial branch providing a wide range of administrative, legal, financial, management, program, and information technology services to the federal courts. In other words, the AO handles the non-law aspects of the federal court system. 
 
 

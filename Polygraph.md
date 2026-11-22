@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A polygraph test–popularly known as a lie detector test–is a machine that measures a person’s physiological responses when they respond to questions. According to the American Psychological Association (APA), polygraph tests measure a person’s “heart rate/blood pressure, respiration, and skin conductivity.” The purpose of the test is usually to prove whether or not a person committed a crime. The test cannot actually test for honesty, however. Instead, it relies on the polygraph operator’s analysis of the tested person’s responses, which can be inaccurate. As such, polygraphs are usually not admissible as evidence in United States courts.
 
 

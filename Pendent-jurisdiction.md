@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Pendent jurisdiction was a doctrine which gave federal courts exercising federal question jurisdiction the power to hear related state-law claims that did not independently meet the requirements of federal subject-matter jurisdiction. The exercise of pendent jurisdiction was meant to encourage judicial efficiency, as well as convenience and fairness to litigants. 
 
 

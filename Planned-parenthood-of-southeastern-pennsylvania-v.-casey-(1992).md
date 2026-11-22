@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Planned Parenthood of Southeastern Pennsylvania v. Casey* is the Supreme Court case that had reaffirmed the decision of*Roe v. Wade (1973)* prohibiting states from disallowing abortion prior to viability. However, at the time, the Court overruled two aspects of the *Roe* decision: (1) the trimester distinction and (2) the use of strict scrutiny for judicial review of government regulation of abortions. 
 
 

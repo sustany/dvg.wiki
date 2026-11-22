@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A brief stop that is not intrusive.  In order to conduct such a stop, a police officer must have reasonable suspicion that a crime been committed.  This reasonable suspicion must be based on specific and articulable facts.

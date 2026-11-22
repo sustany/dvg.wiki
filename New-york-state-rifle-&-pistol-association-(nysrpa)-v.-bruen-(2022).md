@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *New York State Rifle & Pistol Association (NYSRPA) v. Bruen* is an influential Supreme Court case in the field of constitutional law regarding the interpretation of the Second Amendment. The holding in *Bruen* reaffirms the precedent set in *District of Columbia v. Heller*, and prohibits the use of “means-end” tests by future courts when evaluating whether firearm restrictions are constitutional. 
 
 

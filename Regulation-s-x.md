@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Regulation S-X is a Securities and Exchange Commission (SEC) regulation under the Securities Act that outlines how registrants should disclose financial statements on registration statements, periodic reports, and other filings. Compare with Regulation S-K, which outlines how registrants should disclose qualitative descriptors in filings. 
 
 

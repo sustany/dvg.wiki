@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Abatement refers to the act of reducing or nullifying something. Multiple subjects throughout law are subject to abatement and the term appears in many locations.
 
 

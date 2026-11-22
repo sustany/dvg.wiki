@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Ipse dixit is a Latin term that translates to "he himself said it." In legal contexts, it refers to an assertion or statement made by an individual based solely on their own authority, without any supporting evidence or proof. It is often used to criticize arguments or claims that rely solely on the speaker's authority, rather than objective evidence or reasoning.
 
 

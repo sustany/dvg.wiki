@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Latin for “nothing,” *nihil* is a clipping of the Latin word *nihilum*. The contraction form of *nihil*, *nil*, also often appears in legal contexts.
 
 

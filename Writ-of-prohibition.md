@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A writ of prohibition is a judicial order that may be used, at a higher court's discretion, to prevent a lower court from interfering with the higher court's determination of a case pending an appeal. Writs of prohibition are sometimes issued to prohibit a lower court from issuing orders over matters it has no jurisdiction over. Alternatively, the writ may also be used to prevent re-litigating issues that have already been decided by a higher court. 
 
 

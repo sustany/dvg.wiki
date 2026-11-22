@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 To extradite is to transfer an incarcerated person from one jurisdiction to another, so that the person might be tried or punished for crimes committed in the latter jurisdiction. An extradition request is initiated by one state or country, which might be granted or denied depending on the laws or agreements between them.
 
 

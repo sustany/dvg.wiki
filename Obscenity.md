@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Obscenity is a category of speech unprotected by the First Amendment. Obscenity laws are concerned with prohibiting lewd, filthy, or disgusting words or pictures. Indecent materials or depictions, normally speech or artistic expressions, may be restricted in terms of time, place, and manner, but are still protected by the First Amendment. There are major disagreements regarding obscene material and the government's role in regulation. All fifty states have individual laws controlling obscene material.
 
 

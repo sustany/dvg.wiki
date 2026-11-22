@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Social Security Disability Insurance (called SSD or SSDI) is a benefit system that distributes monthly income to individuals who are disabled and have paid a certain level of Social Security taxes. In order to qualify, a person must meet the Social Security Administration’s (SSA) definition of disability, and their disability must be expected to last at least a year or longer. The amount a person is eligible to receive is calculated by the SSA into a Primary Insurance Amount which takes into account multiple factors like the amount of taxes paid and the person’s income level. In some situations, a spouse or child may be eligible to receive SSDI payments due to another family member’s disability status. 
 
 

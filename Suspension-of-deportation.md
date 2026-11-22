@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Suspension of deportation is a relief rule for aliens in deportation proceedings under the Immigration and Nationality Act (INA) of 1952, which authorizes an immigration judge the discretion to relieve aliens of deportations. This rule was repealed under the Illegal Immigration Reform and Immigrant Responsibility Act (IIRIRA) of 1996 and replaced with 2 types of cancellation of removal (to permanent/nonpermanent residents) under INA of 1997. *See: 8 USC § 1229b.*
 
 

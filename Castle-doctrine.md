@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The castle doctrine refers to an exception to the duty to retreat before using deadly self-defense if a party is in their own home. 
 
 

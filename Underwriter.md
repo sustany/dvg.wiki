@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An underwriter is an institutional financial organization that assesses and assumes another party’s risk for a fee. Underwriters operate in the context of (1) securities offerings and (2) insurance.
 
 

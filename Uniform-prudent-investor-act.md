@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Uniform Prudent Investor Act (UPIA) was prepared by the Uniform Law Commission (ULC) in 1994 and was approved by the American Bar Association in 1995. The UPIA contains a comprehensive set of standard rules that the ULC has approved and recommended for enactment in all states. The UPIA creates rules for the actions of trustees with respect to the investment of trust property and addresses the following matters:
 
 

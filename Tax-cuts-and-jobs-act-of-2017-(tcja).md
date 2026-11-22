@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Tax Cuts and Jobs Act of 2017 (TCJA) is the unofficial name for the large set of changes to the Revenue Code of 1986, signed into law by President Trump in 2017. TCJA made many large changes across multiple areas of the tax code, including most infamously reducing the corporate tax rate, increasing the standard deduction, and increasing the applicable exclusion amounts for estate taxes. Only some of the TCJA changes were permanent, and over twenty provisions will expire by the end of 2025. 
 
 

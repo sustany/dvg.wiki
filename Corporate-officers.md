@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Corporate officers colloquially refers to the people in a corporation that run the company’s daily operations. The corporate officers are chosen by the board of directors. The exact number and roles of the corporate officers vary based on state law and the company’s articles of incorporation, but generally there is a president (or chief executive officer), a vice president, a treasurer and a secretary.
 
 

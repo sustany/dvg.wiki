@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A way for a holder of property to initiate a suit between two or more claimants to the property.  If, for example, A holds property that he knows he does not own, but that both B and C are claiming, A can sue both B and C in an interpleader action, where B and C could litigate who actually owns the property.  Interpleader avoids the problem of A being sued separately by both B and C, and potentially losing the same piece of property twice.

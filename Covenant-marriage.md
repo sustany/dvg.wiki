@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A covenant marriage is an arrangement where marrying spouses agree that their marriage will last for the rest of their lives. However, it does provide for a divorce in a limited number of situations. Those limited situations include: 1) one spouse committing adultery, 2) a spouse committing physical or sexual abuse of the other spouse or a child, 3) a spouse committing a felony, 4) a spouse using illegal substances, and 5) both spouses living separately for one or two years. The spouses will receive pre-marital counseling before their wedding and marital counseling when they are considering a divorce. 
 
 

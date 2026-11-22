@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A reasonable accommodation is an adjustment to a work environment or job tasks that allows a qualified worker to substantially perform the job in question. This may include workers who require reasonable accommodation to exercise their religion. More commonly, it includes reasonable accommodations to enable disabled workers to perform the job.
 
 

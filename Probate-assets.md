@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In trusts and estates law, these are assets that an individual owns at his death in his sole name.   Probate assets do not have a survivorship feature that will control the disposition at death, so disposition of probate assets are determined by probate court and are usually divided as directed by the decedent’s will.

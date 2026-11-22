@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Uniformed Services Employment and Reemployment Rights Act (USERRA) protects active and reserve military members from discrimination by their employers for their military particpation and requires employers to rehire some employees who become deployed. USERRA’s main purpose is to prevent employers from discriminating against military employees whether its by firing them, keeping them from elevating, or making their more difficult than for others in similar roles. Any discriminatory action will be considered a violation of the Act if the military service was a “motivating factor” of the action. Employees may have different remedies such as an injunction against being fired for a period of time or monetary damages. Most claims are informally resolved through the Secretary of Labor, but employees may bring a claim in court themselves or potentially through arbitration. 
 
 

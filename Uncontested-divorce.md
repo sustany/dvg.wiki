@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An uncontested divorce is a divorce proceeding where the court formally grants the requested divorce without the need to go through significant portions of the adversarial litigation process. In short, an uncontested divorce is when the parties are not fighting each other about the divorce itself or the terms of their separation. 
 
 

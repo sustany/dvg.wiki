@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 “Judicial” is a descriptive term used to indicate that a thing refers, relates, or pertains to a judge or the court. For example:
 
 

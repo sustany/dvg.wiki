@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Foreseeability asks how likely it was that a person could have anticipated the potential or actual results of their actions. This is a question in contract and tort law. The standard that courts use is that of “reasonability.” In contract law, reasonability asks if the harms resulting from a breach were a natural result of that breach. In tort law, the “reasonable person” standard asks if an ordinary person in that same circumstance would have reasonably acted in the same way. 
 
 

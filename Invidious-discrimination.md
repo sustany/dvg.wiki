@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Invidious discrimination is a legal term used to describe the act of treating a class of persons unequally in a manner that is malicious, hostile, or damaging. It refers to discrimination that is motivated by animus or ill will towards a particular group, rather than based on a legitimate, non-discriminatory reason.
 
 

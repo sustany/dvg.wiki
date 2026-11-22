@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Derivative is a financial instrument whose value depends on the market value of some underlying asset.  The parties to a derivative contract essentially make a bet on the value of the underlying asset. Depending on the change in value for the underlying asset, one party will usually owe something of value to the other.  Derivatives can be used to hedge against market fluctuations. 
 
 

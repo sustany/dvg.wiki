@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Dispute Resolution or alternative dispute resolution, appropriate dispute resolution or ADR refer to several processes used to resolve a dispute between parties. ADR is usually an alternative to litigation and can be used to resolve any type of dispute including family, neighborhood, employment, business, housing, personal injury, securities, consumer, and environmental dispute. Parties can on their own choose to resolve their dispute via ADR, or dispute resolution might be prescribed by the court in early stages of litigation to give parties a chance to resolve their dispute before going to trial.
 
 

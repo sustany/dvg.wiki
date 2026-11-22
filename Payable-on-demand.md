@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A promissory note that is payable on demand is payable at the will of the holder. A promissory note without a specified time of payment, according to N. Bank v. Pefferoni Pizza Co., may also be considered payable on demand.
 
 

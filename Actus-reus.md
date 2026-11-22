@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Actus reus refers to the act or omission that comprise the *physical* elements of a crime as required by statute. Actus reus includes only a voluntary affirmative act, or an omission (failure to act), causing a criminally proscribed result. 
 
 

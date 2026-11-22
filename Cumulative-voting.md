@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Cumulative voting refers to any voting structure where individuals can pool their votes together for certain candidates. For example, if a corporate executive has a single vote for each of seven director seats being voted for, cumulative voting would allow the executive to use all seven votes in a single director election. This can allow minority voting classes to achieve some election success by pooling all of their votes into a single election or a couple elections. Many corporations use cumulative voting structures within the corporation such as voting for directors. Some local governments use cumulative voting structures to elect council and board members such as education board members. Some scholars and politicians argue that cumulative voting should be used more throughout the United States as a way to increase minority representation. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Earned surplus, is defined as the balance of the net profits, net income, and gains of a corporation after deducting losses and distributions to stockholders and transfers to capital stock accounts, which is not taxable as a dividend. 
 
 

@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A remedy in which the court appoints a person to temporarily manage a piece of property that is in the defendant's possession. This remedy is available only when the plaintiff is asserting an equity claim in which the piece of property is the subject matter of the equity claim. Also, for the court to grant this remedy there also must be a danger that the defendant will damage or severely diminish the value of the property during the time that the cause of action is pending.

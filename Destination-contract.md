@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Under a destination contract, the seller promises to deliver specified goods to the buyer’s destination. The seller must confirm that the purchased goods get to the buyer’s destination. 
 
 

@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Defense to liability for unlawful activity where the conduct cannot be avoided and one is justified in the particular conduct because it will prevent the occurrence of a harm that is more serious. In tort law, there are two different categories of the necessity defense that can be employed: public necessity and private necessity.

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Schechter Poultry Corp. v. United States, 295 U.S. 495*, is a Supreme Court case that invalidated a provision of the National Industrial Recovery Act (NIRA) that authorized the President to approve “codes of fair competition” for the poultry industry and other industries, and deemed it as unconstitutional. These codes regulated schedules of minimum wages, prices, maximum work hours, collective bargaining, and other rules that would be binding upon entire industries.
 
 

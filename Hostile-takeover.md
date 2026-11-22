@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A hostile takeover is a type of acquisition where a company (the acquirer) takes control of another company (the target company) without the approval or consent of the target company's board of directors. In other words, the target company's management is not in favor of the takeover, hence the term "hostile". There are two common ways for a hostile takeover to occur: a tender offer or a proxy vote. 
 
 

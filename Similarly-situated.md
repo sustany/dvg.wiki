@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Similarly situated refers to one class of persons being alike in all relevant ways to another class for purposes of a particular decision or issue. The term is commonly used in racial discrimination cases in which the plaintiff may seek to show that they were treated differently from others who were similarly situated except for the alleged basis of discrimination. 
 
 

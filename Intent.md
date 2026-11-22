@@ -1,3 +1,13 @@
+Intent is the mental desire and will to act in a particular way, including wishing not to participate. Intent is a crucial element in determining if certain acts can be attributed to a natural person.
+
+---
+
+*Definition above: original text of this project, last edited April 3, 2021 (commit d4ae7e7).*
+
+### Imported reference text
+
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Intent generally refers to the mental objective behind an action. The concept of intent is often the focal point of Criminal Law and is generally shown by circumstantial evidence such as the acts or knowledge of the defendant.
 
 
@@ -14,5 +24,3 @@ Intent is also sometimes the focal point of contracts when a court is determinin
 
 
 In Administrative Law, courts also have the authority to determine legislative intent for the purposes of statutory construction. In doing so, courts primarily look to the language of the statute as understood when codified. It is worth noting that courts sometimes look to omissions of certain language as an indication of legislative intent as well. Courts also consider circumstances under which the statute was enacted, purpose, and legislative history.
-
-

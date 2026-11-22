@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Custody is the state of physically holding or controlling a person or piece of property, or of having the right to do so. A person who has custody over property or another person often has affirmative duties to protect and care for those in their charge. In the law, custody is used in criminal and family law. 
 
 

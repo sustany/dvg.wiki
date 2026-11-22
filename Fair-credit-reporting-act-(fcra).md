@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Fair Credit Reporting Act (FCRA) is a fundamental piece of legislation from 1970 that regulates both consumer reporting agencies and credit reports. It applies to information reported on individuals concerning their credit such as: information collected, used, or expected to be used to evaluate eligibility for credit, insurance, and employment; assessment of risks and review of consumer accounts; certain government licenses or benefits and determinations regarding child support; any criminal history; other business transactions involving a consumer in their role as consumer.
 
 

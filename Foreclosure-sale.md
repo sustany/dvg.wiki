@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A foreclosure sale is the final stage of a foreclosure legal process. After the lender (usually a bank) carries out the foreclosure legal process, the mortgaged property is sold at auction or transferred back to the lender. The purpose of a foreclosure sale is that the lender recovers all or part of the money on a defaulted loan.
 
 

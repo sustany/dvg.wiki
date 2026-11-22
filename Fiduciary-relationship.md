@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A relationship in which one individual owes another a fiduciary duty to act in the other’s interest. Certain interactions may give rise to a fiduciary relationship, regardless of the parties’ intent. For example, Restatement Third of Agency § 8.01 establishes that “the relationship between a principal and an agent is a fiduciary relationship,” and the creation of an agency relationship does not require that the parties intended to create such a relationship, so long as their conduct manifests such a relationship. For example, *Deep Blue Ventures, Inc. v. Manfra, Tordella & Brookes, Inc.*, a New York State case, stated that “[t]he existence of an agency relationship does not depend upon the intent of the parties to create it, nor upon their belief that they have done so. . . [nor is] how the parties to any given relationship label it dispositive.”
 
 

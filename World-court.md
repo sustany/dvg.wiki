@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The World Court is the International Court of Justice (ICJ), the principal judicial organ of the United Nations (UN). It was established in 1945 by the UN’s Charter, and it’s the only organ of the UN not located in New York City. Its seat is at the Peace Palace in The Hague (Netherlands).
 
 

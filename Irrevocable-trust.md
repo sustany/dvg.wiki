@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Irrevocable trust refers to any trust where the grantor cannot change or end the trust after its creation. Grantors may choose a trust with such limitations to limit estate taxes or to shield assets from creditors. When someone creates a trust, states generally have an assumption as to the revocability of trusts with some states like New York assuming they are not revocable or states like California assuming they are revocable. So, it is important to use the exact words in the trust document expected in the state to create an irrevocable trust. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Essential job functions are the fundamental responsibilities of a job that must be completed to hold the position. For example, an essential job function for a truck driver is the ability to drive trucks. 
 
 

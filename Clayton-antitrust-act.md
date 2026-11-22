@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Clayton Antitrust Act of 1914, codified at 15 U.S.C. 12-27, is one of the primary pieces of antitrust legislation in the United States. This act was designed to bolster the Sherman antitrust Act and outlaws the following conduct:
 
 

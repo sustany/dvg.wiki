@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An instrument is a written legal document that records the formal execution of legally enforceable acts or agreements, and secures their associated legal rights, obligations, and duties. Contracts, wills, promissory notes, deeds, and statutes passed by competent legislatures are examples of legal instruments. Typically, legal instruments must be read as a whole, with every part interpreted in accordance with the whole.
 
 

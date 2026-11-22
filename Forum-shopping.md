@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Forum shopping refers to the practice of pursuing a claim subject to concurrent jurisdiction in the court that will treat the claim most favorably. Forum shopping can occur between courts in different states, between federal and state courts in the same state, or between courts in separate countries. While forum shopping is still permitted under limited circumstances, the practice is generally discouraged in the modern legal system due to the Erie Doctrine and other conflict of law rules. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A security deposit is a payment required by a landlord to ensure that a tenant pays rent on time and keeps the rental unit in good condition.
 
 

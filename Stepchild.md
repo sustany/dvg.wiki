@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A stepchild is a child born to or legally adopted by your spouse before your marriage whom you have not legally adopted. If you legally adopt the child, your parent-child relationship is the same as if the child were biologically related to you. 
 
 

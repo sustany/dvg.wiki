@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A bill of sale is a written instrument that attests to a buyer’s purchase of property from a seller. In this way, it is similar to a receipt. A bill of sale generally includes the transacting parties’ contact information, a description of the item sold, all warranties made by the seller, any conditions attached to the sale, the date of transfer, price, payment schedule(s), and the parties’ signatures–among other provisions.
 
 

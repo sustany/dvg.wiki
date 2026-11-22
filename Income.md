@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Income is money or value that an individual or business entity receives in exchange for providing a good or service or through investing capital. The Haig-Simons model of income is commonly used in economics, which considers the following income: wages, salary, commissions, business profits, interest from securities and bank accounts, tips, and rental income; transfer payments; gifts of inheritances; income in kind (e.g. the value of free parking providing by an employer); the net increase in the real value of a person’s assets.
 
 

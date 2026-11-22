@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 From the Latin term *pro bon publico*, which literally means for the public good. Pro Bono refers to legal service provided voluntarily by law firms, law schools and attorneys without monetary compensation.

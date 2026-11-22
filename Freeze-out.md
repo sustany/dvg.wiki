@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A freeze-out is one way for majority or controlling shareholders in closely held corporations to abuse and oppress minority shareholders. More specifically, a freeze-out is the manipulative use of corporate control to eliminate minority shareholders, or to reduce their share of voting power or percentage of ownership assets, or otherwise unfairly deprive them of advantages or opportunities to which they are entitled. 
 
 

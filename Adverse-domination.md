@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The doctrine of adverse domination allows the statute of limitations on a claim for breach of fiduciary duty against directors and officers of a corporation to be tolled until the corporation is no longer controlled by the alleged wrongdoers. This doctrine, available for the benefit of the corporation, aims at preventing corrupt officers to hold off on initiating actions or investigations that could expose their wrongdoing on behalf of the corporation.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The death penalty is the state-sanctioned punishment of executing an individual for a specific crime. Congress, as well as any state legislature, may prescribe the death penalty, also known as capital punishment, for crimes considered capital offenses. The Supreme Court has ruled that the death penalty does not violate the Eighth Amendment's ban on cruel and unusual punishment, but the Eighth Amendment does shape certain procedural aspects regarding when a jury may use the death penalty and how it must be carried out. Because of the Fourteenth Amendment's Due Process Clause, the Eighth Amendment applies to the states, as well as the federal government.
 
 

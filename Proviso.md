@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A clause in a legal instrument, such as a contract, deed, or statute, requiring that something must occur or not occur before another part of the agreement, or the entire legal instrument itself, can become valid. The word comes from the Mediaeval Latin term *proviso quod*, meaning “provided that.” (e.g., Provided that X occurs, Y can take effect.)
 
 

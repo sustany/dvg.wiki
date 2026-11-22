@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An heir is a person who may legally receive property or assets from a deceased person's estate when there is no will or trust in place; this is called dying intestate, and state laws then determine who the heirs are and how the assets are passed down. 
 
 

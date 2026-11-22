@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Presenteeism is a term coined by economists to describe the practice of employees who come to work even though they are sick and thus exhibit decreased productivity and risk spreading the infection in the workplace. Researchers have estimated presenteeism costs U.S. employers over $150 billion annually. 
 
 

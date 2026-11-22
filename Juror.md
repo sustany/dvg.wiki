@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A person serving on a jury in a jury trial. In New York, potential jurors are selected at random from a cross-section of the community in the county or other governmental subdivision where the court convenes. See The Laws of New York, Article 16 Section 500; see also jury duty. The names of potential jurors may be compiled from lists of registered voters, licensed operators or registered owners of motor vehicles, state and local taxpayers, persons receiving state unemployment benefits, and volunteers. See Article 16 Section 506. Jurors are then selected from a panel of potential candidates through the process of jury selection.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Coinsurance is a risk-sharing agreement between the insurer and the insured under a particular insurance policy. The insured agrees to cover a percentage of the losses after the deductible is satisfied, which means that the insured must pay the deductible before the insurer covers its part of the bill.
 
 

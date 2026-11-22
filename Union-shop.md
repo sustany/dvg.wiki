@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A union shop is a place of employment where employees are required, as a condition of their continued employment, to have membership in a labor union. See: National Labor Relations Act, §§ 8, 14(b), as amended, 29 U.S.C.A. §§ 158, 164(b). Although the non-union workers are not required to be a member of a union before they are hired, they generally must join a labor union within a limited number of days, usually 30 days. 
 
 

@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A current account, savings account, or other type of bank account at a banking institution that allows account holders to deposit and withdraw money.  These are not considered to be accounts under the Uniform Commercial Code, Article 9.

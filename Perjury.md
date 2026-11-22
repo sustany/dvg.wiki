@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Generally, a witness in a trial commits *perjury* when they knowingly and intentionally lie about a material issue. The precise definition of this crime varies by jurisdiction. Federal law prohibits perjury, 18 U.S.C. § 1621, as well as other false declarations before federal courts. § 1623. *See* *Dunn v. U.S.*, 442 U.S. 100 (1979). *See also* State Civil Procedure Statutes.

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A priori signals an assertion that is based on prior knowledge or intuition. In Latin, the term literally means ‘from [the] former’. An a priori determination is formed prior to investigation. 
 
 

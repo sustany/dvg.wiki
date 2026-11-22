@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A franchise agreement is a contract under which the franchisor grants the franchisee the right to operate a business, or offer, sell, or distribute goods or services identified or associated with the franchisor’s trademark. In exchange, the franchisee makes one-time or periodical payments to the franchisor in the amount, terms, and conditions established in the franchise agreement. The franchisee may have to make one-time, monthly, quarterly, or annual payments to the franchisor. Depending on the type of franchise and payment, the franchisor and franchisee may agree that such payments are made with different periodicities. Among others, the franchisee might pay some or all of the following types of payments to the franchisor: initial franchise fee, continuing royalties on sales, rent, advertising assistance, or equipment and supplies.
 
 

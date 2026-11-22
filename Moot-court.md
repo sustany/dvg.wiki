@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Moot court is a student activity that started at Harvard Law School in 1820 and is now found at almost every American law school. Moot court usually simulates the proceedings of appellate courts but can also simulate the proceedings of tribunals or international dispute resolution bodies. Unlike mock trial – another law school activity – moot court is not simulating a jury or bench trial, so there is no showing of evidence or taking of testimony. Rather, moot court requires participants to apply the law to the facts of a fictional case, arguing for either the respondent who won in the lower court, or for the challenging petitioner. Generally, the facts of moot court cases are written so that they are balanced and do not overwhelmingly favor one participant’s argument over the other.
 
 

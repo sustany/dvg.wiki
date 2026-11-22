@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Toxic mold is a term that is used to describe types of mold that are considered deadly to humans. Toxic mold encompasses hundreds of species of mold, a small fraction of which are not very harmful to the human body. Mold is a form of fungus that grows both indoors and outdoors and thrives in warm, damp, and humid environments.
 
 

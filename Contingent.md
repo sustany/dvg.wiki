@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Contingent means that an event may or may not occur in the future, depending on the fulfillment of some condition that is uncertain. This term is often used in contracts where the event will not take effect until the specified condition occurs. The opposite term is vested, which means that an event is definite and unconditional.
 
 

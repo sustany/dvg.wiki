@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Sunshine laws are regulations requiring public disclosure of government agency meetings and records. Sunshine laws require specific businesses and government agencies to maintain transparency and disclose their activities to the public. The primary objective of these laws is to prevent fraud, corruption, inequality, and to maintain high ethical standards within such businesses and agencies.  
 
 

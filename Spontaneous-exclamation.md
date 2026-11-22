@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Also called an excited utterance, a spontaneous exclamation is a statement made in the midst of a startling event, with no opportunity for premeditation or deliberation. Spontaneous exclamations are significant in evidence because they are one of several exceptions to the hearsay rule, which generally prohibits out of court statements from being admitted, as they cannot be verified during trial. However, admission (as evidence during a trial) of spontaneous exclamations are justified on the grounds that they are made under circumstances that negate the possibility for the speaker to deliberate, and potentially fabricate, the statement.
 
 

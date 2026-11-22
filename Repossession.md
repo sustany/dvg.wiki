@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Repossession is the act by a creditor, or an agent hired by a creditor, to take possession of a debtor’s property that has been put up as a security interest or collateral. This happens when the debtor has defaulted on the debt and has failed to pay the creditor. Although repossession is usually a method of self-help, most states, such as Connecticut, require there is no breach of peace during repossession. 
 
 

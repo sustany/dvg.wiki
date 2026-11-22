@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A 341 meeting is a mandatory meeting held at the beginning of a bankruptcy proceeding. Also referred to as the creditors meeting, its name comes from section 341 of the Bankruptcy Code. The purpose of a 341 meeting is to examine the debtor’s financial position and to confirm the facts stated by the debtor in the bankruptcy filing. Therefore, the debtor must attend the 341 meeting, and answer the questions made by the presiding officer under penalty of perjury. In Chapter 7, 12, and 13 cases, the bankruptcy trustee assigned to the case presides the meeting. In Chapter 11 cases, a representative of the United States Trustee conducts the meeting.
 
 

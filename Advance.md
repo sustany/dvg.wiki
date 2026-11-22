@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An advance is a type of loan or payment in which money or goods are given before consideration is received in return; usually with the expectation of repayment or adjustment in basis by the party receiving the advance.
 
 

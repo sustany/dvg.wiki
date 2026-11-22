@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A prostitute–also called a sex worker–is a person who performs sexual acts in exchange for money as an occupation. Sometimes called “the oldest profession,” there are records mentioning prostitution dating as far back as 2,400 BC. Today, it is estimated that up to 42 million people throughout the world are sex workers, with around 80% of those individuals being women. That being said, prostitution is illegal in most countries, though it is either decriminalized or legal and regulated in some. However–even in countries where prostitution is legal–it is always a crime if the act is coerced, with a minor, or for the sole monetary benefit of a third party. In this scenario, the person is a victim of sex trafficking and not a person engaging in sex work as an occupation.
 
 

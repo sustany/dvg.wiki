@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A crime in which the defendant's unlawful or negligent operation of a motor vehicle results in the death of another person.  Also called vehicular homicide.  The specific law of each jurisdiction can vary, but vehicular manslaughter is generally easier to prove than manslaughter because it requires an even less culpable mens rea.

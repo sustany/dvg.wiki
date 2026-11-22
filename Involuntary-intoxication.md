@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Involuntary intoxication is a defense to criminal liability that arises when an individual commits a particular unlawful act while under the influence of intoxicating substances that were ingested involuntarily, and which rendered the individual incapable of understanding the nature of the acts committed.
 
 

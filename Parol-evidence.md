@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In contract disputes, parol evidence is any agreement that is not contained within the written contract. Under the parol evidence rule, these agreements made outside of the contract are inadmissible in court, unless there is evidence of fraud, duress, or a mutual mistake. The rationale behind the rule is to deter untruthful attacks on contracts. 
 
 

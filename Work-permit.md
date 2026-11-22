@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The I-766 employment authorization document (EAD), commonly referred to as the work permit, is a document issued by the United States Citizenship and Immigration Services (USCIS) that provides temporary work authorization to noncitizens in the U.S. The EAD card is issued in the form of a standard credit card-size plastic card and contains a photo and some basic information about the individual authorized to work. 
 
 

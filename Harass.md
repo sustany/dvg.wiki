@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 To harass is to engage in the act of harassment; which refers to the use of words or engaging in behavior that annoys, threatens, intimidates, or demeans a person. Harassment is unwanted, uninvited, and unwelcome and causes annoyance, alarm, or substantial emotional distress without a legitimate purpose.
 
 

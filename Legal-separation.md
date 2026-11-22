@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Legal separation is an arrangement where a married couple lives apart but remains legally married. Legal separations may be mutually agreed to or ordered by judicial decree. Often parties who legally separate do so for religious reasons or to maintain health insurance or life insurance benefits.
 
 

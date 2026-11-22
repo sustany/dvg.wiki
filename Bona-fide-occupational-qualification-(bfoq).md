@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A bona fide occupational qualification or BFOQ is an affirmative defense to discrimination prima facie. Bona fide occupational qualifications can be made for national origin, religion, and sex. 
 
 

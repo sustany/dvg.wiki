@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The General Agreement on Tariffs and Trade (GATT) is the foundational agreement reached between many countries after World War II to reduce tariffs, quotas, and other barriers to trade. The agreement started with 23 nations signing in 1947 but had over 100 signatories by 1973. From its creation to its evolution into the World Trade Organization (WTO), GATT successfully reduced average tariffs among member countries from over 20% to around 5% or less. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A transfer of property at death from a decedent to another without the need for a probate proceeding. Such transfers can be made through a wide variety of instruments. For example:
 
 

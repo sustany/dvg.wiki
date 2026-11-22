@@ -1,3 +1,13 @@
+Authentication is the process by which documentary evidence and other physical evidence is proven to be genuine, and not a forgery. Generally, authentication can be shown in one of two ways.  First, a witness can testify as to the chain of custody through which the evidence passed from the time of its origination to the time it is being presented. Second, the evidence can be authenticated by the statement of a witness examining the evidence to determine if it has all of the properties that it would be expected to have if it were authentic.
+
+---
+
+*Definition above: original text of this project, last edited March 19, 2021 (commit 3c00480).*
+
+### Imported reference text
+
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In regards to contracts or other documents, authentication means to sign or to execute the document. 
 
 
@@ -17,5 +27,3 @@ Notably absent from FRE 901 are rules involving text messages or other forms of 
 
 
 For email or social media communications, a name attached to any given email account or social media account is insufficient to lay a foundation upon which they can be introduced into evidence. Most courts will look to any other corroborating evidence such as the list of contacts, the number of people with access to the account, and the nature of interactions other people had with the account to show that the alleged account was owned/operated by the person in question. 
-
-

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A coroner is a county official who determines the cause of death of anyone who dies from unnatural causes. The precise role of a coroner varies by jurisdiction and is sometimes defined by statute. 
 
 

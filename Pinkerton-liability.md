@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Pinkerton liability allows an actor to be held liable for substantive crimes committed by his coconspirators in certain circumstances. A defendant can be held vicariously liable for a substantive offense committed by another member of a conspiracy if: (1) the defendant was a party to the conspiracy; (2) the offense was “within the scope of the unlawful project“; (3) the offense was committed in furtherance of the conspiracy; and (4) the defendant could have reasonable foreseen the offense as a “necessary or natural consequence of the unlawful agreement.”

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Derelict as an adjective is used to describe someone or something that has been forsaken or abandoned. In terms of personal property, property is derelict if it has been abandoned by the owner with no intent to ever reclaim the property (e.g. a ship deserted at sea). It should be noted that there must be an external action to abandon and an intention to do so as well. The intention to abandon may be voluntary or it may be presumed from surrounding circumstances. This question of intention is oftentimes a question of fact for the jury.
 
 

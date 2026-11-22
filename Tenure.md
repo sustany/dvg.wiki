@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Tenure, in the legal sense, refers to the medieval arrangements of land use between lords and tenants where the tenants provided service in exchange for use of the land. Today, tenure can sometimes refer broadly to a person’s right to use something like property for a period of time. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An acquittal is a resolution of some or all of the factual elements of the offense charged. The trier of fact, whether the jury or the court, must render a verdict of finding not guilty of the charged offense. A not guilty finding is an adjudication that proof at a prior proceeding was insufficient to overcome all reasonable doubt of guilt of the accused. One who is acquitted is judicially discharged from an accusation and is absolved. The double jeopardy clause bars appeal and retrial by the prosecutor. See: Const. Amend. 5.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Character witnesses can testify on behalf of another as to that person's positive or negative character traits and the person's reputation in the community. Such character evidence is often used in criminal cases. Its usage is limited in civil cases. The testimony has to be within the scope of a federal rule of evidence or state rule of evidence.
 
 

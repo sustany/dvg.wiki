@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Fair Labor Standards Act is a federal statute passed as part of the New Deal that regulates the hours, wages, and working conditions of employees and prohibits child labor under the majority of circumstances. The Fair Labor Standards Act is codified at 29 U.S.C §§201-219.
 
 

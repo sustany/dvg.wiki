@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 As opposed to an ordinary (or *operating expense*), which covers the day-to-day costs necessary to keep a business running, a capitalized expenditure is an expense that is made to 1) acquire an asset (whether tangible or intangible) that has a useful life longer than a year or 2) improve the useful life of an existing capital asset (like property, plants, buildings, technology and equipment). Such expenses are recorded, or *capitalized*, on a company’s balance sheet as an investment, whereas ordinary expenses are expensed on a company’s income statement and deducted fully in the year the expense is incurred. Capitalization requires that a company spread the cost of a capitalized expenditure over the useful life of the asset. 
 
 

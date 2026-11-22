@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 French for *treasure found*. When a person finds valuables such as gold, silver, or diamonds that are hidden in the ground or some other private place and the owner of these is unknown. The finder can usually claim title to the goods against all individuals but the true owner.

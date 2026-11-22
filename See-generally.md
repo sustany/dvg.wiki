@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A signal indicating that the cited source contains helpful background material.  In this way, a reader searching for an overview of the general topic under discussion can know a good place to look.

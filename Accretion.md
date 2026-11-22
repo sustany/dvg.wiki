@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Accretion in law refers usually to the slow addition of land next to water due to the water’s movement or the increase of beneficiary’s share of a trust due to the actions of another beneficiary. 
 
 

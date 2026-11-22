@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A category of liens that allow a creditor to retain physical possession of property as security for some obligation owed to the creditor.  The holder of a legal lien generally cannot dispose of the property for money.  Instead, the continued possession of the property serves as an impetus for the debtor to make good on the underlying obligation.

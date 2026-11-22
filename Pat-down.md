@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A pat-down or frisk is a type of limited inspection where an officer checks an individual for weapons, while not conducting a full search of that individual's person. 
 
 

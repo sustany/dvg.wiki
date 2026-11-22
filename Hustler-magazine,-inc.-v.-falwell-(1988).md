@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Hustler Magazine, Inc. v. Falwell, 485 U.S. 46*, is a U.S. Supreme Court case in which the Court extended First Amendment free speech protections to those who make parodies of public figures, in this case, fundamentalist pastor Jerry Falwell.
 
 

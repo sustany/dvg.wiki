@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Low-profit limited liability companies (L3C) are business entities created mainly for charitable reasons, allowed in eight states and Puerto Rico. The entities are required to register with the appropriate state agencies and pursue their chosen charitable ends. However, L3Cs can make a profit for their owners as long as the charitable goals come first in contrast with non-profit corporations. For example, investors could use an L3C to invent a new type of solar panel that could revolutionize clean energy while eventually making a profit. Also, L3Cs allow the owners to retain the benefits of the limited liability corporation (LLC) form. L3Cs follow many of the same requirements of management, filings, and taxes of any LLC, but may have to provide evidence of their charitable activities. Given that the entities can make a profit, L3Cs must pay taxes and money given to them cannot be deducted from taxes.
 
 

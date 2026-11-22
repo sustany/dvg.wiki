@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Confirmation bias refers to the tendency to seek out and give undue credibility to information that supports a desired conclusion. Due to confirmation bias, a party may unduly discredit contradictory information to the desired conclusion, or incorrectly believe it to reinforce a minority viewpoint at best. Confirmation bias is similar to the concept of biased assimilation. 
 
 

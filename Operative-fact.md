@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A fact that is directly relevant to deciding some question of law.  When a legal question is governed by fact-driven rules, operative facts may be thought of as variables that are plugged in to those rules so that the right answer can be obtained.

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Notarization is a fraud-deterrent process that assures the parties of a transaction that a document is authentic. Notarization is performed by a Notary Public, who will check the signer’s identification, volition and awareness, and keep key details of the notarization in the Notary’s “journal of notarial acts”, and sign and seal the document that is being notarized. There are several types of notarial acts, and the most common ones are: acknowledgments, jurats, and certified copies.
 
 

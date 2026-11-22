@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Financial statements are reports that contain and summarize financial and accounting information about a business and that provide information regarding the financial position and performance of an entity throughout a specific accounting period (commonly a calendar year).
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An attestation clause is a provision at the end of an instrument, especially a will, that is signed by witnesses and recites the formalities required to make the instrument effective. A formal attestation clause itself can serve as prima facie evidence of the facts within the instrument. An attestator operates as a witness to confirm how a document was executed. In the context of wills, attestation clauses are customary but, unlike the signatures of attesting witnesses, not necessary to the valid execution of the will. Nonetheless, it serves the purpose of creating a (rebuttable) presumption of the will's execution by confirming that, for example, the statutory requirements of the will have been met and that the signatures are genuine. 
 
 

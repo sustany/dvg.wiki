@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Proprietor refers to an owner, i.e. someone who has legal and exclusive ownership of something. In particular, it refers to the owner of a sole proprietorship, in which case it is also called sole proprietor.
 
 

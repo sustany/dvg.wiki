@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A financial Institution is defined in 18 U.S. Code § 20 as an entity, national or international, that deals primarily in business related to financial or/and monetary transactions, namely loans, deposits, investments, currency exchange, or any other transaction of similar nature. Financial institutions therefore encompass banks, trust or insurance companies, credit unions, finance companies, securities firms, leasing companies, etc. In that sense, financial institutions constitute a major component of the financial services sector. 
 
 

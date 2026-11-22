@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Equitable distribution is a principle in divorce law governing the allocation of marital property between spouses. In states that use equitable distribution, courts try to achieve a fair allocation of property based on a list of factors or guidelines set forth by state law. Equitable distribution of marital property is distinct from an equal (i.e., 50-50) division of marital property, which is generally used in community property states. 
 
 

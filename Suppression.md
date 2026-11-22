@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In a criminal case, most evidence gathered in violation of the Constitution is inadmissible at trial, due to the exclusionary rule. Evidence that has been kept out in this manner is said to have been “suppressed.”

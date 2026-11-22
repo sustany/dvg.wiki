@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A certification mark is used in commerce by a person other than its owner to identify goods or services as being of a particular type. When a certification mark is used on a product, it is to indicate the existence of an accepted product standard or regulation and a claim that the manufacturer has verified compliance with those standards or regulations. Certification marks can be names, symbols, or devices that are used by groups or people that show compliance to a set of standards.
 
 

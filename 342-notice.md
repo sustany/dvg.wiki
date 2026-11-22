@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A 342 notice is the notice sent before the commencement of a bankruptcy proceeding by the bankruptcy clerk of the bankruptcy court to the debtor, which contains:
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A cumulative sentence, or consecutive sentence, is one which does not begin to run until the expiration of a prior sentence. Unlike concurrent sentences, which are served simultaneously, cumulative sentences follow one another and adds (as opposed to combines) to the duration of one's sentence.
 
 

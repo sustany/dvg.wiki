@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Group insurance is defined as the coverage of several individual persons under one comprehensive insurance policy issued by employers, associations, unions, or other qualified groups. Usually for the purpose of protecting and providing for employees, group insurance covers individuals so long as they remain in employment. Because group insurance covers a number of individuals, insurers frequently sell their services at lower premium rates than ordinarily obtainable. 
 
 

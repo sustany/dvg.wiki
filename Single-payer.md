@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In health care, a system that collects all medical fees for a pool of people and pays their doctors from a single government source.  The pool of people may be relatively small (e.g., only persons over 65 years of age), or universal (every person in a given jurisdiction).

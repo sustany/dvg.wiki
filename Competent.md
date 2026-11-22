@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The term competent is used in various legal contexts, including procedure, evidence, and employment. More generally, it refers to the ability to act in the circumstances, including the ability to perform a job or occupation, the capacity to reason, or to make decisions.
 
 

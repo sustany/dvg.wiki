@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The term defective is used in reference to something that is incapable of fulfilling its function, due to an error or flaw. Some common uses of the term “defective” in a legal sense include:
 
 

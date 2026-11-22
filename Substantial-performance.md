@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The standard used under common law to evaluate the performance of contracts. The parties performing the contract must meet the standard of substantial performance of the contract only, and performance therefore does not have to be perfect. The standard of substantial performance is not met if there is a material breach by either of the parties. Otherwise, this is a lenient standard for contracting parties to meet.

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Nugatory means “of no force or effect; useless; invalid,” as noted by the Supreme Court of Michigan, citing Black’s Law Dictionary, in their 2007 Apsey v. Memorial Hosp. holding.  The court provided the following example: “A statute is rendered nugatory when an interpretation fails to give it meaning or effect.”
 
 

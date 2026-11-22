@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In trusts and estates law, a purchase money resulting trust is used in domestic partnership when the domestic property is purchased by both partners, but the title is only in the name of one partner. If the title-holder dies intestate, the purchase money resulting trust is awarded to the non-title holding partner on restitutionary grounds, provided the non-title holding partner has given consideration for the property.

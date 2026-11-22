@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Denial is a statement by a defendant that an allegation is false. As explained in Rule 8 of the Federal Rules of Civil Procedure, in filing an answer to a plaintiff’s complaint, a defendant in a civil lawsuit has three choices: (1) admitting; (2) denying; or (3) denying the allegations on the basis of lack of information or knowledge to affirm or deny them.  
 
 

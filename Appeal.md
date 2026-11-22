@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An appeal is a challenge to a previous legal determination. An appeal is directed towards a legal power higher than the power making the challenged determination. In most states and the federal system, trial court determinations can be appealed in an appellate court. The rulings of those appellate courts may be reviewed by a "court of last resort."  In the federal court system, that is the United States Supreme Court.  
 
 

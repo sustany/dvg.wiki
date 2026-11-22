@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The business judgment rule provides a director of a corporation immunity from liability when a plaintiff sues on grounds that the director violated the duty of care to the corporation so long as the director’s actions fall within the parameters of the rule.
 
 

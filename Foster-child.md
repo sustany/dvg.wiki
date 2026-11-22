@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A foster child is a minor child who has been taken into state custody and placed with a state-licensed adult, who cares for the child in place of their parent or guardian. Children often enter the foster care system as a result of an unsafe or unstable home environment, usually due to abuse or neglect. Other times, parents become unable to care for their children for reasons such as illness, death, or incarceration. More rarely, parents voluntarily relinquish their parental rights and place their child into foster care.
 
 

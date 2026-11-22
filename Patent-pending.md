@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Label given to a claimed invention while the Patent and Trademark Office examines the patent application.  No protection from infringement exists until a patent is granted, but this label may be used to notify customers and competitors that a patent is being sought.  This phrase (or something similar) should only be used if a patent application has actually been filed.  A monetary penalty exists for false marking.  *See* 35 U.S.C. § 292.

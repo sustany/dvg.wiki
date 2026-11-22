@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Cruelty to animals is a crime that is defined differently in different states and municipalities, but generally means a malicious or criminally negligent act that causes an animal pain, suffering, or death. 
 
 

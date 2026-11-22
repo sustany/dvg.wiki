@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A boiler room is a telephone operation where salespeople cold-call a list of potential investors, in an attempt to get them to invest in stock, services, or goods. These salespeople may convince people to invest by making false claims, exaggerating the value of an item, misleading the potential investors about the risks, discouraging potential investors from conducting research, pressuring potential investors to purchase right away, and other deceitful tactics. They often target potential investors who don’t have much knowledge on the item being sold to them.
 
 

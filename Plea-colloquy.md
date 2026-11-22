@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The admonishments and advisements given by a judge to a criminal defendant prior to accepting a plea of guilty or nolo contendere.  The plea colloquy is intended to ensure that the defendant is making the plea knowingly, intelligently and voluntarily.
 
 The court has a duty to ascertain that the defendant has been apprised of the direct consequences arising from the plea including the nature of the permissible punishment and the loss of rights otherwise available, such as the right to a jury trial.  This duty may be expressly imposed by constitutional provision, statute, or court rule or implied by law as a corollary to the right of the accused to be fully informed of the nature of the charges against him. 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A dissenting opinion refers to an opinion written by an appellate judge or Supreme Court Justice who disagrees with the majority opinion in a given case. A party who writes a dissenting opinion is said to dissent. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 IP (Intellectual property) is a non-physical property that is the product of an original thought, such as inventions, designs, literacy, images, names, etc. IP law protects the control of the physical manifestations of the original ideas. In the United States, there are many types of IP rights that are regulated: copyright, patent, trade secret, trademark, and so on.
 
 

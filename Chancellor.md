@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In the old English legal system, a chancellor is a judge who sit in a chancery court—an equity court. In equity courts, the chancellor has the power to order acts rather than damages. As a result, injunctions, specific performance and vacatur are remedies available in equity. In the United States, some states created chancery courts to deal only with equitable relief. While chancery courts were formerly separated from other courts, this distinction has been abolished in most states. Today, courts have the power to fashion both legal and equitable remedies.  
 
 

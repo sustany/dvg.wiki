@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Dynamite charges (also referred to as allen, nitroglycerin, shotgun, or third-degree charges) refer to jury instructions given to a hung jury urging them to agree on a verdict. Dynamite charges are controversial as some claim they overly pressure parts of the jury to change their opinions and cave to peer pressure, especially minority opinions. Because of this, many states do not allow dynamite charges, but the Federal courts may use dynamite charges. 
 
 

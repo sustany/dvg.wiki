@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Disturbance (or breach) of the peace is a generic term encompassing a variety of conduct that violates public order, disturbs the public, or incites violence, including any violation of any law enacted to preserve peace and good order. It is a criminal offense recognized under common law and various statutes. The Texas statute for disorderly conduct, for example, offers an extensive list of what constitutes such an offense. 
 
 

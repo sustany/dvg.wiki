@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Pedophilia is a mental disorder where an individual seeks sexual gratification from children. Spelled *Paedophilia* in British English. The American Psychological Association (APA) Dictionary of Psychology defines pedophilia as “a paraphilia in which sexual acts or fantasies involving pre-pubertal children are the persistently preferred or exclusive method of achieving sexual excitement.” A 2013 APA News Release stated that the APA maintains that pedophilia is a mental disorder. 
 
 

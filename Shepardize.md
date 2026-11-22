@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 To Shepardize a citation is to ascertain the subsequent treatment of a legal decision, thus putting its precedential value in a complete context. The term originates from the common historical use of *Shepard’s Citation Service* to track the treatment of specific decisions. The importance of Shepardizing was highlighted to a national audience during an oral argument in the trial of O.J. Simpson. 
 
 

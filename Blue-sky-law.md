@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Blue sky laws are state securities regulations. That is, in addition to federal securities regulations, mainly the Securities Act of 1933 and the Exchange Act of 1934, states may also require issuers of securities to register with their state and regulate securities fraud. 
 
 

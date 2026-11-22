@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *In toto* is a Latin phrase that means in all, or completely. For example, if a judge accepts a lawyer's argument *in toto*, it means that the judge accepts the entire argument.  
 
 

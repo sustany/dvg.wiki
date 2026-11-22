@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Contra proferentem is a rule of contract interpretation that states an ambiguous contract term should be construed against the drafter of the contract. The term contra proferentem is derived from a Latin phrase meaning “*against the offeror*.”  
 
 

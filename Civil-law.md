@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Civil law refers either to the area of law that deals with the rights of persons or to a legal system based upon the codification of laws that originates from Roman Law. 
 
 

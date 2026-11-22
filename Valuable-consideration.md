@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Valuable consideration broadly refers to a sufficient price paid by a party in exchange for something in a contract or sale. The “valuable” description of consideration also may mean that the consideration is monetary in contrast to other payment such as services or agreeing to forbear legal remedies.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Municipal courts are often a base level in state court systems. They are typically courts of limited jurisdiction, with authority over matters such as misdemeanor crimes or petty offenses committed in their city or township.  The rules governing the functioning of municipal courts are prescribed by state statutes and thus vary state to state, as demonstrated by two examples:
 
 

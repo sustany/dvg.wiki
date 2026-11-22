@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Disregarding the corporate entity is also known as the “alter ego doctrine” or “piercing the corporate veil.” Generally, shareholders of a corporation are protected from being held personally liable for the corporation. If, however, the court finds that the corporation is a sham for individual shareholders carrying on their business in a personal capacity, a court may disregard the corporate entity and allow creditors of the corporation to recover using the personal assets of the shareholders. 
 
 

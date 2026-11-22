@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Indemnity is a type of insurance that covers a wide range of damages and losses. In the indemnity clause, one party commits to compensate another party for any prospective loss or damage. More common is in insurance contracts, in exchange for premiums paid by the insured to the insurer, the insurer offers to compensate the insured for any potential damages or losses. Depending on the clause of the indemnity agreement, indemnity may be paid in cash or in the form of repairs or replacement.
 
 

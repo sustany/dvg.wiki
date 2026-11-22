@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A business license is a form of permission granted by a federal or state agency that enables a natural person or entity to engage in a specific business activity within a jurisdiction. Although not all types of businesses require a license, some may need them according to the applicable state, municipal, or county rules and regulations.
 
 

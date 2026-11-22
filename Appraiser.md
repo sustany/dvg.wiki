@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An appraiser is an expert hired to examine an object or piece of property to determine its value. This determination is called an appraisal, and is commonly required for the purchase, sale, or refinancing of real estate or to gain insurance on property or make a claim if insured property is lost or stolen. Appraisers can be broad in their expertise–like real estate–or can have a specialization narrowed to only specific types of objects, like art, jewelry, or antiques.
 
 

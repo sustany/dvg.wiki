@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Due Process clauses in the United States Constitution prohibit courts from exercising personal jurisdiction over a defendant unless the defendant has proper notice of the court's proceedings. To meet this rule, courts require plaintiffs to arrange for defendants to be *served* with a court summons and a copy of the plaintiffs' complaint. These papers are collectively called *proce*ss.
 
 

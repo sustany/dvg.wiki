@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 People v. William Freeman (1847) was the first case in the United States where a defendant used an insanity defense. The case was heard and decided by the New York Supreme Court. 
 
 

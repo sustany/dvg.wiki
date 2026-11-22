@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Commitment is a promise to do something or act in a particular way. A commitment can refer to a contract or an obligation to undertake something, often regarding financial or moral responsibility, like financial commitments (the amount a person should pay regularly) or a family commitment.
 
 

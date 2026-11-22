@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Department of State is a cabinet-level federal executive body created in 1789 that handles United States’ foreign diplomatic affairs. The Department of State advises the President of the United States on foreign policy issues, carries out diplomatic missions, and “negotiates treaties and agreements with foreign entities.” The Department represents the United States through 270+ diplomatic locations around the world, including embassies, consulates, and missions to international organizations. The Secretary of State heads the department, serving as the nation’s chief diplomat and representative to foreign nations.
 
 

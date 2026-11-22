@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Avulsion refers to water quickly submerging land or moving land to another location. In most situations under state property law, land moved by avulsion continues to be the property of the owner of where the land originally was located. For example, a major hurricane may cause chunks of land to be dislodged from a person’s land beside a river, and in this case, the person would continue to own the dislodged land. The key aspect of avulsion is its rapid change. This is in contrast with the slow accretion or alluvion of land which is expected to occur when owning land adjacent to water. Change to the land brought about by accretion and alluvion does not stay with the original land owner but benefits wherever the material moves to, unlike avulsion.
 
 

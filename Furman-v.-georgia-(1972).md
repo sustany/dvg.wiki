@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Furman v. Georgia* (1972) is a U.S. Supreme Court case regarding the Eighth Amendment’s ban on cruel and unusual punishment in death penalty cases. In this case, petitioner William Henry Furman was convicted of murder in Georgia; petitioner Lucious Jackson was convicted of rape in Georgia, and petitioner Hamilton Branch was convicted of rape in Texas. All three were sentenced to death in their respective cases.
 
 

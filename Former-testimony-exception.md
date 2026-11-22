@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Under the Federal Rules of Evidence, the former testimony exception to the hearsay rule allows former testimony of a witness in one proceeding involving the same issue and same parties to be admissible in a second proceeding, provided that (1) there is a meaningful opportunity to cross examine or to develop the testimony since it was given live in the first proceeding; and (2) the declarant is unavailable to testify in the second proceeding.

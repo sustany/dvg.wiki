@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Disturbing the peace, also referred to as breach of the peace, is when a person disturbs peace and tranquility in a public space. Every state has a different law defining what constitutes disturbing the peace and the penalties the offender will face. The Supreme Court ruled in *Cox v. Louisiana*, that state laws defining breach of the peace can’t be too overboard and vague as to only criminalize unpopular views. In general, disturbing the peace includes making excessive noises, promoting violence, and large crowds congregating in a public space. 
 
 

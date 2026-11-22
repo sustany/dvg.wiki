@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Harmful or injurious, generally with regards to human health or the environment. Criminal and civil statutes may prohibit the use or possession of noxious substances or materials. For example:
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The party in possession of a license. Licensees have been granted limited rights or permissions by a licensor in the form of a license. Licenses enable licensees to do something that would otherwise be legally prohibited. The rights a license grants to a licensee are limited by the authority of the licensor to confer such rights. That is, a licensee may not receive greater rights in a license than a licensor has the ability to bestow. Some examples of licensees include individuals with a driver’s license, individuals licensed to practice medicine, and an individual granted license by a landowner to store goods on the landowner’s land. Licensees may enter into a contractual relationship with a licensor to receive a license. 
 
 

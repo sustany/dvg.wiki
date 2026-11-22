@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Clean Air Act (CAA), codified in U.S.C. Title 42, Chapter 85, is a central piece of legislation in the field of environmental law which promulgates uniform national standards for a wide range of air pollutants and sources. The CAA utilizes a two-prong approach - in addition to regulating the air quality levels, it also regulates sources of pollution. 
 
 

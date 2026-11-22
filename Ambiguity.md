@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Ambiguity means language in an agreement has more than one meaning. Cases such as this one from New York explain that ambiguity in the context of a contract is defined as “whether a reasonably intelligent person looking at the contract objectively could interpret the language in more than one way.” When a contract is ambiguous, the courts may turn to extrinsic evidence to determine the original intention of the parties to understand the meaning of the language in a contract. 
 
 

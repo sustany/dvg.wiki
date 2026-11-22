@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Brady material is derived from the United States Supreme Court case Brady v. Maryland in 1963. It established a rule that the prosecution has a constitutional duty of due process to disclose material evidence favorable to a defendant. Later, in the  State v. Carter case, the court found that such evidence should be “(1) material to the issue and not merely cumulative or impeaching or contradictory, (2) discovered since the trial and not discoverable by reasonable diligence beforehand, and (3) of the sort that would probably change the jury’s verdict if a new trial were granted.” 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An adversary proceeding may refer to any case in which two opposing parties resolve a dispute through a neutral third party, however, the term is more frequently used to refer to a specific type of action in bankruptcy court. 
 
 

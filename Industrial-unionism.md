@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A form of union organizing which organizes all of the workers in a particular industry into the same union without regard for the skill or trade of each worker.  The result is that workers in one or in all of the industries  gain more leverage in bargaining as well as in strikes.  This is in contrast to craft unionism which organizes workers into different unions depending on their specific trades.

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The daily stipend paid to jurors for jury service. Jurors are paid a flat fee for attendance each day as well as travel reimbursement by mileage (amounts dependent on the state or federal law). In *Cassim v. Allstate Ins. Co.*, the Supreme Court of California stated that jurors were to be compensated for days when the court is in session (as opposed to out of session).
 
 

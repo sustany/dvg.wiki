@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A civil case is a private, non-criminal lawsuit, usually involving private property rights, including respecting rights stated under the Constitution or under federal or state law. For example, lawsuits involving breach of contract, probate, divorce, negligence, and copyright violations are just a few of the many hundreds of varieties of civil lawsuits.
 
 

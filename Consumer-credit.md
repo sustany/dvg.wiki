@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Consumer credit refers to the ability of a consumer to access a loan. The most common form of credit used by consumers is a credit card account issued by a financial institution. Merchants may also provide direct financing for products which they sell. Banks may directly finance purchases through loans and mortgages.
 
 

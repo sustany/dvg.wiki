@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Divestiture is the partial or full disposal of an asset by a company or government entity through sale, exchange, closure, or bankruptcy. Divestiture can either be voluntary or court ordered. Examples of divestitures include selling intellectual property rights, and corporate acquisitions and mergers.
 
 

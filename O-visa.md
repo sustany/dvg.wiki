@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A type O visa is a non-immigrant visa for foreign workers who wish to remain in the United States temporarily to work.  It is given to those who have extraordinary ability in the sciences, arts, education, business, or athletics, or extraordinary achievements in the motion picture and television field.  The immigrant must have earned an internationally recognized award or have other qualifications such as commanding a high salary or providing significant contributions to her field.

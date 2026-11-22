@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Textualism is a method of statutory interpretation that asserts that a statute should be interpreted according to its plain meaning and not according to the intent of the legislature, the statutory purpose, or the legislative history.
 
 

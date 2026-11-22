@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Principle that a plaintiff should only recover once for a particular injury.  Thus, if the jury awards multiple remedies for a single harm, the plaintiff might have to choose only one remedy.  Furthermore, a defendant may move to have a damage award reduced by any compensation the plaintiff has received for the same harm.

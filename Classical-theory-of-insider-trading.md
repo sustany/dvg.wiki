@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The classical theory of insider trading is a form of insider trading where a corporate insider—i.e. an employee, director, or officer—commits securities fraud under Rule 10b-5 by trading in securities of their company  on the basis of material non-public information. 
 
 

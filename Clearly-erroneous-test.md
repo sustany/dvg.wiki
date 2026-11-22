@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The clearly erroneous test is a test used by appellate courts when reviewing a holding by a lower court. The test, established by Rule 52(a) of the Federal Rules Civil Procedure, states that fact findings by a judge in a nonjury trial stand unless clearly erroneous and the reviewing court must give due regard to the trial court's opportunity to judge the witnesses' credibility.
 
 

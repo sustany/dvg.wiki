@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A theory that all law derives from prevailing social interests and public policy.  According to this theory, judges consider not only abstract rules, but also social interests and public policy when deciding a case.  In this respect, legal realism differs from legal formalism.  Either theory can be understood in a descriptive way, prescriptive way, or both ways at once.

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The acronym REIT stands for Real Estate Investment Trust, a company whose business is to own, operate or finance income-producing real estate in different sectors of the economy. For example, warehouses, office buildings, apartments, shopping malls, and hotels, among others. REITs do not develop real estate properties to resell them, to the extent that their business is to operate and own the real estate as part of their portfolio of investments.
 
 

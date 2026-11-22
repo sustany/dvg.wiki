@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Brandenburg test was established in *Brandenburg v. Ohio, 395 US 444 (1969)*, to determine when inflammatory speech intending to advocate illegal action can be restricted. In the case, a KKK leader gave a speech at a rally to his fellow Klansmen, and after listing a number of derogatory racial slurs, he then said that  “it's possible that there might have to be some vengeance [sic] taken.” The test determined that the government may prohibit speech advocating the use of force or crime if the speech satisfies both elements of the two-part test:  
 
 

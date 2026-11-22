@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The burden of persuasion is the requisite degree of belief a party must convince a jury that a particular proposition of fact is true. Combined with the burden of production, the burden of persuasion makes up one half of the burden of proof. 
 
 

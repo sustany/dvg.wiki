@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Formal rulemaking is a process through which administrative agencies make administrative rules. An administrative agency must adhere to heightened procedural requirements set out in the Administrative Procedure Act (APA) when engaged in formal rulemaking. 
 
 

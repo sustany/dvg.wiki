@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Jury instructions are instructions for jury deliberation that are written by the judge and given to the jury. At trial, jury deliberation occurs after evidence is presented and closing arguments are made. Jury instructions are the only guidance the jury should receive when deliberating and are meant to keep the jury on track regarding the basic procedure of the deliberation and the substance of the law on which their decision is based. Attorneys will propose instructions to the judge at the end of trial, often seeking specific phrasing that is advantageous to their client. However, the judge makes the final decision about content and phrasing. Jury instructions should ideally be brief, concise, non-repetitive, relevant to the case’s details, understandable to the average juror, and should correctly state the law without misleading the jury or inviting unnecessary speculation.
 
 

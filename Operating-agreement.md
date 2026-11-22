@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An operating agreement is the governing contract adopted by members of a Limited Liability Company (LLC). It lays out the business's course and helps operations and management become more organized. It can be used to regulate nearly all aspects of the LLC's affairs, including how the business is managed, how assets are used, and how revenues are shared. It is similar to articles of incorporation, which control the operations of a corporation.
 
 

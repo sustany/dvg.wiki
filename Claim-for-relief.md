@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A claim for relief is a particular set of facts that one party puts forth in a pleading in court to establish that they have a right to recover against a defendant. Stating a claim for relief is a synonym for stating a cause of action. 
 
 

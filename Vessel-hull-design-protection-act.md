@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Title V of the Digital Millennium Copyright Act, the Vessel Hull Design Protection Act, provides *sui generis* protection for an “original design of a useful article” (where “useful article” is limited to boat hulls). It was intended to replace the state law struck down by the Supreme Court in *Bonito Boats, Inc.* v. *Thunder Craft Boats, Inc.*

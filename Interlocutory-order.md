@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A temporary order issued during the course of litigation. Because of the non-final nature of such orders, appeals from them (interlocutory appeals) are rare. The collateral order doctrine sets forth rules for such appeals.

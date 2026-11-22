@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The term “liberty” appears in the due process clauses of both the Fifth and Fourteenth Amendments of the Constitution. As used in the Constitution, liberty means freedom from arbitrary and unreasonable restraint upon an individual. Freedom from restraint refers to more than just physical restraint, but also the freedom to act according to one's own will. On numerous occasions the Supreme Court has sought to explain what liberty means and what it encompasses. For example:
 
 

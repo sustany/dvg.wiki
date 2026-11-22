@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An accessory is someone who aided or contributed to the commission or concealment of a crime. There are two categories of accessories: accessory before-the-fact and accessory after-the-fact. Unlike an accomplice, an accessory does not need to have been actually or constructively present during the commission or concealment of the crime. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A term that refers to a category of perception-altering or sensory-dulling drugs that have been created either through synthesis or extraction from substances of vegetable origin. In the United States, narcotics are regulated as Schedule I, II, III, and V controlled substances under the Controlled Substances Act. As listed under 21 U.S.C. § 802.17, narcotic drugs include:
 
 

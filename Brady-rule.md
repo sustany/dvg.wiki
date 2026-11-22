@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Brady rule, named after*Brady v. Maryland*, requires prosecutors to disclose material, exculpatory information in the government's possession to the defense. Brady material, or the evidence the prosecutor is required to disclose under this rule, includes any information favorable to the accused which may reduce a defendant's potential sentence, go against the credibility of an unfavorable witness, or otherwise allow a jury to infer against the defendant’s guilt. 
 
 

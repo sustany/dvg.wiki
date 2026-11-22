@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A party wall is a dividing wall that is shared between two properties owned by separate parties. These types of walls can be organized into different categories of ownership, including tenancy in common, divided ownership, divided with easements, or owned subject to an easement. Wall ownership of these types, respectively, is either equally held by both parties, requires physical division of the wall and separate ownership (sometimes with an easement), or is owned by one of the two adjacent property owners subject to an easement.  However, a party wall is generally presumed to be common property owned by two tenants in common unless there is some proof suggesting otherwise. 
 
 

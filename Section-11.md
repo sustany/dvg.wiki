@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Section 11 refers to Section 11 of the Securities Act, formally 15 U.S.C. § 77k, which allows purchasers of a security in a public offering to bring a civil action against the issuer, underwriter, or anyone who signed or helped prepare the registration statement for any misrepresentations in the registration statement. 
 
 

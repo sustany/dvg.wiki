@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Grand theft, also referred to as Grand larceny by varying states including New York, is a criminal offense that involves the unlawful taking of property with the intention to permanently deprive the owner of its possession. It is considered a more severe form of theft than petit theft (or petty larceny), which typically involves smaller amounts of property.
 
 

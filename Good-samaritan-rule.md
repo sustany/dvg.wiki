@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Under the Good Samaritan Rule, if a Good Samaritan provides services for another, either gratuitously or for compensation, the Good Samaritan assumes a duty to use reasonable care. The Good Samaritan may be held liable if they are negligent in providing those services or if their negligence causes injury either to the person on whose behalf the Good Samaritan is performing services or to a foreseeable third party. 
 
 

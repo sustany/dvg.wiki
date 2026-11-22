@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The duty to mitigate refers to a party’s obligation to make reasonable efforts to limit the harm they suffer from another party’s actions. Parties have a duty to mitigate in both torts and breaches of contracts. Failure to discharge this duty to mitigate precludes the recovery of damages that could have been avoided through reasonable efforts.
 
 

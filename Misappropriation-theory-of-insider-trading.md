@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The misappropriation theory of insider trading is a form of insider trading where an individual trades stock in a corporation, with whom they are unaffiliated, on the basis of material non-public information they obtained through a breach of a fiduciary duty owed to the source of the information. Opposed to the classical theory of insider trading, the misappropriation theory of insider trading does not require that the seller owes a fiduciary duty to the company in whose stock they trade. The seller’s knowledge of insider information alone is sufficient to create liability under Rule 10b-5.
 
 

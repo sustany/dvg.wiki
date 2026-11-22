@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In reference to law, “no fault” is primarily used to denote claims that are adjudicated without any determination of fault. In a no-fault claim, the parties are not required to prove any party’s blameworthiness to resolve the claim. In contrast, parties to a fault-based claim must prove a party was at fault to prevail on the claim.
 
 

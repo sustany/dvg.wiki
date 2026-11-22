@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Aid and Abet means to assist someone in committing or to encourage someone to commit a crime.  Generally, an aider and abettor is criminally liable to the same extent as the person committing the crime.
 
 

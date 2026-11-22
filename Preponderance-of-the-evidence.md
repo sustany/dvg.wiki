@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Preponderance of the evidence is one type of evidentiary standard used in a burden of proof analysis. Under the preponderance standard, the burden of proof is met when the party with the burden convinces the fact finder that there is a greater than 50% chance that the claim is true. This is the burden of proof in a civil trial.
 
 

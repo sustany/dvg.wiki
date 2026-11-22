@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Historically, a court of law is a court with the power to grant monetary damages. Traditionally, English courts followed a distinction between courts of law and the courts of equity, which could only grant remedies other than monetary damages, including injunctions, writs, or specific performance. 
 
 

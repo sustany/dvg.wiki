@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A term used in describing a statute or regulation indicating that the particular law reaches beyond the scope of the subject matter it was originally intended to cover, causing it to cover activity that it was not intended to cover.

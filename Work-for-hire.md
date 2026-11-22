@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A work for hire, or work made for hire, refers to works whose ownership belongs to a third party rather than the creator. Under general copyright principals, a copyright becomes the property of the author who created the work. However, work for hire is an exception to this principle, and can be established through contract before a particular work is created. 
 
 

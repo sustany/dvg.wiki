@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Informal rulemaking is the most common process through which administrative agencies make rules. It is also referred to as notice-and-comment rulemaking. The Administrative Procedure Act (APA), specifically § 553, outlines the procedural requirements for informal rulemaking, which apply whenever formal rulemaking is not required. 
 
 

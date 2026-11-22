@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A spendthrift trust is a trust designed so that the beneficiary is unable to sell or give away her equitable interest in the trust property.  The trustee is in control of the managing the property.  Thus, the beneficiary of the trust is not in control of the property and her creditors cannot reach those assets.

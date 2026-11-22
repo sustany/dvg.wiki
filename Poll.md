@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In the legal and colloquial sense, poll is frequently used in the context of elections. In this context, poll refers to either 1) the process of voting, 2) the place where the voting is conducted, or 3) the result of the voting. With respect to national elections such as the presidential and congressional races, various organizations such as the Pew Research Center will survey public opinion before the election to get a better sense of the outcome. FiveThiryEight is one website that compiles and analyzes the data collected by these various organizations.
 
 

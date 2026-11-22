@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Sex trafficking is a form of human trafficking which transports or exploits persons to use them for sexual acts. Title 22, Section 7102 of the U.S. Code defines sex trafficking as “the recruitment, harboring, transportation, provision, obtaining, patronizing, or soliciting of a person for the purpose of a commercial sex act.” That section defines a commercial sex act as “any sex act on account of which anything of value is given or received by any person.” 
 
 

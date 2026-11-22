@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Treasury stock is a type of stock that has been reacquired by the issuing corporation. While held by the issuer, the stock is considered issued but not outstanding, and is not considered in measuring the value of outstanding common shares.
 
 

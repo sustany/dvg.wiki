@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Adjustment date is the date on which a financial term of a contract or transaction is set to change. In real estate, it usually refers to the date on which the interest rate of an adjustable rate mortgage (ARM) changes. An ARM’s interest rate is usually fixed at a discount rate for an initial period before it is reset (or adjusted), according to the parties’ agreement, on a scheduled adjustment date, to reflect current market interest rates. The time between each adjustment or adjustment date is referred to as the adjustment period.  
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Attorney's Fees/Attorneys' Fees, or Attorney fees are the amounts billed to a client for legal services performed on their behalf. Attorney fees may be hourly, contingent, flat, or hybrid. Nonrefundable fees are prohibited in some states.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A lead hazard is often used in the context of exposure to lead-based paint, lead-contaminated dust, and lead-contaminated soil. Children six years old and younger are the most likely to suffer health consequences from lead exposure. In 1976, Congress passed the Toxic Substances Control Act (15 U.S.C. §§2601-2692) in order to regulate “the production, importation, use, and disposal” of certain chemicals, including lead-based paint, in order to reduce hazards to human health and to the environment. In 2016, President Obama signed the Frank R. Lautenberg Chemical Safety for the 21st Century Act, which amended the Toxic Substances Control Act.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In landlord-tenant law, notice to quit often refers to the act of a landlord providing a tenant with a written notice of the landlord’s demand for the tenant to vacate the premises within a given amount of time.  State statutes govern the circumstances under which a landlord can issue notice, the manner in which the notice should be provided, and the amount of time with which a tenant should be provided before being required to vacate. 
 
 

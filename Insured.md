@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Insured is a person or organization whose life, health or property is covered by an insurance policy. The insured's loss results in the insurer's obligation to pay the proceeds of the insurance policy.
 
 

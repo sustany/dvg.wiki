@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A trial de novo is a new trial on an entire case, where both questions of fact and issues of law are determined as if there had been no trial in the first instance. A trial de novo is typically used to challenge awards found in arbitration and are supported by constitutional considerations. Indeed, while courts allow compulsory arbitration as a means of promoting expeditious resolution of smaller cases on the merits, they also must permit an unsuccessful party who participated in the compulsory arbitration to demand a trial de novo given the constitutional right to a jury trial.
 
 

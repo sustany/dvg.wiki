@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 PMI is an abbreviation for private mortgage insurance, which is a type of insurance that insures the mortgagee, as the lender, against losses resulting from a breach of the mortgagor's obligation to repay the loan.
 
 

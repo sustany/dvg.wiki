@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An implied warranty is a guarantee that is not written down or explicitly spoken. Article 2 of the Uniform Commercial Code ("UCC") governs the sale of goods. An implied warranty is automatically presumed regarding the sale of goods or real property, which prevents a risk from transferring to the buyer. An implied warranty is different from an express warranty, where the seller has expressly promised by words (i.e. orally or in writing) or conduct (e.g., sample or model).
 
 

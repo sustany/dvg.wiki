@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Alternative Reproductive Technology (ART), also known as assisted reproductive technology, can be defined as an alternative to traditional reproduction, used by persons who are infertile. It is also a term that encompasses in vitro fertilization, sperm donation, ovum donation, the use of a surrogate carrier etc.
 
 

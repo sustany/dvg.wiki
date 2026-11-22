@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A divorce agreement is an agreement written for a divorcing couple that settles issues, such as how property will be divided, child custody, child support, child visitation, and alimony. The agreement can be entered into before or after the couple files for divorce. 
 
 

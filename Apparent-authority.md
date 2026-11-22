@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Apparent authority is the power of an agent to act on behalf of a principal, even though not expressly or impliedly granted. This power arises only if a third party reasonably infers, from the principal's conduct, that the principal granted such power to the agent.  The idea of apparent authority protects third parties who would otherwise incur losses if the agent's signature did not bind the principal after reasonable observers thought that it would. Typically, if an agent has apparent authority, the agent's principal will be held liable for the actions of the agent which are within the scope of the apparent authority.
 
 

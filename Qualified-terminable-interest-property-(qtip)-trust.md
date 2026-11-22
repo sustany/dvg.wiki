@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Qualified Terminable Interest Trust (QTIP Trusts) are an estate planning tool used to maximize a couple’s applicable exclusion amounts while qualifying for the marital deduction. Full property interest transfers to spouses do not trigger most gift or estate taxes under the marital deduction. However,  most terminable property interests gifted to a spouse whether they be through a trust or other method will not qualify for the marital deduction and remain subject to gift and estate taxes. However, there are some exceptions that allow terminable property interests to be transferred to spouses with the beneficial tax treatment including the QTIP Trust.
 
 

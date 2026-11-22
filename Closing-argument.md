@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Closing argument is the lawyer’s final opportunity in a trial to tell the judge and/or jury why they should win the case. They do so by explaining how the evidence supports their theory of the case, and by clarifying for the jury any issues that they must resolve in order to render a verdict. Closing arguments take place after all the evidence has been presented and both sides have rested their cases, and they have a lot of power to impact the jury’s decision since it is the last thing the jury will hear.
 
 

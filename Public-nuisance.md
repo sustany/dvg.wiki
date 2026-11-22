@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A public nuisance generally refers to any conduct that interferes with the rights of the public. The precise definition of public nuisance often varies by state and is embodied in civil and criminal statutes. For example:
 
 

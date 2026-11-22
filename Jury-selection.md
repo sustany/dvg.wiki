@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Jury selection is the process of summoning, questioning and selecting jurors to serve on a jury for a particular trial. Generally, courts will first mail jury summons to people randomly selected from compiled lists of registered voters and people with drives licenses. Those who are selected must meet the qualifications (for example, having resided in the jurisdiction and having not been convicted of a felony) for a jury duty and follow the instructions provided on the summons to proceed.
 
 

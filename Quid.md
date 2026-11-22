@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 QUID is an abbreviation for qualified individual with a disability, which is a disabled person who meets the necessary skills, experience, education, and other job-related requirements of the position that they hold or seek, and can perform the essential functions of the position with or without reasonable accommodation. Essentially, this means that an individual will not be disqualified solely because of an inability to perform incidental job functions.
 
 

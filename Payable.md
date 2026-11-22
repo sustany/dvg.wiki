@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 “Payable” is a descriptive term denoting a sum of money that may, can, is to be, or should be paid. The meaning depends on the context and jurisdiction. The term frequently appears in insurance, bills, and bankruptcy proceedings. 
 
 

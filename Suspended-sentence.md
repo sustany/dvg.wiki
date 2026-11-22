@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In criminal law, a suspended sentence is an alternative to imprisonment where a judge may partially or entirely suspend the convicted individual's prison or jail sentence so long as they fulfill certain conditions. If the conditions are violated, then the state may petition to revoke the suspended sentence and reimpose the original term of the sentence by proving, in an evidentiary hearing and by a preponderance of evidence standard, that the defendant indeed violated the condition(s).
 
 

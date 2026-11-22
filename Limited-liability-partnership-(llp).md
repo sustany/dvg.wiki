@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Limited liability partnership (LLP) is a type of general partnership where every partner has a limited personal liability for the debts of the partnership. Partners will not be liable for the tortious damages of other partners but potentially for the contractual debts depending on the state. LLPs are popular for larger partnerships and especially for professionals, and some states only allow professionals to use the LLP format. Like with general partnerships, an LLP must have two or more partners, but an LLP has flexibility in structuring how the amount of control and proceeds each partner retains. Almost all decisions in an LLP can be allocated to certain partners except those involved in changing the partnership agreement that require approval of all partners. 
 
 

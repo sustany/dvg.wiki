@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Arbitration refers to an alternative dispute resolution method where the parties in dispute agree to have their case heard by a qualified arbitrator out of court. Under the Federal Arbitration Act, decisions reached through arbitration are binding just like a court case is and pursuing a claim through arbitration precludes you from also raising it in the traditional court system. Arbitration is used because it is often much less expensive than litigation due to its less stringent procedural requirements. 
 
 

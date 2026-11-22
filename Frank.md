@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Frank refers to the authority given to individuals or officials to send official mail related to their position without charge. Franking “privileges” have been around for many centuries in English commonwealth nations. In the United States, franking privileges mostly refer to members of Congress who have had franking privileges off and on since the first session of Congress in 1789. Congressional members needed franking to be able to communicate with constituents, but after some members abused the privilege to gain election advantages, the House and Senate each limited the mailing privileges to “official business” and limited the overall amount of mass mailing. Presently, members can spend only as much on mailing as allowed by an “official mail allowance” set for each office to account for the amount of constituents served. 
 
 

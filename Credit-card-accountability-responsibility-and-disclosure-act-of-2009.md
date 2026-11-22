@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Credit Card Accountability Responsibility and Disclosure Act of 2009 (also known as the Credit CARD Act of 2009) is a federal statute that was enacted by the 111th Congress and signed into law by President Obama on May 22, 2009, to amend the Truth in Lending Act. 
 
 

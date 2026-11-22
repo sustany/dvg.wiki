@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The *United Nations General Assembly* (UNGA) is one of the five principal organs of the United Nations.  It is composed of representatives of all 192 members of the UN.  The UNGA has as its functions the following:  
 
 1. Consider and make recommendations on the general principles of cooperation for maintaining international peace and security, including disarmament;

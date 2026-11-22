@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Mental competency refers to a person’s ability to make rational decisions and express themselves. In the legal context, mental competency means a person’s capacity to understand the basic nature and purpose of court proceedings, his/her roles with respect to other parties in the courtrooms and possible legal consequences of his/her actions.
 
 

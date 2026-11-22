@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *uti possidetis juris* (UPJ) is a principle of customary international law that serves to preserve the boundaries of colonies emerging as States.  Originally applied to establish the boundaries of decolonized territories in Latin America, UPJ has become a rule of wider application, notably in Africa.  The policy behind the principle has been explained by the International Court of Justice in the Frontier Dispute (Burkina Faso/Mali) Case: 
 
 

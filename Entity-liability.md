@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In business law, entity liability is when a corporation is treated as an independent legal entity, and should be held liable for the liabilities incurred by the business. 
 
 

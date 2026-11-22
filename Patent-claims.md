@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Patent claims are statements in the patent document that define a patent owner's right on their invention with precise and exact terms that fully describe the boundaries of the invention or patent's scope. Per 35 U.S.C. § 112(b)-(f) give patent applicants some guidelines on how to draft their patent claims which are; (b) conclusion; (c) form; (d) reference in dependent forms; (e) reference in multiple dependent forms; (f) element in claim for a combination.
 
 

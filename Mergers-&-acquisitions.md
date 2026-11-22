@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Mergers and acquisitions (M&A) is a practice area of the law, focused on domestic and global transactions aimed at consolidating businesses of two or more companies through legal operations such as mergers, purchase of assets, tender offers, hostile takeovers, among others.
 
 

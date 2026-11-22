@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Carrier is anyone that transports people or property for hire by any means of conveyance (land, water, air or pipeline). There are two types of carriers: common carriers and private carriers. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An amended tax return is a form filed by an individual or entity to correct errors that were made in a filed tax return. Examples of mistakes that may need to be corrected can include misreporting earnings and tax credits, the number of dependents claimed, and the filing status. It can also be used to claim a refund if the party forgot to claim a credit. 
 
 

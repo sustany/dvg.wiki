@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 To estop means to prevent a party from asserting a claim, right, or argument. Courts estop parties from asserting these claims, rights, or arguments through the process of estoppel. 
 
 

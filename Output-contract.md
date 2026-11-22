@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An output contract is a type of contract common to agriculture or energy law where a buyer agrees to buy the seller’s entire output of some agreed-upon product or service; also known as an entire-output contract.  A benefit to this form of contract is the assurance that there will be a guaranteed market, at a specified time and price, for all of the seller’s product produced. A seller’s forbearance of the freedom to sell to other buyers besides the contracting party is valid consideration for an output contract. 
 
 

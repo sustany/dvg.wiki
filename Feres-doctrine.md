@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Feres doctrine is a legal doctrine that prevents members of the armed forces who are injured while on active duty from successfully suing the federal government under the Federal Tort Claims Act (FTCA). The doctrine was articulated by the U.S. Supreme Court in Feres v. United States, wherein the court provided three reasons to support the Feres Doctrine: (1) the parallel private liability required by the FTCA was absent, (2) Congress could not have intended that local tort law governs the “distinctively federal” relationship between the Government and military personnel, and (3) Congress could not have intended to make FTCA claims available to military personnel who have already received veterans’ benefits to compensate them for injuries suffered incident to service.
 
 

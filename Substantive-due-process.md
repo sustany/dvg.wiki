@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Substantive due process is the principle that the Fifth and Fourteenth Amendments protect fundamental rights from government interference. Specifically, the Fifth and Fourteenth Amendments prohibit the government from depriving any person of “life, liberty, or property without due process of law.” The Fifth Amendment applies to federal action, and the Fourteenth applies to state action. Compare with procedural due process. 
 
 

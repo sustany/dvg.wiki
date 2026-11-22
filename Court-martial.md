@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A court-martial is a legal proceeding where courts try a member of the military for offenses against military law. Courts-martial are governed by the provisions of the Uniform Code of Military Justice (UCMJ), except as otherwise provided by statute. Prosecution of a general or special court-martial is in the name of the state. The three types of courts-martial are general courts-martial, special courts-martial, and summary courts-martial. Jurisdiction arises with the seriousness of the allowable penalty of UCMJ.
 
 

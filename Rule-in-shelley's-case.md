@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A rule of law that may apply to certain future interests.  Prohibited the conveyance of a future interest to the heirs of the grantee who received the possessory estate.  If the grantor tried to convey a future interest to the heirs of the grantee, the interest was considered to be to the grantee and not in the heirs of the grantee.

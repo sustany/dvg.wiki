@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A lie detector test is a device that measures the involuntary physiological changes of a subject’s body as the subject responds to a question or statement. Polygraphs are the most popular lie detector tests used in the United States. Polygraphs measure physiological arousal factors, including heart rate, blood pressure, respiration, perspiration, and skin conductivity. The theory of the lie detector test is that these physiological responses will be different when the subject is truthful versus when the subject lies. Therefore, the term ‘lie detector test’ is a misnomer of sorts, since the test does not speak to the truth of the answer or statement, but rather to the fear, stress, and anxiety of the subject as they answer.
 
 

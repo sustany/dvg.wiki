@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An indorsement, also spelled as "endorsement" in some legal contexts, refers to the placement of a signature on the back of a negotiable instrument, such as a check, promissory note, or bill of exchange. The purpose of the endorsement is to transfer ownership of the instrument or to acknowledge the payment of a debt.
 
 

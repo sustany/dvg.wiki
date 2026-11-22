@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Alimony refers to the financial assistance and monetary support provided by one spouse to another after a marriage ends in divorce. Oftentimes, the receiving spouse must be unable to support themselves without the help of their ex-spouse. Therefore, alimony is a sum of money calculated and fixed by the judge to be paid to one of the parents usually as a contribution to the maintenance and education of the child.
 
 

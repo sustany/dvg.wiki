@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A nonsolicitation agreement is a type of restrictive covenant that restricts former employees either from soliciting clients or employees from their former employer.  Nonsolicitation provisions are often found within business contracts or may constitute separate agreements. 
 
 

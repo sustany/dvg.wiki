@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Covert propaganda refers to media materials prepared by a government agency and then disseminated by a non-government outlet with the source undisclosed. [1] Covert propaganda materials are “misleading as to their origin.” [2] The source must be *intentionally* misleading, however, and not just due to administrative carelessness. The agency in question must desire that its authorship be obscured, and it must take steps to ensure that obscurity. “A critical element of covert propaganda,” reads a Government Accountability Office opinion, “is the concealment of the agency's role in sponsoring such material.”[3] The prohibition also applies to communications prepared by private contractors at the behest of a government agency.[4] Covert propaganda does not include messages and materials published by government whistleblowers.[5]
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Precedent refers to a court decision that is considered as authority for deciding subsequent cases involving identical or similar facts, or similar legal issues. Precedent is incorporated into the doctrine of stare decisis and requires courts to apply the law in the same manner to cases with the same facts. Some judges have stated that precedent ensures that individuals in similar situations are treated alike instead of based on a particular judge’s personal views.
 
 

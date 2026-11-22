@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In contract law, an integration clause–also sometimes called a merger clause or an entire agreement clause–is a provision that states that the terms of a contract are the complete and final agreement between the parties. As such, any previous agreements­ that may conflict with the final terms covered by the integration clause–whether written or verbal–cannot be entered as evidence if there is a contract dispute. This is due to the parol evidence rule, which allows parties to admit evidence outside of the contract itself only if any terms in the final contract are ambiguous.
 
 

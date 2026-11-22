@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A legal doctrine that protects legislators from being sued for all actions taken in the sphere of legitimate legislative activity. The purpose of legislative immunity is to ensure that the legislative function may be performed independently without fear of outside interference. 
 
 

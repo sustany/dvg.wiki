@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Doctrine of worthier title is a doctrine in real estate law which creates a presumption that when a grantor conveys a future interest to their own heirs, the grantor actually intended to keep the interest in themselves.
 
 

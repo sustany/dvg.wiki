@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A motion asking the court to enter judgment notwithstanding the verdict.  This motion argues that no reasonable jury could reach the verdict that the jury in this case just did.  In other words, it claims that the jury did not follow proper instructions and ruled for the opposing party based on legally insufficient evidence.  In federal court, this motion has been replaced with the JMOL motion.  See Federal Rule of Civil Procedure 50.

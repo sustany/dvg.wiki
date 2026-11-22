@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 1) To cancel or unmake a contract. As the Connecticut Court of Appeals summarized in Wallenta v. Moscowitz, to rescind a contract is to “place the parties, as nearly as possible, in the same situation as existed just prior to the execution of the contract.” Once parties rescind a contract, the rights and obligations flowing from the contract cease to exist. 
 
 

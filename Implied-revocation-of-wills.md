@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The implied revocation of a will, also known as a revocation by inconsistency, occurs when a testator, who already has a will, executes a new will which is inconsistent with the first and fails to include a provision expressly revoking the first will. The inconsistency between the wills revokes the first will. 
 
 

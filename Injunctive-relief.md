@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Injunctive relief, also known as an injunction, is a remedy which restrains a party from doing certain acts or requires a party to act in a certain way. It is generally only available when there is no other remedy at law and irreparable harm will result if the relief is not granted. The purpose of this form of relief is to prevent future wrong. Such orders, when issued before a judgement, are known as preliminary injunctions that can be punished as contempt if not obeyed. Due to its coercive force, a grant of injunctive relief is subject to immediate review by an appellate court. The standard for review is an abuse of discretion. As such, an injunctive relief will be overturned if the appellate court finds that the trial court issued the relief based on an misapplication of the law or an erroneous factual finding.  
 
 

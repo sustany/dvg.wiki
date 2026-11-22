@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The term “pro per” is an abbreviation of the Latin phrase “in propria persona,” meaning “in their own person,” and it refers to a situation where a litigant represents themselves, without a lawyer. Pro per is synonymous with the more commonly used term pro se.
 
 

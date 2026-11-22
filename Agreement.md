@@ -1,3 +1,13 @@
+A voluntary, deliberate, and legally binding agreement between two or more competent parties. 
+
+---
+
+*Definition above: original text of this project, last edited January 1, 2023 (commit 23385a0).*
+
+### Imported reference text
+
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An agreement is a manifestation of mutual assent by two or more persons to one another.
 
 
@@ -14,5 +24,3 @@ Additionally, an agreement to agree is not enforceable. In California, the disti
 
 
 In criminal law, the inchoate offense of conspiracy requires an agreement to commit an unlawful act. An agreement in this context does not need to be explicit; rather, a meeting of the minds can rather be inferred from the facts and circumstances of the case. 
-
-

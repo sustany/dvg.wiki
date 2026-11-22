@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Cotenants are two or more tenants who rent the same property under the same lease or rental agreement. Each cotenant will have a rental agreement with the landlord and are therefore 100% responsible for carrying out the rental agreement. This includes making sure the landlord has the total amount for rent even if one tenant doesn’t pay their share of the rent and being financially responsible for any damage another cotenant does to the property. 
 
 

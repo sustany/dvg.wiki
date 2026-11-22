@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Bipartisan Campaign Reform Act of 2002 (BCRA) was enacted by the 107th Congress, 2nd Session and signed into law by President Bush on March 27, 2002 to amend the Federal Election Campaign Act of 1971. The BCRA is also known as the McCain-Feingold Campaign Finance Reform Act (after senators Russ Feingold and John McCain, two of the Act’s key sponsors) or the Campaign Finance Reform Act. 
 
 

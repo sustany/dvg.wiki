@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A frivolous claim, often called a bad faith claim, refers to a lawsuit, motion or appeal that is intended to harass, delay or embarrass the opposition.
 
 

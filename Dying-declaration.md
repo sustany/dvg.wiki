@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A dying declaration is defined as a statement made by a declarant, who is unavailable to testify in court (typically because of the declarant's death), who made the statement under a belief of certain or impending death. The statement must also relate to what the declarant believed to be the cause or circumstances of the declarant's impending death.
 
 

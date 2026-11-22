@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An accompanying relative, or immediate relative, is a family member of a person who has immigrated to the United States. An example of an accompanying relative could be the children of an immigrant who have not reached the age of majority, as well as unmarried spouses of an individual who has immigrated to the United States. Individuals who are legally permitted to immigrate to the United States, are eligible for Visa applications and/ or Green Card. Their accompanying relatives, by association, would also be eligible for such status. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 With respect to law, “opinion” primarily refers to a judicial opinion, which is a court’s written statement explaining the court’s decision for the case. The opinion usually contains the following elements: name of the judge who wrote the opinion, statement of facts, the legal issues implicated, the court’s rationale and holding, and dicta.
 
 

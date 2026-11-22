@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Title X, also known as the Residential Lead-Based Paint Reduction Act of 1992, was an act aimed to protect families, and especially young children, from exposure to lead from paint, dust, and soil. Title X imposes several requirements. For instance, Section 1018 of Title X requires disclosure of known information on lead-based paint before the sale or lease of housing units built before 1978. Additionally, landlords and sellers must provide (1) EPA-approved information on lead-based paint hazards; (2) an attachment to the contract or lease which include a Lead Warning Statement, which represents that the buyer has complied with all notification requirements; and (3) a 10-day period for homebuyers to conduct a paint inspection or lead-based paint hazards. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Breach of the peace is a generic phrase to describe a criminal offense that violates the public peace or order. Since numerous criminal offenses can be perceived as a violation of the public peace, this phrase is usually used to describe the offense of disorderly conduct. Due to the broad interpretation of the phrase, certain states have enacted statutes providing for a “breach of the peace” offense. 
 
 

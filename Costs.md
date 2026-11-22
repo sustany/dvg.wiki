@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Costs are the fees incurred for the use of a court and are seen in civil and criminal courts of all levels. Court costs usually include the initial filing fee, fees for serving the summons, complaint, and subpoenas, and fees to pay for the transcription by a court reporter of depositions or in-court testimony. Additionally, the cost of photocopying court papers and exhibits, providing daily small stipends to jurors, and paying the court clerk and the court marshal are often also included as applicable to the case.
 
 

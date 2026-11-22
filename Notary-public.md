@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A person authorized by state law to perform various tasks that require an objective third party.  Examples include taking an oath, certifying documents, and vouching for the authenticity of signatures.

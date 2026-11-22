@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Sarbanes-Oxley Act (SOX) is a federal act passed in 2002 with bipartisan congressional support to improve auditing and public disclosure in response to several accounting scandals in the early-2000s. The act was named after the bill sponsors, Senator Paul Sarbanes and Representative Michael Oxley, and is also commonly referred to as SOX. Find the statutory text here: at: Pub.L.107–204.
 
 

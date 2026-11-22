@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A motion to suppress is a motion that revolves around the exclusion of evidence from trial. In the United States, a motion to suppress is a request made by a criminal defendant in advance of a criminal trial asking the court to exclude certain evidence from the trial. The proposed basis for the exclusion must be in the U.S. Constitution, a state constitution, or some specific statute that permits such evidence to be excluded. A motion to exclude evidence that is based on rules of evidence, in advance of the trial,  is more commonly called a motion in limine. In federal courts, Rule 41(h) of the Federal Rules of Criminal Procedure governs motions to suppress.
 
 

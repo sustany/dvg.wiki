@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Both express contracts and implied contracts are legally enforceable promises of mutual assent to be bound, see U.C.C. § 1-201. An express contract is communicated orally or in writing, which requires expressing assent. An implied contract, which does not have explicitly stated terms, is still found to exist because parties assumed a contract existed based on conduct, or denying the contract's existence would result in unjust enrichment to one of the parties. An implied contract is divided into Implied-in-fact contract and Implied-in-law contract.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Compared to immigrants, nonimmigrants are aliens who enter the United States without a permanent living purpose, but instead are based on temporary travel, work, or study plans. Getting a nonimmigrant visa is a prerequisite for a nonimmigrant to legally enter and stay in the United States for a limited period. The type of visas and duration of stay of a nonimmigrant depends on their purpose and activities in the United States. If they have multiple purposes, they can select the most suitable visa to apply for. The scopes of permissible activities of nonimmigrants are defined in Immigration and Nationality Act (INA). See 8 United States.C. § 1101(a)(15). Once aliens enter the United States with nonimmigrant visas, they cannot attend activities breaking the law or unrelated to their principal purpose; otherwise, they may be detained or deported.
 
 

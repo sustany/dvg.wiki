@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Estoppel in pais (also called equitable estoppel) is a defense doctrine that prevents a party from using a right against another party when the right arises out of misleading actions from the person claiming the right. The doctrine arose under common law as a method for preventing someone from taking unfair advantage of another through legal channels. For example, if someone misleads their partner to believe they were legally married, they cannot use the illegitimacy of the marriage later in divorce proceedings as an argument against splitting property in half. 
 
 

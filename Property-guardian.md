@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An individual, appointed by a court, who controls all of the ward's property and assets, unless specifically limited by the court to control only certain property or assets. The property guardian has a duty to protect all property belonging to the ward, collect income, pay bills, enforce contracts, bring and defend suits, and manage all other matters related to the ward’s property or assets. Property guardians are also referred to as the “Guardian of the Estate.” 
 
 

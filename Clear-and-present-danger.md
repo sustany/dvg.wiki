@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The clear and present danger test originated in *Schenck v. the United States*. The test says that the printed or spoken word may not be the subject of previous restraint or subsequent punishment unless its expression creates a clear and present danger of bringing about a substantial evil. It is a standard which is used to ascertain whether a particular speech is within the First Amendment right or not. See: Schenck v. United States (1919)
 
 

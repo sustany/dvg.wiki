@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A lineup is a relatively formalized procedure wherein a suspect, who is generally already in custody, is placed among a group of other persons whose general appearance resembles the suspect. The witness is then asked whether he can identify the perpetrator of the crime. The result is essentially a test of the reliability of the witness’s identification. 
 
 

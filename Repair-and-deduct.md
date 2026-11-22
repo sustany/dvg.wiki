@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 When a landlord fails to make a significant repair in a reasonable amount of time, and the defect is material, the tenant can repair at his or her own cost and then deduct the cost of the repairs from rent. The defect must be material, which renders the resident unlivable, then the tenant repair and deduct. Examples are a broken heater in the winter and severe structural damage. Tenant caused damages do not fall under repair and deduct.
 
 

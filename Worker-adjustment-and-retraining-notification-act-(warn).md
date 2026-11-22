@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Worker Adjustment and Retraining Notification Act (WARN) was a bill passed in 1988 that required certain employers to notify employees and officials when laying off large numbers of employees. WARN first addressed layoffs resulting from plant closures by employers with 100 or more employees. If the employer plans on laying off more than 49 employees resulting from a plant closure, the employer must give the employees 60 days notice and notify government officials and unions. WARN only covers employees working at least 20 hours a week and who have worked at least six months within the last year. 
 
 

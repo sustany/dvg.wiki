@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Debentures refer essentially to unsecured bonds within the United States. Corporations and governments use debentures as long term funding options, usually for major expansions and projects in the case of corporations. Debentures have set interest rates, payback periods, and regular interest payments as most other bonds do. If the issuing corporation were to go bankrupt, holders of debentures rank higher in bankruptcy than do regular stockholders in getting paid.
 
 

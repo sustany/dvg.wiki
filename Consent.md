@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Consent means that a person voluntarily and willfully agrees in response to another person's proposition. The person who consents must possess sufficient mental capacity. Consent also requires the absence of coercion, fraud or error. Consent is an essential constituent of a contract and a defense to a tort. However, consent is generally not a defense to criminal charges, with the possible exceptions of rape and sexual assault.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Judicial review is the idea, fundamental to the US system of government, that the actions of the executive and legislative branches of government are subject to review and possible invalidation by the judiciary. Judicial review allows the Supreme Court to take an active role in ensuring that the other branches of government abide by the constitution. 
 
 

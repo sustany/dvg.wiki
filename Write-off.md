@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A write-off means removing an asset from the books, especially as a loss or expense, while to “deduct” an item means to subtract it from gross income or adjusted gross income when calculating taxable income.
 
 

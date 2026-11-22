@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Mandatory authority, unlike persuasive authority, describes legal authority that is binding and must be followed. All mandatory authority are primary sources of law. However, not all primary sources of law are mandatory authority because the jurisdiction affects whether a legal authority is mandatory or persuasive. A secondary source of law can never be mandatory authority.
 
 

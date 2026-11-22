@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A green card, officially known as a Permanent Resident Card, is the common term used to describe a permanent resident card. The green card allows its holders to live and work permanently in the United States.
 
 

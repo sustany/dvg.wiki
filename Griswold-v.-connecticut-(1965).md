@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Griswold v. Connecticut (1965) was a Supreme Court case that famously inferred that a right to privacy existed within the Constitution, which does not explicitly exist in the document. The case was over a Connecticut law that banned the use of any contraception for married couples which received multiple legal challenges prior to this case. The Supreme Court in a 7-2 decision overruled the law as an invasion of the right to privacy, specifically marital right to privacy. The case played a major role in later Supreme Court cases to expand the right of privacy such as to other uses of contraception, abortion, and LGBTQ rights. 
 
 

@@ -1,3 +1,13 @@
+Personal Information (under CCPA) is “information that identifies, relates to, describes, is capable of being associated with, or could reasonably be linked, directly or indirectly, with a particular consumer or household.” The definition is similar to the GDPR’s expansive view of personal data
+
+---
+
+*Definition above: original text of this project, last edited March 4, 2022 (commit b8c0007).*
+
+### Imported reference text
+
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 right of privacy: access to personal information
 ------------------------------------------------
 

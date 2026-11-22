@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Dividends are the payment of a corporation's profits to its shareholders. Payment of dividends are not mandatory; rather, the board of directors may use its discretion to decide whether to invest the company's profits back into the company pay them out in dividends.
 
 

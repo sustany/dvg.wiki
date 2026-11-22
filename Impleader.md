@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Impleader refers to a procedural mechanism in civil litigation whereby a defendant, or a third-party defendant, can bring in another party, known as a third-party defendant, to the case. The purpose of the impleader is to shift some or all of the defendant's liability to the third-party defendant, and to avoid the need for multiple lawsuits over the same issue.
 
 

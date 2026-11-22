@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Vega v. Tekoh (2022)* is the Supreme Court case that ruled a Miranda Rights violation does not provide a basis for relief under 42 U.S. Code § 1983.
 
 

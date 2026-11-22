@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 “Careless” can be construed as negligence or failure to act with necessary prudence. Not showing or taking enough care and attention may lead to carelessness. The word careless is used to determine a standard of conduct under various branches of law. Meaning of careless per se remains same universally; however, one may find differences in statutory interpretation of the word across jurisdictions. Some of them being:
 
 

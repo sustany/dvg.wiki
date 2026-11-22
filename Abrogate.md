@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 To abrogate is to formally annul or repeal a law through an act of legislation, constitutional authority, or custom. For example, the Supreme Court of Michigan explained in Ferency v. Secretary of State that “an existing constitutional provision is altered or abrogated if proposed amendment would add to, delete from or change existing wording of provision, or would render it fully inoperative.” 
 
 

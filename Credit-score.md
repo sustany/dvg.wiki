@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A credit score is a number between 300 and 850 that serves as a numerical representation of a person’s creditworthiness. The higher the score, the better an individual’s chances of securing a loan since a higher score suggests a greater likelihood that an individual will repay a loan on time.
 
 

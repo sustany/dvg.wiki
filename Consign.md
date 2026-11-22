@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 To consign means that the consignor delivers goods to the consignee for sale. The consignee takes care of the goods and sells them through consignment. Until the goods are sold, the consignor does not lose ownership of the goods. After the sale, the consignee pays the consignor a certain amount of sale proceeds. The consignor is generally responsible for the freight charges for the shipment of the goods.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Sherman Antitrust Act of 1890 is a federal statute which prohibits activities that restrict interstate commerce and competition in the marketplace. It outlaws any contract, conspiracy, or combination of business interests in restraint of foreign or interstate trade.
 
 

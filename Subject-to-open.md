@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Also called *subject to partial divestment*.  An estate is given to a certain class of individuals (eg. a person's  children), one or more of whom must be already ascertained as part of the class and who has satisfied any conditions precedent to vesting. However, in order to meet the requirements for this estate, other individuals could later be added.  In other words, the class is open.

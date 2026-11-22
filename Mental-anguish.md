@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In reference to law, mental anguish means a relatively high degree of mental pain and suffering one party inflicts upon another. In tort law, this term is often used interchangeably with emotional distress in personal injury cases, where the party who claims to have suffered emotional distress can bring a cause of action against the other party to recover damages. Infliction of emotional distress very often is accompanied by physical trauma and injury.
 
 

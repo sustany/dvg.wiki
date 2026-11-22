@@ -1,3 +1,13 @@
+An individual or corporation named by an individual, who sets aside property to be used for the benefit of another person, to manage the property as provided by the terms of the document that created the arrangement.
+
+---
+
+*Definition above: original text of this project, last edited March 11, 2021 (commit a531b2c).*
+
+### Imported reference text
+
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A trustee is a third party who is authorized by a settlor to execute and manage trust assets. A trustee holds the title of the trust asset.  A trustee is a requirement of an express trust along with trust property, trust intent, and definite beneficiaries.
 
 
@@ -8,5 +18,3 @@ The trustee and the beneficiary usually cannot be the same person unless the tru
 
 
 If the trustee dies, resigns, refuses to act, or is removed, the trust still exists and the court will appoint a new trustee. The new trustee is called the successor trustee. 
-
-

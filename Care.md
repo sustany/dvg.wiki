@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Care means watchful attention, prudence, diligence. Care is the opposite of negligence or carelessness and the amount of care to be exercised in a particular situation is determined by standard of conduct which may be expected from a person in that situation. 
 
 

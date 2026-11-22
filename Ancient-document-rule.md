@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The ancient document rule is one of the methods available to authenticate evidence for trial under the Federal Rules of Evidence. 
 
 

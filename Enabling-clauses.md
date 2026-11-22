@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Enabling clauses are clauses or provisions in a statute or constitution that gives government officials the authority to put the law into effect and to enforce it. Enabling clauses also can be used as clauses in contracts that give a business entity or individual the authority to carry out part of the contract. 
 
 

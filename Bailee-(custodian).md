@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Bailee is a person who receives possession of a property or goods, usually pursuant to a contract of bailment. A bailee is responsible for the safe return of the property or goods to the owner (bailor) when the contract is fulfilled. Unlike a contract of sale, the bailee has to return the goods or property to the bailor, under a contract of bailment. A bailee is also referred to as a custodian.
 
 

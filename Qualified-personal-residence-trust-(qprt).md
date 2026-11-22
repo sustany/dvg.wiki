@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Qualified personal residence trust (QPRT) refers to a type of trust used to minimize estate and gift taxes by moving personal residences into a trust. In a QPRT, the grantor irrevocably transfers a residence to the trust for a set amount of time while still living in the residence, and after the time ends, the property goes to the beneficiaries. If all of the QPRT requirements are met, the value of the property for tax purposes will be calculated based on the time the property was transferred to the trust, not when transferred to the beneficiaries, and the value of the property will be reduced by the grantor’s right to live at the property for the length of the trust. 
 
 

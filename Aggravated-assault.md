@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Aggravated assault is an assault that causes serious bodily injury. For example, New York has found evidence supporting a charge of attempted aggravated assault where the defendant discharged a firearm in an attempted robbery. Unlike simple assault, which requires that a defendant attempt or cause bodily harm, aggravated assault is a more serious offense that requires a defendant attempting to cause (or causes) *serious* bodily harm to another. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A hyperlink, sometimes called a link, is any component of a webpage that connects two different webpages or two different locations of the same website. Hyperlinks are sometimes a different color than the rest of the text (e.g. they are blue here), or underlined to indicate that they will take the user somewhere else. Clicking on a link will either take the user to a different webpage or a different location on the same website. 
 
 

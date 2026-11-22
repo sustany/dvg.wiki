@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Family and Medical Leave Act of 1993 is a federal statute that requires employers with 50 or more employees to allow those employees to take up to 12 weeks of unpaid leave in the event the employee has a newborn child or the employee / employee’s close relative suffers a debilitating injury. The Family and Medical Leave Act is codified in the Code of Federal Regulations at 29 CFR 825.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The means test, which is the Chapter 7 means test, is a formula that uses in bankruptcy law to decide if the debtor is eligible for Chapter 7 bankruptcy. If the debtor fails the means test, the debtor can only apply for Chapter 13 bankruptcy. The purpose of the means test is to see that if the debtor is abusing the bankruptcy system by filing Chapter 7 bankruptcy cases even though they could afford to pay at least some of their debts. Therefore, the means test is mainly testing the ability of the debtor to pay the creditor(s).
 
 

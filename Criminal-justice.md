@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Criminal justice is an umbrella term that refers to the laws, procedures, institutions, and policies at play before, during, and after the commission of a crime. As a modern concept, criminal justice expresses two central ideas: 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An abnormally dangerous activity is related to tort law. The Restatement of Torts defines it as an activity that (1) is not of common usage, and (2) creates a foreseeable and highly significant risk of physical harm even when reasonable care is exercised by all actors. A person who is found by a court to have carried on an abnormally dangerous activity will be subject to strict liability for physical harm resulting from that activity. 
 
 

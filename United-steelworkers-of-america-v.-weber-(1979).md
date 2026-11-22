@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 United Steelworkers of American v. Weber (1979) is a U.S. Supreme Court case where the Court ruled that Title VII of the Civil Rights Act of 1964, which prohibits racial discrimination in the workplace, does not prohibit voluntary affirmative action programs which seek to hire minorities who were historically underrepresented. Find the full opinion here. 
 
 

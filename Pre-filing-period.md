@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The pre-filing period is the stage in the initial public offering (IPO) process prior to when the issuer files their registration statement. Also referred to as the quiet period. Section 5 of the Securities Act and Securities and Exchange Commission (SEC) regulations govern an issuer’s communications and activities in the pre-filing period, referred to as gun jumping. 
 
 

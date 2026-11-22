@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A parent is the mother or father of another person. This relationship can be established naturally, through childbirth. Parenthood can also be established through legal methods. One such method is through adoption, in which a person who is not the biological parent of the child gains permanent legal rights over that child. A person can also become a temporary parent for a child, through foster care. Foster parents only hold physical custody of their foster children, however, while the state retains legal custody. Foster parents can sometimes gain full legal custody through adoption, though this is not always possible. 
 
 

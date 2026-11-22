@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Sexual slavery refers to the systematic enslavement of an ethnic group for sexual purposes. When perpetrated as part of a systematic attack against a civilian population, sexual slavery is a crime against humanity triable at the International Criminal Court. If perpetrated in associated with an armed conflict, it is also punishable as a war crime.

@@ -1,3 +1,13 @@
+Access / Access management
+
+---
+
+*Definition above: original text of this project, last edited March 26, 2021 (commit 853fecf).*
+
+### Imported reference text
+
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Access is the right to use, communicate, or approach something or someone. Some common usages of the term “access” in a legal sense include:  
 
 
@@ -5,5 +15,3 @@ Access is the right to use, communicate, or approach something or someone. Some 
 * In the context of family law, the term “access” is used to describe visitation between the child and the non-custodial parent.
 	+ Depending on the particulars of the visitation arrangement, the custodial parent may have limited and/or supervised access.
 * In the context of real estate, the term “access” is the right and ability to go to and return from one’s own property.
-
-

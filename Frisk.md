@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Frisk means the quick pat-down search of a suspect's clothing to detect whether they are concealing a weapon or other dangerous contraband. The purpose is to ensure the safety of the police and others in the vicinity of the scene, not to collect evidence for trial. 
 
 

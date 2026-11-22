@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A complex trust is one that does not fulfill the IRS conditions of a simple trust. The expression "complex" refers to the trustee's discretion rather than the trust's provisions being more complex. A complex trust must engage in at least one of the following three activities each year to be regarded as such:
 
 

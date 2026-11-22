@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In 1986, Congress enacted chapter 12 of the Bankruptcy Code to allow farmer debtors with regular annual income to achieve debt relief. Accordingly, chapter 12 bankruptcy provides relief to debtors who qualify as family farmers and family fishermen with regular income; see *In re Kerwin* and 11 U.S. Code § 109. Because chapter 12 targets only a narrow class of debtors, debtors rarely utilize its relief. Nevertheless, it provides family farmers and family fishermen “a chance to reorganize their debts and keep their farms while preserving the fair treatment of creditors” see *In re Pertuset*.
 
 

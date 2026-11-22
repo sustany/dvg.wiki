@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Criminal forfeiture is an in personam proceeding brought by the criminal prosecution against an offender, resulting in the forfeiture of the offender’s property, assets, and proceeds directly or indirectly obtained from the criminal activity. Unlike civil forfeiture, criminal forfeiture requires a conviction. Therefore, criminal forfeiture can only take place after the offender’s criminal prosecution ends in conviction. Criminal forfeiture is limited to the property, assets, and proceeds related to the counts under which the offender gets convicted. The prosecution must establish by a preponderance of the evidence the connection between the crime of conviction and the property, assets, or illegal earnings that the government will seize. 
 
 

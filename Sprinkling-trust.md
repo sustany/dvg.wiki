@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 As sprinkling trust is a trust where the trustee is allowed to disperse funds according to the needs of the beneficiaries. Unlike many trusts where the trustee must follow strict instructions from the creator of the trust, sprinkling trusts allow almost unlimited flexibility for the trustee to give funds to the beneficiaries as needed, sometimes only to one beneficiary. Often, sprinkling trusts appear in the form of family pot trusts created for children, allowing the trustee to give the children differentiated amounts of money for things like college and medical bills. Sprinkling trusts have great advantages for flexibly allocating trust assets, but they come with the disadvantage of possibly allowing a trustee to manage the trust against the interests of the trust creator. 
 
 

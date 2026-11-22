@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 International conventions are  treaties or agreements between countries. The term international convention is often used interchangeably with terms like "international treaty," "international agreement," "compact," or "contract between states." 
 
 

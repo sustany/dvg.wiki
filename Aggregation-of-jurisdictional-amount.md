@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A party with multiple claims may wish to aggregate them to meet the jurisdictional amount (also known as amount in controversy) requirement for their desired court. The current amount in controversy requirement is $75,000. While this practice is generally not permitted, a few exceptions apply:
 
 

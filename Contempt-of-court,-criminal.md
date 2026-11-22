@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Criminal contempt of court refers to disobedience of an order of the court which carries criminal penalties. Common examples of conduct which may result in criminal contempt of court charges include insulting the judge or creating a disturbance at trial. Penalties for criminal contempt include fines and potential jail time. 
 
 

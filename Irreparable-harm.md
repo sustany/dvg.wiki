@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Irreparable harm is a legal term that refers to harm or injury that cannot be adequately compensated or remedied by any monetary award or damages that may be awarded later. Irreparable harm is a necessary requirement for a court to grant a preliminary injunction or temporary restraining order.
 
 

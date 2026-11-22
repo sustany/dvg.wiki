@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Tax lien notice, often used in the context of federal tax, refers to a document released by Internal Revenue Service (IRS) in public records to notify a taxpayer that they risk losing their assets and alert creditors that the IRS has a claim against the taxpayer’s assets. Since the filing of a tax lien notice is in public record, credit reporting agencies may obtain the filing and show it on the taxpayer’s credit report, thus harming the taxpayer’s credit score. The IRS will withdraw a tax lien notice if the notice was not filed according to IRS procedures or the taxpayer has entered into an installment agreement to satisfy the liability.
 
 

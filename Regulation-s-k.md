@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Regulation S-K is a Securities and Exchange Commission (SEC) regulation that outlines how registrants should disclose material qualitative descriptors of their business on registration statements, periodic reports, and any other filings. The text of Regulation S-K can be found in 17 CFR Part 229. Compare with Regulation S-X, which outlines how issuers should disclose quantitative descriptors, such as financial statements, in filings. 
 
 

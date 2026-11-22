@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Comparable rectitude was a doctrine in divorce law where courts would evaluate the comparative fault of each spouse. Under the harsher doctrine of recrimination, a spouse who was accused of conduct constituting grounds for divorce could, as a defense, accuse the other spouse of similar misconduct. If both spouses were at fault, the court would not allow a divorce. Comparable rectitude ameliorated the harshness of recrimination by allowing the court to analyze and compare the extent of each spouse’s misconduct. If one spouse was less at fault for the dissolution of the marriage, then the court could grant a divorce. The introduction of no-fault divorces in all states has made the use of comparable rectitude obsolete. 
 
 

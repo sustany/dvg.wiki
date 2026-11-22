@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A public express trust is a charitable trust that has a purpose that benefits the community in general, or has a specific beneficial purpose (such as education or health). These are favored by the law and get certain advantages, for example, the remainder interest in a public express trust is not subject to the rule against perpetuities.

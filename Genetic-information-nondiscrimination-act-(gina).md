@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Genetic Information Nondiscrimination Act of 2008 (“GINA”) protects individuals from genetic discrimination in matter of employment and health insurance. As genetic science began to advance rapidly in the 1990s, many began to worry that participating in genetic research or undergoing genetic testing would affect their employment and health insurance. In 2008, Congress passed GINA to address these concerns.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Assigned risk is a method of providing certain types of insurance to those who otherwise would be denied coverage because they would be considered too high-risk. Individuals who have failed to gain coverage through the private market–also called voluntary market–can apply to receive insurance through their state’s assigned risk “pool.” The state will assign the person to an insurance company within the pool, who must accept and insure that person. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Domestic relations is a reference to the field of family law, which governs relations within a family or household. In the past, these relations were limited to those between spouses, parents and children, and legal guardians and wards. Family courts, sometimes called domestic courts, are courts of limited jurisdiction that address issues involving family law. These courts cover a breadth of domestic relations matters including alimony, divorce, domestic abuse, child custody, child support.
 
 

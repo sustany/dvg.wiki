@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Model Rules of Professional Conduct (MRPC) are a set of legal ethics rules created by the American Bar Association (ABA) in 1983 in place of the 1969 Code of Professional Responsibility.  The MRPC is comprised of the following sections: Client-Lawyer Relationship, Counselor, Advocate, Transactions with Persons Other than Clients, Law Firms and Associations, Public Service, Information About Legal Services, and Maintaining the Integrity of the Profession.  The MRPC provides both mandates and guidance in discretionary situations on topics including conflicts of interest, attorney duties of competence, diligence, confidentiality and loyalty, conduct owed to the courts, attorney fees and solicitation, and more.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Tender is to unconditionally offer money or performance to meet an obligation. The term most commonly arises in the context of the contractual sale of goods. For example, California Code of Civil Procedure § 2074 provides that “an offer in writing to pay a particular sum of money or to deliver a written instrument or specific personal property, is, if not accepted, equivalent to the actual production and tender of the money, instrument, or property.” The California Appellate Court in State v. Agostini interpreted this statute to mean that a written tender of money can constitute the acceptance and exercise of an option contract. As another example, under the perfect tender rule, a buyer of goods may reject the seller’s tender of goods if the goods are in some way defective. 
 
 

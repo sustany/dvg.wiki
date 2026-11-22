@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A marital tort refers to a tort committed by one spouse against the other. It is a civil action as between spouses, or against a third party for their interference in the marital relationship.  As with most torts, these actions may be based on a party's intentional or negligent behavior. In most jurisdictions marital privileges and immunities are suspended for the purpose of the proceedings.
 
 

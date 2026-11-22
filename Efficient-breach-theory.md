@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Efficient breach theory is the idea that parties should feel free to breach a contract and pay damages because doing so is more economically efficient than performing under the contract. 
 
 

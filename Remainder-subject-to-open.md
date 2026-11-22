@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In property law, a remainder subject to open is a remainder left: (1) in the interest of a class of persons; one or more of whom are alive; and (2) subject to diminution by another person joining the class of persons. One common example of a remainder subject to open is a will leaving an estate to an heir and their heir's children. In such a case, the heir's children who are alive at the time of conveyance have an interest subject to open and will share that interest with any other of the heir's children who are born after the conveyance. (A conveys to B for life, then to B's children. B has one child, C, alive at the time of conveyance. C has an interested subject to open, which will be shared with C's siblings). 
 
 

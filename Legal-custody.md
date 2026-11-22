@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Legal custody involves having a legal responsibility for a child and making major decisions regarding the child, including the child's health, education, and religious upbringing: sole legal custody vests this right with one parent, while joint legal custody vests this right with both parents. Compare: physical custody
 
 

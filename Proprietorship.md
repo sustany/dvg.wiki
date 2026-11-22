@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A proprietorship is a form of business organization in which one person owns all the assets and assumes all the debts of the business. It is also referred to as sole proprietorship, or individual proprietorship. The owner of the proprietorship is called the sole proprietor or proprietor.
 
 

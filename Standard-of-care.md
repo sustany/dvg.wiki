@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Standard of care is an essential concept in determining whether a person was negligent and potentially liable for a tort. If a person breaches the standard that applies to them and their actions cause harm to another person, they will be liable for negligence. 
 
 

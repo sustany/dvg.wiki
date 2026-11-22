@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Books refer to the financial records of a company and include files, invoices, accounting records, sales records, profit calculations etc. These financial records keep a list of accounts including incomes and expenses of the company up to date. Financial books and records are necessary for the corporation in view of preparation of annual statements to the appropriate authorities. 
 
 

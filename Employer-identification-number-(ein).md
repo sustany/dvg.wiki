@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An Employer Identification Number (EIN) is a unique nine-digit number assigned to U.S. business entities. The EIN is also known as Federal Employer Identification Number (FEIN) or Federal Tax Identification Number (FTIN). An EIN is unique to the business entity to which it was assigned, and it never expires. The same number set is never reissued to another business entity, even if it goes bankrupt and gets winded up.
 
 

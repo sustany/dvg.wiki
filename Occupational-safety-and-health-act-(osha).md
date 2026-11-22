@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A federal act passed in 1970 to ensure a minimum level of safety in working conditions. The act is codified in 29 U.S.C. §§ 651–678. The Act may also be referred to as the Williams-Steiger Occupational Safety and Health Act of 1970. In § 655, Congress delegated to Secretary of Labor the power to promulgate standards to administer the act. The Secretary has in turn created the Occupational Safety and Health Administration, also referred to as OSHA, the Occupational Safety and Health Review Commission (OSHRC), and the Mine Safety and Health Administration (MSHA) to assist in administering the Act. 
 
 

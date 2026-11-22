@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Emblements are the annual crops (e.g. corn, wheat, rye, potatoes, garden vegetables) produced by labor as opposed to crops that occur naturally. Crops that are not considered emblements include trees, grass, and naturally growing fruit. Emblements are considered personal property and the tenant who cultivated the land is entitled to the harvest. 
 
 

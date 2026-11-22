@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A contingent remainder is a subtype of a remainder, or a future interest in the grantee. Contingent remainders can come in two forms: a remainder is created in an unknown person or a remainder that has a condition precedent to possession. It is a future estate with some uncertainty - either in the identity of the possessor ("then to my children" leaves uncertainty as to how many children there will be) or if the person will actually take the estate ("to my son, unless he moves away"). 
 
 

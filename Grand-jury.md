@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A grand jury is a group of people selected to sit on a jury that decide whether the prosecutor’s evidence provides probable cause to issue an indictment. An indictment formally charges a person with committing a crime and begins the criminal prosecution process.
 
 

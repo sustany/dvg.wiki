@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Domestic partner adoption occurs when one partner in a domestic partnership adopts a child born to the other partner. Domestic partnerships are recognized relationships between two people who do not wish to be married or cannot be married, such as same-sex couples prior to the Supreme Court’s 2015 decision in *Obergefell v. Hodges*. Depending on the state, domestic partners will receive partial or full state spousal rights. Domestic partnerships are currently only recognized in California, the District of Columbia, Hawaii, Maine, Nevada, and Oregon.
 
 

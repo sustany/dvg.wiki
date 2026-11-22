@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A confession is defined as a voluntary admission, declaration or acknowledgement (made orally or in writing) by one who has committed a felony or a misdemeanor stating that they committed the crime/offense or participated in its commission.
 
 

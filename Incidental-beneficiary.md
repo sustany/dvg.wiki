@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An incidental beneficiary is a term used in contract law to refer to a third party who benefits from a contract between two other parties, but is not intended to benefit. In other words, the contract between the two parties is not made for the purpose of benefiting the third party. Therefore, the third party does not have any legal rights under the contract and cannot sue to enforce its terms.
 
 

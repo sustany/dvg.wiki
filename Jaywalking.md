@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Jaywalking is when someone illegally crosses a street. Generally, pedestrians must use designated crosswalks and walk signals that indicate when they may or may not cross. Pedestrians who cross the street without using the crosswalk or who do not accurately follow the signals may be cited for jaywalking.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Confidential communication involves statements (oral, written, or nonverbal) made in confidence between two people who have trust in each other and believe that the communication will be kept in confidence. Examples of this kind of communication include conversations between a married couple, a doctor and patient, and an attorney and their client. These conversations are recognized to be private by the law and are protected from disclosure, unless one of the parties waives this protection. 
 
 

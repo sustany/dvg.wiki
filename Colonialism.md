@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The word colony comes from the Latin word *colonus*, which means farmer - indicating the transfer of people to land. Colonialism is the act of power and domination of one nation, by acquiring or maintaining full or partial political control over another sovereign nation. The country or nation which comes under the control of another foreign nation, is known as a colony of that dominating country. While the two are related; colonialism should not be confused with imperialism - which is involves the outward use of military and economic power, and always aims for more expansion and collective domination. 
 
 

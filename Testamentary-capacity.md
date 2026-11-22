@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Testamentary capacity refers to the ability of a person to make a valid will. Most states have both an age requirement (usually 18 years old) and a mental capacity requirement. To have mental capacity, the testator must have the ability to know: (1) the nature/extent of property; (2) the natural objects of her property; (3) the disposition that her will is making; and (4) the ability to connect all of these elements together to form a coherent plan.

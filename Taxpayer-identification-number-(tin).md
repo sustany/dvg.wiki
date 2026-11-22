@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A taxpayer identification number (TIN) is a unique nine-digit number assigned to a person or entity. The Internal Revenue Service (IRS) uses TINs for tax purposes to identify and track taxpayers. Among others, TINs are mandatory to file tax returns or claim treaty benefits.
 
 

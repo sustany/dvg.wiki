@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Infraction has multiple legal meanings. Generally it refers to violations or infringements; or breach of statutes, contracts, or obligations. However, the act itself is very minor and hence the resulting penalty is also very minor.
 
 

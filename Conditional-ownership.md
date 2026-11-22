@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Conditional ownership is an interest in property that is subject to some form of condition being fulfilled before the interested party can gain absolute ownership. These conditions can be something required of the person receiving the property interest or can be something unrelated like a year. An individual can sell or gift property with conditions for a variety of reasons, and states differ on how property law should address conditional ownership. Examples of conditional ownership:
 
 

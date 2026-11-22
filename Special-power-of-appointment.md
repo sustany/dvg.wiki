@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A special power of appointment gives the donee power to give the decedent’s assets to a select group of individuals. The objects of the power in a special power of appointment cannot be the donee herself, her estate, her creditors or creditors of her estate. For example, if the donee had the power to select only amongst the decedent’s children, that is a special power of appointment.

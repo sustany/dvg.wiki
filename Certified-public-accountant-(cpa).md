@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A certified public accountant (CPA) is an accounting professional who has met all the requirements to earn a CPA license from the State’s Board of Accountancy (SBA). The main difference between an accountant and CPAs is that CPAs may perform other services, such as auditing, tax consulting services, and financial planning, among others.
 
 

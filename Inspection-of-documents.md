@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In reference to law, inspection of documents is a party’s legal right to examine the opposing party’s documents relevant to the lawsuit during pre-trial discovery (disclosures). Federal Rules of Civil Procedure 34 sets forth the general scope of documents that a party can request to inspect and the procedure for making that request.
 
 

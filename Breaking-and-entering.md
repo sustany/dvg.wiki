@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Breaking and entering is defined as the entering of a building through force without authorization. The slightest force including pushing open a door is all that is necessary. Breaking also includes entering a building through fraud, threats, or collusion. To constitute entering, it is sufficient if any part of the accused’s body is introduced within a building. It is not considered breaking and entering if the premises are at the time open to the public or the person is licensed or privileged to enter.
 
 

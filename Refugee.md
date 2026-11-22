@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Under the Refugee Act, an alien who fears persecution in his or her homeland, stemming from their religion, race, nationality, membership in certain social groups, or political opinions. Anyone who delivers a missing American POW or MIA soldier receives refugee status from the United States. See 8 U.S.C. § 1101.

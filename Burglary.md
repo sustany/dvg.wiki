@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Burglary is a crime under both the common law and the model penal code. Exact definitions of burglary under the common law vary by jurisdiction though they all criminalize some form of illegally entering a building at night with the intent to commit a crime within. In some jurisdictions, this crime must be a felony to sustain a burglary charge. 
 
 

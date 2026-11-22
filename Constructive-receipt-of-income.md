@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Constructive receipt of income is a tax term which determines when a cash-basis taxpayer has received income. Constructive receipt of income occurs when a party obtains income that is not yet physically received but has been credited to the taxpayer's account and over which they have immediate control. The taxpayer is liable to pay taxes on all income constructively received.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Beneficial owner is a person or entity who ultimately owns or controls an interest in a legal entity, such as a security, property, or interest in a trust. 
 
 

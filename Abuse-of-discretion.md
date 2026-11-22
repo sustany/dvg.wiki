@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Abuse of discretion is a standard of review used by appellate courts to review decisions of lower courts. The appellate court will typically find that the decision was an abuse of discretion if the discretionary decision was made in plain error. 
 
 

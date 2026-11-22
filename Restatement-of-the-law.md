@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Restatements of the Law, aka Restatements, are a series of treatises that articulate the principles or rules for a specific area of law. They are secondary sources of law written and published by the American Law Institute (ALI) to clarify the law. Restatements currently exist for twenty areas of law such as Contracts, Law Governing Lawyers, and Torts.
 
 

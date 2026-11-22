@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Plain error is error that is plainly evident from the record and affects a litigant's substantial right(s). Although an appellate court generally only reviews errors brought to its attention by the litigants, it has the discretion to correct plain errors that were not addressed, or forfeited, when not doing so would affect the integrity and reputation of the courts. However, this power is permissive and not mandatory. Plain errors are often the issue in Criminal procedure. Under the Federal Rules of Criminal Procedure Rule 52, "a plain error that affects substantial rights may be considered even though it was not brought to the court's attention." The purpose of the plain error rule is not only to protect the defendant from serious injustices, but to also protect the reputation of the courts and ensure that their decisions follow a fair procedure. 
 
 

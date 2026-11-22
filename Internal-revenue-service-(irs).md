@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Internal Revenue Service (IRS) is the tax administrator and collector of the United States of America. It’s a bureau of the Department of the Treasury. 
 
 

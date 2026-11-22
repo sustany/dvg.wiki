@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A foreign corporation is a corporation which is incorporated or registered under the laws of one state or foreign country and does business in another. In comparison, a domestic corporation is a corporation which is incorporated in the state it is doing business in. The nature of the corporation (foreign or domestic) will impact several aspects of the corporation’s organization, such as the requirement to be registered as a foreign corporation in the place of business: a foreign corporation must file a notice of doing business in any state in which it does substantial business. The ‘’foreign” qualification to a corporation might also make it subject to tax requirements, such as the requirement to pay state taxes.
 
 

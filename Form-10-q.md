@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Form 10-Q is a Securities and Exchange Commission (SEC) periodic report that public companies file to disclose the results of their business operation for their past fiscal quarter.
 
 

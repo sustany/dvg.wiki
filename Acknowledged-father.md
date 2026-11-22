@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The acknowledged father is the admitted biological father of a child born to an unmarried couple. It refers to the person who has admitted to being the father of the child. The admission may be made by signing a voluntary written acknowledgment of paternity, or by an agreement between them and the child's mother. 
 
 

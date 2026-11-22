@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Test cases refer to legal actions brought with the intention of challenging or receiving clarification on a present law. The strategy usually involves creating a “controversy” to get into a court that otherwise would not lead to a legal action because courts must have an actual dispute to hear a case. Since the goal is to make a court rule on a particular issue, litigants must strategically choose the right case to bring with beneficial facts, location, and timing so that a court makes a ruling based on the issue brought by the litigants rather than on another issue.
 
 

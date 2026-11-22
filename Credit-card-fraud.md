@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Credit card fraud is a form of identity theft that involves an unauthorized taking of another’s credit card information for the purpose of charging purchases to the account or removing funds from it. Federal law, by way of 15 U.S.C. §1643, limits cardholders’ liability to $50 in the event of credit card theft, but most banks will waive this amount if the cardholder signs an affidavit explaining the theft.
 
 

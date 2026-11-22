@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 “Not guilty by reason of insanity” is a plea entered by a defendant in a criminal trial, where the defendant claims that they were so mentally disturbed or incapacitated at the time of the offense that they did not have the required intention to commit the crime, and are therefore not guilty.
 
 

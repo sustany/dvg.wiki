@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Actual notice is a notice that is given directly to a party or is personally received by a party informing them of a case that could affect their interests. In case of an actual notice, the notice is served in person as opposed to constructive notice where although that person did not receive notice in fact, the law will consider them to have received notice.
 
 

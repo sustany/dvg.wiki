@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A report by an investigative consumer report agency that includes personal information on a consumer. Investigative consumer reports may be requested when applying for things such as employment or housing. The contents and limits of such reports are defined by civil statutes. For example:
 
 

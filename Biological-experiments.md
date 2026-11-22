@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Generally, biological experiments are experiments conducted on people without their consent; however, they defined contextually based on what is occurring in the present situation. For instance, in *Perez v. Sharp*, the forced sterilization of criminals was considered a biological experiment. That said, subjecting people to biological experiments without consent, when perpetrated in an armed conflict, is a war crime punishable by the International Criminal Court. A prosecution for biological experiments must show the following elements:
 
 

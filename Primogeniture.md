@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Primogeniture is a system of inheritance in which a person’s property passes to their firstborn legitimate child upon their death. The term comes from the Latin "primo” which means first, and “genitura” which relates to a person’s birth. 
 
 

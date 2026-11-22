@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Attest means to testify or confirm that something is true, genuine, or authentic. Some common usages of the term “attest” in a legal sense include: 
 
 

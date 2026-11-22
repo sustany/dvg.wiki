@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Tort claims act refers to legislation where the governmental entity gives up sovereign immunity protection, allowing it to be sued for the tortious activities of its employees within the scope of their employment.
 
 

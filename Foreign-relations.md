@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Foreign relations law of the United States encompasses both international law, which embodies the rules that determine the rights and obligations of states and international organizations, and that part of the domestic law of the United States that involves matters of significant concern to the foreign relations of the United States.
 
 

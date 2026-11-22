@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The burden of allegation, also known as the burden of pleading, refers to the plaintiff’s obligation to plead sufficient assertions of facts to support a cause of action against a defendant. 
 
 

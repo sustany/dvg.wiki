@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Judicial discretion refers to a judge's power to make a decision based on their individualized evaluation, guided by the principles of law. Judicial discretion gives courts immense power which is exercised when legislature allows for it. For example, Ohio's rules of civil procedure Rule 59 allow courts to grant a new trial based on its "sound discretion." In Criminal Law, certain penal code provisions (such as California's penal code 17(c)) sometimes grant courts the discretion to pick between a choice of punishments for certain crimes. Judicial discretion is granted to the courts out of recognition of each cases individuality, and as such, decisions should be based on the case's particular circumstances rather than a rigid application of law.
 
 

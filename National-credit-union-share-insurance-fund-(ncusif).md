@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The National Credit Union Share Insurance Fund (NCUSIF) was created in 1970 and is administered by the National Credit Union Administration (NCUA). The NCUSIF is used to protect members against losses if a federally insured credit union fails. The protection is provided by insuring the deposits of the credit union members, making the applicable insurance payments, and providing assistance regarding the liquidation or threatened liquidation of an insured credit union. The NCUSIF is fully funded by participating federally insured credit unions. A locator of federally insured credit unions is available at the website of the NCUA.
 
 

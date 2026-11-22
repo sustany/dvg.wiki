@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Law that establishes the rules of the court and the methods used to ensure the rights of individuals in the court system. In particular, laws that provide how the busines of the court is to be conducted. Examples may be pleading requirements, discovery rules, or standards of review.
 
 

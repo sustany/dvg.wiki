@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A principle under contract law that states that if a party to a contract is under a pre-existing duty to perform, then no consideration is given for any modification of the contract and the modification is therefore voidable.

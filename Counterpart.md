@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Counterpart is a copy or duplicate of a legal instrument. Where an instrument, especially a contract, is signed by the parties on different copies, one of the copies is the original while the others are counterparts. If the parties are in different locations, the contract is often signed by several identical counterparts, each signed by a party, and these written papers together constitute the contract.
 
 

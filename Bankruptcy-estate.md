@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A bankruptcy estate is the property of the debtor who filed bankruptcy. The estate includes all property in which the debtor has an interest, even if it is owned or held by another person - like obvious and tangible assets, or intangible things: stock options, the right to inheritances received within 6 months after the bankruptcy is filed, tax refunds for prepetition years, and intellectual property like copyrights, patents and trademarks. The exception would be certain pensions, educational trusts and the assets that the debtor will need to maintain a job and household.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A party enters an appearance when they show up to court in response to a service of process. Appearance isn’t only a reference to physical presence in court when required, but also to procedural compliance (e.g., filing an answer, participating in discovery). Typically, making an appearance means that you consent to the court’s exercise of personal jurisdiction over you, and you therefore waive your right to challenge it later. This type of appearance is known as a general appearance. 
 
 

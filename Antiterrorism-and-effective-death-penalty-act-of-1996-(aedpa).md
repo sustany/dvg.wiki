@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Antiterrorism and Effective Death Penalty Act of 1996 (AEDPA) was passed by the 107th Congress “to deter terrorism, provide justice for victims, provide for an effective death penalty, and for other purposes.” To accomplish this goal, some of the AEDPA provisions include increasing penalties for crimes involving explosives or terrorism, providing restitution for victims of terrorism, and setting new legal procedures for capital cases.
 
 

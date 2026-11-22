@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Compromise is an agreement between opposing parties to settle a dispute or reach a settlement rather than continue the dispute or go to trial. 
 
 

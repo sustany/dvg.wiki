@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Homeowners’ Associations (HOAs) are the governing body of many common interest communities (CIC), such as subdivisions, who manage the common areas and interests of the community. When a person buys property in a CIC, there is a legal servitude on the property that binds the owner of the property to follow the covenants, conditions, and restrictions (CC&Rs) that govern all the property in the community. Each homeowner must follow these guidelines and pay the fees of the HOA. The HOA ensures that the common areas, such as a community playground, remain in good condition and ensures that homeowners follow the CC&Rs such as requiring grass to be mowed weekly. 
 
 

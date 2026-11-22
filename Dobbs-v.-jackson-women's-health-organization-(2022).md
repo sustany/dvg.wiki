@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Dobbs v. Jackson Women’s Health Organization* is the 2022 Supreme Court case that reversed *Roe v. Wade* and *Planned Parenthood of Southeastern Pennsylvania v. Casey*, the decisions that originally asserted the fundamental right to an abortion prior to the viability of the fetus. *Dobbs v. Jackson* states that the Constitution does not confer a right to abortion; and, the authority to regulate abortion is “returned to the people and their elected representatives.”
 
 

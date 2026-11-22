@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Greenhouse gases refer to a set of naturally occurring or human generated gases that transform the atmosphere. Accumulating greenhouse gases in the atmosphere cause global warming by allowing more solar energy to reach the Earth’s surface and absorbing solar radiation. Humans generate most of the increased greenhouse gasses through actions such as burning fossil fuels and manufacturing chemicals. The most problematic gases include carbon dioxide, methane, nitrous oxide, and manufactured fluorinated gases. 
 
 

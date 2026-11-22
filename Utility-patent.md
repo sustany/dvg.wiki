@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A utility patent protects the way an article is used and works per 35 U.S.C. § 101. To obtain a utility patent, an inventor must file an application with the United States Patent and Trademark Office (USPTO) setting forth certain property claims to be examined. Utility patent applications can have multiple claims. 
 
 

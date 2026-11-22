@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Physical presence in the same general area for no apparent reason.  Criminal statutes against loitering are often used to address gang-related activity and maintain a sense of safety on previously dangerous streets.

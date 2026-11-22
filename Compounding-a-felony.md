@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Compounding a felony is the offense committed by a victim of a crime, by agreeing not to prosecute the felon or suppress the evidence against them, in exchange for money or some other form of compensation. This is a crime punishable by imprisonment or fine. Compounding a felony has been defined by most states in their state statutes. 
 
 

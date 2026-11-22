@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A real estate agent is a person who has obtained a professional license to act as a salesperson in the business of selling, buying, and renting real estate such as houses, buildings, and offices. A real estate agent may represent the seller, the buyer, or both parties in real estate transactions.
 
 

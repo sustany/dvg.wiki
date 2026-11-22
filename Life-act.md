@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Legal Immigration Family Equity (LIFE) Act was introduced as part of the Congressional bill H.R. 5548 under Title XI: Encouraging Immigrant Family Reunification. It was passed by the 106th Congress and signed into law by President Bill Clinton on December 21, 2000. The LIFE Act amended multiple sections of the Immigration and Nationality Act (INA).
 
 

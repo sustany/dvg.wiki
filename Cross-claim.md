@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A cross-claim is a claim brought by a plaintiff against a co-plaintiff, or by a defendant against a co-defendant. Cross-claims are governed by Rule 13 of the Federal Rules of Civil Procedure (FRCP). 
 
 

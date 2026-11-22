@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A public utility is an entity that provides goods or services to the general public. Public utilities may include common carriers as well as corporations that provide electric, gas, water, heat, and television cable systems. In some contexts, the term “public utility” may be defined to include only private entities that provide such goods or services. For example, when defining the regulatory purview of the Federal Energy Regulatory Commission (FERC), Congress “exclude[d] governmental entities such as cities, counties, local irrigation districts, and state and federal agencies.” Instead, FERC has primary authority over “principally privately owned businesses, commonly referred to as ‘investor-owned utilities’ or ‘regulated utilities.’”
 
 

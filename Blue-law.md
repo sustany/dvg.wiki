@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Blue law is a colloquial term for state statute or ordinance that forbids or regulates entertainment and commercial activities (ex. sale of liquor) on Sundays or religious holidays. Blue laws can also be referred to as Sunday closing laws, Sabbath laws, and uniform day of rest laws.
 
 

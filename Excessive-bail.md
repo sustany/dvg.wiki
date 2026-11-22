@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Excessive bail is an amount of bail ordered to be posted by an accused defendant which is much more than necessary or usual to ensure they will make court appearances particularly in relation to minor crimes. Moreover, under the Eighth Amendment of the United States Constitution, excessive bail is bail set at a figure higher than an amount reasonably calculated to fulfill or achieve its purpose.
 
 

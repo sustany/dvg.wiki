@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Guardians are legal representatives appointed by a court to take care of individuals who are unable to take care of themselves. The person for whom a guardian is appointed is referred to as the ward. Wards can be either minor children or adults who are considered incapacitated. In certain jurisdictions, terms such as "custodial" or "conservator" may be used instead of "guardian," and different terms may be used to refer to different types of guardianships, such as "conservator" for elderly wards and "guardian" for minor children wards. The court may also appoint guardians with limited authority when deemed appropriate. Guardians have a fiduciary duty to their wards, meaning they are legally obligated to act in the best interest of their wards. This is exemplified in the case of *Francine M. Neilson v. Colgate-Palmolive Co., 199 f.3d 642 (2d Cir. 1999)*.
 
 

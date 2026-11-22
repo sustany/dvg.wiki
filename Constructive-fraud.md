@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Constructive fraud in the field of contract law refers to a breach of a duty through material misrepresentations upon which a third party relies. Unlike standard fraud, intent to deceive is not a requirement of constructive fraud. Nonetheless, like standard fraud, constructive fraud functions as an excuse for nonperformance and can support an unjust enrichment claim. 
 
 

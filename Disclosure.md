@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In the federal courts, disclosure requires parties to automatically share routine evidentiary information that would otherwise be available during discovery. Disclosure comes in three stages. First, at the beginning of the suit, each party must disclose:
 
 

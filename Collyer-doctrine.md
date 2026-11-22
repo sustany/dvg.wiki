@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Collyer doctrine is a doctrine in labor law which states that the National Labor Relations Board (NLRB) will defer charges (ie. unfair labor practices) to a contractually agreed upon dispute resolution method so long as certain conditions are met. The Collyer doctrine takes its name from *Collyer Insulated Wire, 192 N.L.R.B. 837* where it was first declared.
 
 

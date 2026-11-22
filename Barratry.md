@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Barratry is the act of encouraging lawsuits between others in order to create legal business for one’s personal gain and profit. Barratry is illegal in all U.S. states. Attorneys who are found guilty of barratry will be subject to criminal punishment or discipline by the state bar. They could also lose their license to practice law. 
 
 

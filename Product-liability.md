@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Product liability is a doctrine that gives plaintiffs a cause of action if they encounter a defective consumer item. This doctrine can fall under negligence, but it is generally associated with strict liability, meaning that defendants can be held liable regardless of their intent or knowledge. It can fall under certain categories:
 
 

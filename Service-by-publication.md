@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Service by publication is a substitute delivery of litigation documents to give the opposing litigant notice of the suit against them by publishing the documents in an advertisement or in a newspaper of general circulation. Service by publication may be used to attempt to notify a defendant who is intentionally absent, in hiding, or at an unknown address. 
 
 

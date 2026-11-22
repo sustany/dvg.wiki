@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A hung jury is a jury that  is unable to reach a verdict by the required voting margin. A hung jury will often lead to a retrial of the case.  In some cases, the judge may instruct the jury to continue their deliberation, but this is not a common practice.
 
 

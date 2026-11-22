@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Double Jeopardy Clause in the Fifth Amendment to the US Constitution prohibits anyone from being prosecuted twice for substantially the same crime. The relevant part of the Fifth Amendment states, "No person shall . . . be subject for the same offense to be twice put in jeopardy of life or limb . . . . "
 
 

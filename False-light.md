@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 False light is one of several torts under the category of invasion of privacy where a defendant is accused of spreading falsehoods about a plaintiff that would be considered objectionable by the average person. The tort typically requires that a plaintiff show that the defendant intentionally or recklessly made a false statement, that was made publicly, was a highly or outrageously offensive statement, and caused personal harm to the plaintiff such as emotional distress.
 
 

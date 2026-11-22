@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 (1) General jurisdiction is a court’s authority to hear any type of case which is not vested in another court. Often, states will vest their trial courts with general jurisdiction. For example, Article VI, Section 14 of the Arizona Constitution grants superior courts, the state’s trial courts, general jurisdiction by granting them jurisdiction over, among others, the following: equity cases, criminal cases amounting to a felony or misdemeanor, civil cases where the value of property in dispute exceeds $1,000, matters of probate, and any case or proceeding in which exclusive jurisdiction is not vested by law in another court. 
 
 

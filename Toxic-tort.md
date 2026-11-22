@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A toxic tort is a subcategory of torts involving injuries to plaintiffs caused by toxic substances. Such cases are often brought under the doctrine of product liability. While toxic tort cases traditionally dealt with injuries arising from substances like Agent Orange and asbestos, toxic tort cases can also involve drug or pharmaceuticals, tobacco, and fossil fuels. To sustain a claim for damages in a toxic tort action, a plaintiff must show that: (1) he or she was exposed to a disease-causing agent of substance; (2) the defendant is legally responsible for the plaintiff's exposure; (3) the plaintiff has suffered or is currently suffering from the exposure; and (4) the plaintiff's injury was proximately caused by exposure to the disease-causing substance. 
 
 

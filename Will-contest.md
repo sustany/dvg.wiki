@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A will contest is a probate proceeding where interested parties dispute the validity of a will. The most common legal grounds for disputing the validity of a will are undue influence by someone close to decedent, duress, revocation, mistake, the decedent’s lack of capacity when they signed the will, improper execution of the will, or fraud.   
 
 

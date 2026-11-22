@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Pot is a slang term for cannabis, also called marijuana, weed, dope, grass, and hash, among other names. Pot contains Tetrahydrocannabinol (THC) and Cannabidiol (CBD); the former is what causes an altered mental state–called a “high”–in users, whereas the latter is non-psychoactive. Pot can be ingested by inhaling from a pipe, bong, vaporizer, or other similar tool, or can be consumed by eating products that contain THC or CBD. 
 
 

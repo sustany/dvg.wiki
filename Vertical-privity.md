@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In business law, vertical privity is the relationship between companies in a distribution chain (e.g. a manufacturer and a distributor). Those in vertical privity are jointly liable for product defects in the vertical chain.
 
 

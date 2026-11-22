@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The instance-and-expense test is a legal standard commonly employed by courts to determine whether a product was a work made for hire. Work done by employees within the scope of their employment will generally be deemed made for hire. However, ownership rights between contractors and hiring parties may be less clear-cut. As a result, this test has important implications, because whether a work is deemed made for hire also determines who owns the rights associated with the work as well (i.e. intellectual property ownership). This test states that a work is deemed made for hire, and therefore owned by the hiring party, if it was made at the hiring party's ownership and expense. 
 
 

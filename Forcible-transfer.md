@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The term "forcible transfer" describes the forced relocation of civilian populations as part of an organized offensive against that population. It is a crime against humanity punishable by the International Criminal Court (ICC). The fifth punishable act of genocide is the forcible transfer of children from one protected group to another. The definition was part of a draft provided by the UN Secretariat that was used as the foundation for the 1948-adopted Genocide Convention.
 
 

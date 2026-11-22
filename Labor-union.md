@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A labor union (also known simply as a union or a labor organization) is a group of employees in a certain trade, industry, or corporation that organize to improve their salary, benefits, and working conditions. 
 
 

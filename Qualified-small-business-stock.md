@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Qualified small business stock refers to stock that qualifies for the tax deduction for investments in small business stock. For qualifying stock from a C corporation, the owner may deduct up to 100% of the income from the stock, representing a major tax deduction. For stock purchased after the enactment of the Creating Small Business Job Act of 2010, 100% of income may be deducted, but stock purchased before this Act, only 50-75% may be deducted. 
 
 

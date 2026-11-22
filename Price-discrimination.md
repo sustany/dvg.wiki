@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 **Price discrimination** refers to charging different customers different prices for the same good or service. The Sherman Antitrust Act, Clayton Antitrust Act, and Robinson-Patman Act outlaw price discrimination when the intent of that discrimination is to harm competitors.

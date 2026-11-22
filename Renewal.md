@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 1) Voluntary re-establishment of a legal relationship created by a previously agreed-to but expired contract. That is, renewal is not merely an extension of a previous contract but is effectively the creation of a new contract that recreates the previous and now-renewed contract. (However, in reality, “renewal” is commonly used synonymously with extension.) Renewal provisions are often found in leases, promissory notes, or insurance policies. Parties may contract to have renewal provisions occur automatically after a period of time, or to require that one party gives notice of their intent to renew the contract. 
 
 

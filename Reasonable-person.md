@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A legal standard applied to defendants in negligence cases to ascertain their liability. All members of the community owe a duty to act as a reasonable person in undertaking or avoiding actions with the risk to harm others. If an individual fails to act as a reasonable person and their failure injures someone, they may be liable to that person for such injuries. Whether a person met the standard of a reasonable person is often a question of fact for the jury to determine—thus leaving the determination of whether an individual acted reasonably for twelve members of the community.
 
 

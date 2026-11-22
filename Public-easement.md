@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Public easement is the right of the public to use certain streets, highways, paths, or airspace, even though the areas are owned by others. In a public easement, the person who owns the land has to allow members of the public to access a defined area of his land for the reasons stated in the easement. A public easement is meant for the enjoyment of the whole public. 
 
 

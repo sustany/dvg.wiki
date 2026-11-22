@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A diplomat is a person appointed by a State or national government to conduct diplomatic activities with a foreign State or government, or with foreign entities such as international organizations. Diplomats are often public officers commissioned by the Government to supervise and conduct affairs in the name of the Government in foreign countries. The diplomat is also charged with the power to represent their country on the international scene, to conduct official negotiations and political, economic and social relations with other countries. Diplomats also enjoy diplomatic immunity, in the same way as Foreign Affair Ministries and ministerial offices. The highest diplomatic rank is the one of Ambassador, and all other diplomats are a part of the diplomatic corps and form a collective body.
 
 

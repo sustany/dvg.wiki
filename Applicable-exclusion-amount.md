@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The applicable exclusion amount (also known as unified credit) refers to the total gifts and estate transfers exempted from an individual’s gift and estate taxes. Every U.S. citizen has an applicable exclusion amount for all gifts made inter vivos or estate transfers at death. Some gifts do not count towards the amount, such as to charity or paying someone’s education expenses. The exclusion can be used entirely on one gift, used partially on gifts and partially on estate transfers, or used entirely on estates. This exclusion is a very contested area of tax law that changes frequently and creates a significant exception to the approximately 40% Federal estate tax.
 
 

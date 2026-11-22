@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Federal Bureau of Prisons (BOP) is a Department of Justice federal law enforcement agency charged with managing incarcerated individuals. The BOP is led by a Director, who in term serves under the direction of the U.S. Attorney General. The BOP summarizes their activities as “protecting public safety by ensuring that federal offenders serve their sentences of imprisonment in facilities that are safe, humane, cost-efficient, and appropriately secure, and provide reentry programming to ensure their successful return to the community.” 
 
 

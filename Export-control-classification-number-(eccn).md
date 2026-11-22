@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Export Control Classification Number (ECCN) is an alphanumeric code used by the Bureau of Industry and Security (BIS) to determine whether goods set for export outside of the United States fall under the Export Administration Regulations (EAR). The ECCN helps both the BIS and companies determine whether exports need a license and to what extent the products can be exported at all. The Commerce Control List (CCL) contains the instructions for determining ECCN numbers. 
 
 

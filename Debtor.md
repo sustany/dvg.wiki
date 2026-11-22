@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A debtor is someone who owes a debt or obligation to someone else.  Most commonly, this is the obligation to pay money. A classic example is within the situation where a bank extends a loan to an individual or business entity, creating the obligation for the individual or business entity, as the debtor, to pay back the loan plus interest. The entity lending the money or item is known as the creditor. 
 
 

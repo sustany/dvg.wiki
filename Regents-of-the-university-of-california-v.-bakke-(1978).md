@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Regents of the University of California v. Bakke* is a 1978 Supreme Court case which held that a university’s admissions criteria which used race as a definite and exclusive basis for an admission decision violated the Equal Protection Clause of the Fourteenth Amendment and Title VI of the Civil Rights Act of 1964. Find full opinion here.
 
 

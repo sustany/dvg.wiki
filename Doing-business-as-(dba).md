@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Doing business as (DBA) is a term referred to as a business’s assumed, trade or fictitious name, indicating that the business is conducted and presented under a name other than the legal name of the legal person (or persons) who own it and are responsible for it. Not all businesses need DBA. It depends on a combination of the business's legal entity, the locale's requirements and the business owner's preference. It is often used in the case of brand names or franchises. For consumer protection, many states require a DBA statement be filed.
 
 

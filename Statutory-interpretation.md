@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Statutory interpretation is the process where courts interpret and apply legislation; also known as statutory construction. Although sometimes the words of a statute may have a plain meaning; in many cases there may be some level of ambiguity in the words of the statute that must be resolved by a judge.To find the true meanings of statutes, judges use various tools of statutory interpretation, including traditional canons of statutory interpretation, legislative history, and purpose.
 
 

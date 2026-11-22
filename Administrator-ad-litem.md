@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An administrator ad litem is a person appointed by a probate court to represent the interests of an estate for the purposes of a lawsuit. 
 
 

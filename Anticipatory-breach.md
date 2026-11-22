@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In contract law, anticipatory breach occurs when a party repudiates prior to the date that the performance is due. Anticipatory breach is an excuse for non-performance by the non-breaching party. A party can retract its anticipatory breach provided that the non-breaching party has not relied on it.

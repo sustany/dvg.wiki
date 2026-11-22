@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An autocracy is a political regime where a single individual - an autocrat - holds the power, qualified as personal and absolute power. The autocrat’s power covers all political, economic, social, and military power. In this political regime the autocrat is not subject to any legal or legislative or even constitutional restraints. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Libel per se is a defamatory statement that is actionable in itself. To constitute libel per se, the words themselves must be damaging to the affected person. As a result, words that can reasonably be interpreted as having another meaning do not constitute libel per se. Whether words of a publication are libelous per se is a question of law for the court. In making this determination, courts, like the Ohio Supreme Court, have stated that language that itself brings one's character into ridicule or contempt, or injuriously affected his trade or profession constitute libel per se. 
 
 

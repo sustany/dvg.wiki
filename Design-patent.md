@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A design patent, unlike a utility patent, limits the investor’s patent protection to the ornamental design of the article. Per 35 U.S.C. § 171, “[w]hoever invents any new, original and ornamental design for an article of manufacture may obtain a patent therefor, subject to the conditions and requirements of this title.” A design patent protects the non-functional aspects of an ornamental design displayed in a patent.
 
 

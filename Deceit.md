@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Deceit is most commonly seen as the key element of the tort of fraud.  Though primarily a common law concept, deceit is sometimes defined by states in either criminal or civil statutes. For example:
 
 

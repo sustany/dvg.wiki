@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A bill of attainder is a piece of legislation that declares a party is guilty of a crime. Bills of attainder allow the government to punish a party for a perceived crime without first going through the trial process. 
 
 

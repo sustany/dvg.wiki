@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Scintilla is Latin for "spark." The word scintilla is only used in the metaphorical meaning of "spark" in English: meaning a hint or trace of something that barely suggests its presence.
 
 

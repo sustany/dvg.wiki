@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A federal insurance fund that pays pension benefits to retirees whose private-sector pension plans have ended, generally because the plans cannot meet their financial obligations. The PBGC was established by the Employee Retirement Income Security Act (ERISA) of 1974, which sought to regulate private pension plans. The PBGC is led by a director who is appointed by the President and confirmed by the Senate. It is governed by a Board of Directors.
 
 

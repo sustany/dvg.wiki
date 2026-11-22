@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A remainder is a future interest in real estate that is transferred to the transferee or remainderman under property law. The remainderman has the ability to possess the property at the natural end of a previous property formed by the same instrument. As a result, the preceding property must be one that can end naturally, such as when a period of years expires, or a life tenant passes away. A remainder must be included in the same instrument of conveyance (document, such as a deed) that gives the current interest to another person in order for it to be effective. A remainder is distinguished from a "reversion," which gives the title back to the grantor of the property (upon B's death, in the example) or to the grantor's descendants.
 
 

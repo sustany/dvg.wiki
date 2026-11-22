@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Inter vivos is a Latin phrase which means “while alive” or “between the living.” This phrase is primarily used in property law and refers to various legal actions taken by a given person while still alive, such as giving gifts, creating trusts, or conveying property.  
 
 

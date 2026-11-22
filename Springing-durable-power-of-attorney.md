@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Springing durable power of attorney is a type of power of attorney that lasts when the principal is incapacitated and does not take effect immediately. Durable power of attorney allows the powers of the attorney to continue when the principal no longer has the judgment to make decisions for themselves, unlike others where incapacitation would end the power of attorney. A  power of attorney is springing when it takes place at some time in the future after signing. Springing durable power of attorney combines both of these elements where someone wants the power of attorney to take effect at a specific time or after the principal becomes incapacitated. Simultaneously, the document creating the power of attorney ensures that once the power springs into effect it will remain so when the person is incapacitated. 
 
 

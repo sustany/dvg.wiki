@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An intentional tort is a type of tort that can only result from an intentional act of the defendant. Depending on the exact tort alleged, either general or specific intent will need to be proven.  Common intentional torts are battery, assault, false imprisonment, trespass to land, trespass to chattels, and intentional infliction of emotional distress.
 
 

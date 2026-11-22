@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An escrow is a financial instrument whereby two or more parties involved in a legal transaction deposit assets, documents, and/or money with an independent third party known as the escrow agent. The escrow agent holding the assets, documents, and/or money in escrow shall deliver them to a beneficiary on the occurrence of a contractual condition agreed by the parties in the escrow agreement. The escrow agreement also contemplates the escrow instructions that must be complied with by the escrow agent.
 
 

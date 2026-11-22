@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A war crime is a violation of the laws of war. The legal understanding of war crimes has been codified in several multilateral treaties, most notably the Geneva Conventions. More recently, the most comprehensive legal statement on war crimes was the Rome Statute of the International Criminal Court.
 
 

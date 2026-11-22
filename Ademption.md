@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Ademption refers to the destruction or extinction of a testamentary gift because the bequeathed assets no longer belong to the testator at the time of their death. This occurs when the property that was the subject of a specific bequest is sold, destroyed, given away, or no longer exists at the time of the testator's death. This is also termed ademption by extinction.
 
 

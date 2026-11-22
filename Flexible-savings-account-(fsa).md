@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A Flexible Savings Account (FSA) is a special type of account usually funded through a voluntary salary reduction agreement between an employee and its employer. Under such an agreement, the employee contributes to the FSA by allowing their employer to withhold from their salary and deposit in the FSA a specified amount of money. Said amount is deducted by the employer periodically; from every paycheck or as otherwise agreed upon with the employer. If established in the employer-provided benefits plan, the employer may also make contributions to the FSA.
 
 

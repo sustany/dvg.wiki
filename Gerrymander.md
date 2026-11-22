@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Gerrymandering occurs when political or electoral districts are drawn with the purpose of giving one political group an advantage over another. This practice often results in districts with bizarre or strange shapes. The term gerrymander takes its name from a political cartoon first published in the Boston Gazette in 1813 and is also occasionally referred to as political gerrymandering or jurisdictional gerrymandering. 
 
 

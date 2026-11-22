@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Tender offer is a public offer to buy shares of a corporation, usually at above market price and with the intention of gaining controlling interest in the target corporation. An acquirer making a tender offer for more than 5% of a corporation's shares is required to file certain disclosures with the Securities and Exchange Commission.
 
 

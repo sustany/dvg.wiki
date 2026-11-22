@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An omitted heir, sometimes referred to as a pretermitted heir, is a child that has been left out of a decedent’s will who would have otherwise stood to inherit from that estate as an heir.
 
 

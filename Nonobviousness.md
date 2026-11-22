@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Loosely, something that is not readily apparent.  Nonobviousness is one of the requirements for obtaining a patent.  A supposed invention is usually obvious if someone of ordinary skill in a relevant field could easily make the invention based on prior art.  *See* 35 U.S.C. § 103(a).

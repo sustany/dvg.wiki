@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A stepparent, including stepfather and stepmother, is a person who marries one’s own parent after the death or divorce of the other parent and therefore has no biological relationship to the child. Stepparents are not legal parents of the child unless they complete a stepparent adoption, which requires the termination of the other legal parent's rights or the consent of that parent.
 
 

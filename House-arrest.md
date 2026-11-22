@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 House arrest is a form of detention in which a person is confined to their residence for a specified period of time, typically as a result of a criminal conviction. The use of house arrest is governed by various state and federal laws, including the Bail Reform Act of 1984 and the Sentencing Reform Act of 1984.
 
 

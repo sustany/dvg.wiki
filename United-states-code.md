@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Federal statutes enacted by Congress and signed by the President (or passed over the President's veto) are compiled into the United States Code (U.S.C.). The U.S. Code, organized by topics into a series of titles, numbered from 1 (General Provisions) through 54 (National Park Service and Related Programs), contains nearly all statutes of general effect at the time of its compilation. For more recent enactments one must turn to the uncompiled statutes in the form passed by Congress.
 
 

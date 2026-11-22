@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 View ordinance are laws designed to protect a property's view from obstructions. Such ordinances may encompass and regulate a variety of property features, but commonly address trees and vegetation. View ordinances can also be enforced to protect a range of features, from sunlight to views of cities. Furthermore, these ordinances provide a right to action for property owners who suffer losses (e.g., reduced property value) to either demand for the removal of the obstruction or monetary damages.
 
 

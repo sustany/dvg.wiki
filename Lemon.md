@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An automobile is a lemon if, after a reasonable number of attempts to fix it, that automobile continues to be substandard or defective in some way. Nearly all states address the sale of lemons with lemon laws, which are statutes requiring that restitution be granted to purchasers of a new vehicle either in the form of a replacement vehicle or a refund in full if the vehicle in question is a lemon. These statutes also allow a purchaser to sue a dealer or manufacturer for damages or to enforce express or implied warranties for that vehicle.
 
 

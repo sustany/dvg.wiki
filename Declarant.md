@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A declarant is a person who makes a statement they allege to be true. Typically, such statements are written and signed.  A declarant is sometimes referred to as an affiant if the declarant's statement takes the form of a sworn affidavit.
 
 

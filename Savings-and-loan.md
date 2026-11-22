@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Savings and loan (S&L) associations (also called thrifts) are lending and banking institutions specialized in offering residential mortgage loans and accepting savings deposits. S&L associations may also offer other services that commercial banks provide to their customers, such as checks and other types of loans.
 
 

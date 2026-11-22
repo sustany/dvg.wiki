@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Tenancy by the entirety is a type of shared ownership of property recognized in most states, available only to married couples.  Much like in a joint tenancy, spouses who own property as tenants by the entirety each own an undivided interest in the property, each has full rights to occupy and use it and has a right of survivorship.  Tenants by the entirety also cannot transfer their interest in the property without the consent of the other spouse.

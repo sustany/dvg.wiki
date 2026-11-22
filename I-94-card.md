@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The I-94 Card is a document required from non-immigrant visitors entering the United States with a visa. Such non-immigrants are required to complete the Arrival-Departure Record, which is the CBP Form I-94, or the Crewman Landing Permit (CBP Form I-95).
 
 

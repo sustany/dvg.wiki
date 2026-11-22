@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A wobbler is a special class of crimes involving conduct that varies widely in its level of seriousness. Wobbler statutes cover a wide range of offenses, including assault with a deadly weapon, vehicular manslaughter, money laundering, and defacements of property with graffiti. Wobblers can be punishable as either a felony or a misdemeanor and has been referred to as an "alternative felony/misdemeanor." Wobblers are punished consistent with felony or misdemeanor standards; in other words, a wobbler can be punishable either by a term in state prison or by imprisonment in county jail and/or by a fine. Whether a wobbler should be treated as a felony or a misdemeanor is up to a trial court's discretion.
 
 

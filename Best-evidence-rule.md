@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The best evidence rule applies when a party wants to admit the contents of a writing, recording, or photograph at a trial, but that the original is not available. In the event that the original is unavailable, the party must provide a valid reason why.  If the original document is not available, and the court finds the reason provided acceptable, then the party is allowed to use secondary evidence to prove the contents of the document and have it as admissible evidence. The best evidence rule only applies when a party seeks to prove the contents of the document sought to be admitted as evidence. The best evidence rule provides that the original documents must be provided as evidence, unless the original is lost, destroyed, or otherwise unobtainable. According to the definitions in the Federal Rules of Evidence, writing is “letters, words, numbers or their equivalent set down in any form.” Recordings and photographs are defined similarly. 
 
 

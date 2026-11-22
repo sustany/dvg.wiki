@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Immunity from prosecution* is a legal protection granted to a person that shields them from criminal prosecution for a particular offense or set of offenses. This protection is typically granted by a prosecutor or a court and prevents the government from using any testimony or evidence obtained from the person who was granted immunity against them in a criminal prosecution.
 
 

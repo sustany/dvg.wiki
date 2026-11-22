@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A money order is a method of payment that can be purchased from entities such as banks and post offices, as well as some stores or other businesses. The purchase price is the dollar amount of the money order, as well as an issuing fee that can vary based on the dollar amount or where the order is purchased. Generally, money orders cannot exceed a specified dollar amount. For payments that exceed that amount, multiple money orders must be purchased. Once issued, money orders can be cashed or deposited like any other check.
 
 

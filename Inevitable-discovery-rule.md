@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In criminal procedure, the inevitable-discovery rule allows evidence that would otherwise be subject to suppression be admissible if the State can show that the evidence would have been inevitably and legally discovered by lawful means. 
 
 

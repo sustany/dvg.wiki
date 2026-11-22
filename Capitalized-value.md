@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Capitalized value is the current worth of an asset, usually real estate, based on a calculation of expected income from the asset over the course of its economic lifespan. Capitalized value is a useful tool for investors to decide whether an asset is a good investment. Normally, capitalized value is estimated by dividing the expected yearly income by the capitalization rate and reducing the sum by a discount rate in order to accurately reflect the present value. The discount rate is needed because the calculation shows future income, and under the time value of money concept, future money is worth less in current money because of inflation and missed interest opportunity. The discount rate is calculated using different methods but usually is determined based on the foregone interest the money could have accrued in other investments. 
 
 

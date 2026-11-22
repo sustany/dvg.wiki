@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Statutory damages are a type of damages awarded in a successful claim to compensate for an injury or loss, whose amount is pre-established by statute. Statutory damages are commonly used in areas of the law in which it might be complex to establish the degree of harm or loss caused to the plaintiff.
 
 

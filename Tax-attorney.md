@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A tax attorney, also known as a tax lawyer, refers to an attorney who specializes in taxes. Tax attorneys are typically involved in analyzing from the tax perspective, advising clients on the tax consequences of specific transactions, and litigating the tax treatment of disputed tax positions. Transactional work may include cross-border transactions, M&A support, real estate transactions and mutual fund work. Tax litigation can take place in the Tax Court, Federal District Court or Court of Federal Claims, as well as criminal proceedings in the case of tax fraud.
 
 

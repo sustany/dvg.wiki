@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A demand note is a promissory note that becomes payable any time the holder of the note requests payment. This differs from notes that are due by a certain date or have a repayment schedule.  Sometimes, banks are willing to issue demand loans to customers they have worked with for a long time and have favorable credit. Friends and family may also issue demand loans to a person they have a close relationship with.  
 
 

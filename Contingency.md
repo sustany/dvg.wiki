@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Contingency refers to an event that may or may not occur in the future. In other words, it depends on fulfillment of a condition, which is uncertain or incidental. For example, contingency in a contract of sale & purchase of goods may state that payments must be made within 40 days from delivery of goods, failing which, the seller shall levy interest and penalty on the purchaser. This term is often used in commercial contracts, employment agreements, fee arrangements etc. Some common uses include:
 
 

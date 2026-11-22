@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A contractual remedy in which the court orders a party to actually perform its promise as closely as possible, because monetary damages are somehow inadequate to fix the harm.  Most commonly ordered in cases involving real property and rare chattels.

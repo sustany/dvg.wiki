@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 War correspondents are specialized journalists who are present in times of war or armed conflict, with the authorization of the armed forces. War correspondents work under the protection of the army, on the locations of their operations. Their primary mission is to report on the war and to provide information on events relating to the hostilities.
 
 

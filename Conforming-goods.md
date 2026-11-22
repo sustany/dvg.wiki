@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Conforming goods are the goods that meet the specifications of the sales contract. In sales law, the nature and quantity of goods needed by a buyer is normally specified in a purchase contract. A seller is bound to deliver the goods requested, to the buyer on an agreed consideration. Goods are called conforming goods when the delivered goods are the goods specified in the purchase contract. 
 
 

@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Though the Bill of Rights originally only applied to the federal government, through this legal doctrine, portions of the Bill of Rights are applied to the states through the Due Process Clause of the Fourteenth Amendment.

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A general devise is a monetary gift given in a will which is paid out of the estate’s general assets. Unlike a specific devise, a general devise is not identifiable as any specific property. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Equity of redemption (also termed *right of redemption* or *equitable right of redemption*) is a defaulting mortgagor’s right to prevent foreclosure proceedings on the property and redeem the mortgaged property by discharging the debt secured by the mortgage within a reasonable amount of time (thereby curing the default). 
 
 

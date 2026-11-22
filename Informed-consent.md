@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Informed consent occurs when there  is agreement to an interaction or action rendered with knowledge of relevant facts, such as the risks involved or any available alternatives. Informed consent often comes up in the contexts of legal ethics, medical treatment, and waiver of constitutional rights.
 
 

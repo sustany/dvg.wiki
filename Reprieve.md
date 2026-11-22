@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Reprieve means the temporary suspension or delay in the implementation of a criminal sentence ordered by the court. During the time of the reprieve, the implementation of the sentence is postponed. Nevertheless, that does not imply that the sentencing and its legal effects are no longer enforceable. Once the reprieve expires, the criminal sentence will be executed as ordered by the court unless there are legal circumstances that change the initial sentencing, like the result of an appeal. In no case shall the reprieve indefinitely postpone the sentence.
 
 

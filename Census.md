@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A "census" is the official counting or enumeration of the people of a state, nation, district, or other political subdivision with details of their characteristics. The census is used to determine the allocation of seats in the United States House of Representatives. State governments also use the census to draw the boundaries of federal congressional districts, as well as those of state legislative seats. Finally, the census determines the distribution of billions of dollars of federal money to the states.
 
 

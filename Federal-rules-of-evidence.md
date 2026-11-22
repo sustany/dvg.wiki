@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Federal Rules of Evidence is a body of rules which governs evidence law in civil proceedings in United States federal courts. Rule 102 states that the purpose of the rules is to “administer every proceeding fairly, eliminate unjustifiable expense and delay, and promote the development of evidence law, to the end of ascertaining the truth and securing a just determination.” Rule 104 places the focus of the rules to three main preliminary inquiries: whether a witness is qualified, a privilege exists, or evidence is admissible. Additionally, among many other topics, the rules govern judicial notice, relevancy, testimony, proving character, and hearsay. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Contumacy refers to a person’s refusal to appear in court when they have been legally summoned or their refusal to follow a court order. This refusal can lead to the judge finding the individual in contempt of the court. 
 
 

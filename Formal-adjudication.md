@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Formal adjudication is a proceeding where administrative agencies resolve disputes, which the Administrative Procedure Act (APA) governs. Administrative agencies may also resolve their disputes through informal adjudication, but must conduct formal adjudication when the statute which creates the agency requires it. 
 
 

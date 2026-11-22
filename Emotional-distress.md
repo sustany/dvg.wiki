@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Emotional distress refers to mental suffering as an emotional response to an experience that arises from the effect or memory of a particular event, occurrence, pattern of events or condition. Emotional distress can usually be discerned from its symptoms (ex. Anxiety, depression, loss of ability to perform tasks, or physical illness).
 
 

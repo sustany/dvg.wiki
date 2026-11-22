@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Lee v. Weisman, 505 U.S. 577 (1992)* is a U.S. Supreme Court case about prayer and the Establishment Clause of the First Amendment of the U.S. Constitution. The Supreme Court in a 5-4 decision written by Justice Kennedy, affirmed the decision of the First Circuit, holding that a Providence, Rhode Island public school including a prayer from clergy in graduation ceremonies was unconstitutional as a violation of the Establishment Clause.
 
 

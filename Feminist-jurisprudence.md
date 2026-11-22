@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Feminist jurisprudence is a philosophy of law based on the political, economic, and social issues of equality. As a field of legal scholarship, feminist jurisprudence began in the 1960s. It now holds a significant place in U.S. law and legal thought and influences many debates on sexual and domestic violence, inequality in the workplace, disability rights, and issues of discrimination. Through various approaches, feminists have identified gendered components and gendered implications of seemingly “neutral” laws and practices. Laws impacting employment, divorce, reproductive rights/abortion, rape, domestic violence, and sexual harassment have all benefited from the analysis and insight of feminist jurisprudence.
 
 

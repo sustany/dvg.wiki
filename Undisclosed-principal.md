@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Under agency law, undisclosed principals arise when a third party has no notice that the principal exists, but the undisclosed principal has authorized an agent to act on the principal’s behalf. The agent does not represent that they are forming the contract on a principal’s behalf to the third party. 
 
 

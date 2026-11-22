@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Extortion refers to imposing an action or obtaining something by force or coercion. The crime of extortion does exclude legitimate negotiation methods. One example could be a party negotiating a deal with a contractor; neither party could make a threat towards one another in exchange for something in the contract. A legitimate negotiation tactic might include the idea of “puffing” (which is making something look reasonably more good than it might otherwise be) Under the color of office, a public or private authority may abuse their authority to commit extortion.
 
 

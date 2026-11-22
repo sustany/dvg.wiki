@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A subpoena is a court order that requires a person to appear before a court, and testify, or produce specified evidence. A person who receives a subpoena but fails to comply with it may be charged with contempt of court and be subjected to civil or criminal proceedings. 
 
 

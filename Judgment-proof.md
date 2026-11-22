@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 People are *judgment-proof* if they lack the resources or insurance to pay a court judgment against them. For example, suppose that a thief steals your car, sells it, and then burns all of his worldly possessions. Even if you sued him and won, you could not recover anything because the thief is judgment-proof.
 
 

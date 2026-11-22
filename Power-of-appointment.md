@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Power of appointment traces its origins back to British common law. It is the legal authority to make another person the outright owner of the property left by a decedent. A donor gives the power to a donee so that person may choose the beneficiaries of their trust or will. Most commonly found in wills, the holder of the power of appointment has the ability to divide up the testator’s estate between the beneficiaries. 
 
 

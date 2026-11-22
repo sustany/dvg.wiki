@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Under the Employee Retirement Income Security Act ("ERISA") a qualified domestic relations order (QDRO) is a domestic relations order, i.e., a judgment, order, or decree for alimony, support, or marital property rights, which must transfer all or part of the right to receive benefits payable under one’s pension plan based on a state's domestic relations law.
 
 

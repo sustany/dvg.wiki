@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Public trust doctrine is a legal principle establishing that certain natural and cultural resources are preserved for public use. Natural resources held in trust can include navigable waters, wildlife, or land. The public is considered the owner of the resources, and the government protects and maintains these resources for the public's use.
 
 

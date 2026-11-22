@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A design defect means that the product was manufactured correctly, but the defect is inherent in the design of the product itself, which makes the product dangerous to consumers. For example, mechanical defects, which are common in cars and other motor vehicles.
 
 

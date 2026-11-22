@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A consumer expectations test is a standard used for determining if a design defect exists in a products liability tort case. The consumer expectation test imposes a liability on the seller of a product if the product is in a defective condition unreasonably dangerous to the consumer. The standard allows a jury to infer the existence of a defect if product fails to meet reasonable expectations of consumers. In a case where there is no evidence (direct or circumstantial) available to prove exactly what sort of manufacturing flaw existed, a plaintiff may establish their right to recover by proving that the product did not perform in keeping with the reasonable expectations of the user. A product falls beneath consumer expectations when the product fails under conditions concerning which an average consumer of that product could have fairly definite expectations.
 
 

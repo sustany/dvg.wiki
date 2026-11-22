@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Federal Trade Commission (FTC) Franchise Rule is a disclosure rule that requires a franchisor offering or selling a franchise located in the United States of America to provide the prospective franchisee with the relevant information about the franchise.
 
 

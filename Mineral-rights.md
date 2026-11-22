@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The ownership of rights to minerals, including oil and gas, contained in a tract of land. A mineral right is a real property interest and can be conveyed independently of the surface estate. Mineral rights generally include the right to sell all or part of the interest, the right to enter the land to produce and carry on production activities, the right to lease the mineral rights to others, and the right to create fractional shares of the mineral interest. Also referred to as a “mineral interest” or a “mineral estate."
 
 

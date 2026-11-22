@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Testacy refers to the condition of leaving a valid will. It is compared to intestacy, in which someone dies without a valid will and their estate passes under state laws of descent and distribution. Dying testate does not allow the beneficiaries to avoid probate court, but does allow the executor of the will to present the will in probate court. 
 
 

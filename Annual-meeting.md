@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Annual meeting refers to the shareholders' general meeting held yearly on the date or according to the formula by which such a meeting date will be fixed, as prescribed in the corporation's bylaws. The purpose of the annual meeting is for shareholders to elect the directors. Therefore, holders of voting stock elect either the whole board of directors when there is a single class of directors or some fraction of the board in, for example, staggered boards. During the annual meeting shareholders also vote on the approval of the annual financial statements of the company. Additionally, shareholders may also consider and vote on other matters of the corporation, such as amending the bylaws, adopting shareholder resolutions to ratify board actions, or requesting the board to take action when the company's business is underperforming.
 
 

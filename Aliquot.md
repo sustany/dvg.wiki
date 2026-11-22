@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Aliquot is derived from the Latin word meaning divisible from a larger whole without a remainder (i.e. divisible an exact number of times). Today, it usually means a fractional part or a share of the whole. The term aliquot is most commonly used in property law, the law of trusts (see also trust), and patent law.
 
 

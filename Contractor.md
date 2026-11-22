@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A contractor is a business or entity that agrees to perform work under terms of a contract. Contractors are distinct from employees in that they are generally in charge of how work will be performed and are obligated to provide a specified result for the employer. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Authority is the official permission or right to act, often on behalf of another. Authority may also be a person or institution that has power over another person.
 
 

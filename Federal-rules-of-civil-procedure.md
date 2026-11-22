@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Federal Rules of Civil Procedure are a body of 86 rules that govern procedural law, in contrast to substantive law, for civil proceedings in U.S. federal courts. Find the full text here. Their scope and purpose, as laid out in Rule 1, is to “govern the procedure in all civil actions and proceedings in the United States district courts,” and instructs that they should be construed to “secure the just, speedy, and inexpensive determination of every action and proceeding.” More specifically, the rules govern the procedure of, among others: pleading requirements, motions to dismiss, amendments, joinder, class actions, discovery, trials, injunctive relief, and the issuance of judgments and orders. The Rules do not govern civil procedure in state court,  criminal procedure (see Federal Rules of Criminal Procedure), evidentiary rules (see Federal Rules of Evidence), or appeals (see Federal Rules of Appellate Procedure).  
 
 

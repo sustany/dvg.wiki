@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Police powers are the fundamental ability of a government to enact laws to coerce its citizenry for the public good, although the term eludes an exact definition. The term does not directly relate to the common connotation of police as officers charged with maintaining public order, but rather to broad governmental regulatory power. *Berman v. Parker*, a 1954 U.S. Supreme Court case, stated that “[p]ublic safety, public health, morality, peace and quiet, law and order. . . are some of the more conspicuous examples of the traditional application of the police power”; while recognizing that “[a]n attempt to define [police power’s] reach or trace its outer limits is fruitless.”
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Congressional powers refer to the authority Congress has to create legislation. These powers are enumerated and Article I of the U.S. Constitution creates and defines the powers of Congress. For more on specific congressional powers, see:
 
 

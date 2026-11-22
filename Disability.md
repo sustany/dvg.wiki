@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Disability remains to be a subjective term and is usually determined on a case to case basis. According to Americans with Disabilities Act (ADA), § 35.108 categorizes and defines disability with respect to an individual as:
 
 

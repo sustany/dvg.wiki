@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Corruption is a dishonest, fraudulent, or even criminal act of an individual or organization, using entrusted authority or power to make a personal gain or other unethical or illegal benefits. Corruption happens not only in political fields but also in social and economic fields, such as business, education, media, and so on. A lack of transparency and effective regulations are often the main causes of corruption. 
 
 

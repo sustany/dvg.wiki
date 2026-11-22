@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Double wills refer to mutual or reciprocal wills where two individuals create very similar wills with the intention of each individual receiving the assets of the other should they die first. The nature of double wills depends on what type of double will is being referred to.
 
 

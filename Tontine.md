@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Tontine is an investment plan in which participants buy shares in a common fund and receive an annuity that increases every time a participant dies.
 
 

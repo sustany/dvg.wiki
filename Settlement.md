@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 1.  An agreement that ends a dispute and results in the voluntary dismissal of any related litigation.  Regardless of the exact terms, parties often choose to keep their settlement agreements private. 
 
 2.  In business law, the payment, satisfaction, and closing of an account. 

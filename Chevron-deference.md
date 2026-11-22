@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 One of the most important principles in administrative law, the “Chevron deference” was coined after a landmark case,*Chevron U.S.A., Inc. v. Natural Resources Defense Council, Inc.*, 468 U.S. 837 (1984). The Chevron deference is referring to the doctrine of judicial deference given to administrative actions. In *Chevron*, the Supreme Court set forth a legal test as to when the court should defer to the agency’s answer or interpretation, holding that such judicial deference is appropriate where the agency’s answer was not unreasonable, so long as Congress had not spoken directly to the precise issue at question. 
 
 

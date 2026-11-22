@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Treaties between a large number of states, usually (though not always) denoting participation by a majority of the world's states.  Multilateral treaties cover practically every substantive field of international law, from human rights to inter-state agreements on matters such as trade or transportation.  Examples of early successful multilateral treaties include the International Telegraph Convention (1865) and the Universal Postal Convention (1874).  More recently, an example of a multilateral treaty is the Kyoto Protocol.

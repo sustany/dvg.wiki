@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A trial court order in response to an excessive damage award or verdict by a jury which gives the plaintiff the option to accept a reduced damage award or conviction, or the court may order a new trial. Latin for “to send back, to remit.” The purpose of remittitur is to give a trial court the ability, with the plaintiff’s consent, to correct an inequitable damage award or verdict without having to order a new trial. 
 
 

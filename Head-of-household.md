@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Head of household refers to the primary person who provides for a family. The head of household provides practical support and maintenance to persons related to them by adoption, blood, or marriage who reside together; and such obligation is based on moral or legal responsibility.
 
 

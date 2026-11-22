@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Adjustment is a settlement, allowance, or deduction made on a debt or claim that has been objected to by a debtor or creditor in order to establish an equitable arrangement between the parties.  
 
 

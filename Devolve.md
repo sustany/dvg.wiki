@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Devolve is the term used when property is automatically transferred from one party to another by operation of law, without any act of either past or present owner. The most common example of devolve is acquiring property through inheritance. 
 
 

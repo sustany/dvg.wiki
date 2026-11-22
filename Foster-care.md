@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Foster care is a state-run system in which a minor child–called a foster child–is taken into state custody and placed in the care of state-licensed adults who are not the child’s parent or guardian. This might take the form of a group home or ward. Other foster children live in private homes with a foster family (foster parents, foster siblings, etc.) In either case, though caregivers owe a legal duty to foster children, legal custody lies with the state. As such, caregivers might be restricted in making some decisions for a foster child.
 
 

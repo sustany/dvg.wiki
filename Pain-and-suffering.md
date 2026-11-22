@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Pain and suffering refers to the physical discomfort and emotional distress that are compensable as noneconomic damages. It refers to the pain, discomfort, anguish, inconvenience, and emotional trauma that accompanies an injury. In New York, the term “pain and suffering” includes all items of nonpecuniary damages and includes the loss of enjoyment of life. Damages for the loss of enjoyment of life compensate for the frustration and anguish caused by the inability to participate in activities that once brought pleasure. 
 
 

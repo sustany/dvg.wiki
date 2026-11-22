@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Preponderance refers to the evidentiary standard necessary for a victory in a civil case.  Proving a proposition by the preponderance of the evidence requires demonstrating that the proposition is more likely true than not true.

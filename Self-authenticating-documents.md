@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Under Rule 902(a) of the Federal Rules of Evidence, an exception exists for a select group of documents where no authentication is required in order for the document to be admissible as evidence. Self-authenticating documents in which authenticity is not a prerequisite to admissibility include: (i) acknowledged documents (documents that are notarized or sworn under oath); (ii) newspapers or magazines; (iii) trade inscriptions; (iv) commercial papers or documents; and (v) public records or official records with proper certification.

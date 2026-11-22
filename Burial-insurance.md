@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Burial insurance is an insurance purchased to cover the cost of burial, cremation or other disposal of a deceased remains. Burial insurance can be defined as a type of life insurance: the paid-up capital is used to cover the costs of the funeral services and the cost of merchandise after a person dies. 
 
 

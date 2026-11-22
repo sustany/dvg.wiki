@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The United States Marshals Service (USMS) is a Department of Justice federal law enforcement agency charged with ensuring the effective operation of the federal judiciary. The President appoints a U.S. Marshal for each federal district.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A nonprofit corporation is a legal entity that has been incorporated under state laws to operate for purposes other than making profits.  The laws that govern the incorporation and operation of nonprofit corporations vary by state. A number of states have adopted, either in toto or in modified form, the Model Nonprofit Corporation Act, a model legislation developed by the Nonprofit Organizations Committee of the Business Law Section of the American Bar Association, while other states follow for-profit business law in this area.
 
 

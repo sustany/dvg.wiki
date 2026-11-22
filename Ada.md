@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Americans with Disabilities Act (ADA) is a civil rights law that prohibits discrimination against individuals with disabilities. It was signed into law on July 26, 1990, by President George H.W. Bush. The ADA is also falls under the purview of labor law, specifically disability law. The ADA is divided in three titles: 
 
 

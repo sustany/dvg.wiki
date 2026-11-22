@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Emerging growth company (EGC) is a category of issuer for which the disclosure and gun-jumping regulations are relaxed. 
 
 

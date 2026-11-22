@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Polygamy is the practice of having more than one spouse at the same time. Polygamy as a crime originated in the common law, and it is now outlawed in every state. In the United States, polygamy was declared unlawful through the passing of Edmunds Anti-Polygamy Act of 1882. 
 
 

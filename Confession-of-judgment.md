@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A confession of judgment is a legal device - usually a clause within a contract -  in which a debtor agrees to allow a creditor, upon the nonoccurrence of a payment, to obtain a judgment against the debtor, often without advanced notice or a hearing. These clauses may also require the debtor to waive their right to assert any defense against the entry of judgment or be represented by an attorney appointed by the creditor. 
 
 

@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The will execution ceremony is the procedure by which a testator makes known how they want their property to be handled after their death through their will.  The execution ceremony has formal requirements such as the signature, attestation and writing requirements. The will is valid only if these formalities are met.

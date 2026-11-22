@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Actual controversy is a constitutional requirement for courts to issue a declaratory judgment. The requirement stems from the Declaratory Judgment Act, 28 U.S.C. § 2201, which allows federal courts to issue declaratory judgments in the case of “actual controversy.” This statutory requirement in turn stems from the fact that Article III of the U.S. Constitution only provides for the judiciary to adjudicate “cases” and “controversies.” This requirement prevents the judiciary from ruling on moot disputes or issuing advisory opinions. 
 
 

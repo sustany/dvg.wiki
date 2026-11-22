@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Different treatment for similarly situated parties, especially when no legitimate reason appears to exist.  An employer who rejects all male applicants and hires the first female applicant with the same qualifications might be discriminating on the basis of gender.  The more repugnant the discrimination, the more likely it is to be found unlawful under the U.S. Constitution or some other law.

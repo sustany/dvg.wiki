@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 What is Wex?
 WEX is a collaboratively-edited legal dictionary and encyclopedia. It is intended for a broad audience of people, ranging from lawyers to law students to people who have no experience with the law! No doubt purists will be quick to point out the differences between a dictionary and an encyclopedia. We deliberately blur the distinction, as we are interested in providing objective, useful material in a range of formats. (See Why bother?.)
 Who can contribute?

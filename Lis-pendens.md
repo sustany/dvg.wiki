@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 1. Latin for “suit pending.”
 2. “Lis pendens” is construed to be the jurisdiction, power, or control which courts acquire over property involved in a suit, pending the continuance of the action, and until final judgment.
 3. A “lis pendens notice” is a notice recorded in a real property’s chain of title and is designed to enable interested third parties to discover the existence and scope of pending litigation affecting the title to or asserting a mortgage, lien, security interest, or other interest in real property. The notice warns all persons that any interests acquired during the pendency of the suit are subject to its outcome.

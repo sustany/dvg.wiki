@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Avowal is a declaration made by an attorney during the trial process. This is an open declaration by an attorney representing a party in a lawsuit, made after the jury has been removed from the courtroom, that requests the admission of particular testimony from a witness that would otherwise be inadmissible because it has been successfully objected to during the trial.
 
 

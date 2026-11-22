@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A personal representative is a person, appointed by will or the court, to administer the decedent's estate. The personal representative may be the executor, who is the person named as such in the decedent's will, or it may be the successor to the executor, or an administrator appointed by the court where the decedent died without a will naming an executor. The terms personal representative, executor, or administrator may be used by the court interchangeably. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Garnishment is a legal process that allows a third party to seize assets of a debtor. For example, a creditor, who can be a winning party in a suit or a creditor in a bankruptcy case, can acquire the wage of the debtorthrough the debtor’s employer.
 
 

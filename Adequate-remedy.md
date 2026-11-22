@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An adequate remedy is one that affords complete relief with reference to the particular matter in controversy, and which is appropriate given the circumstances of the case. An adequate remedy has also been described as a remedy that is complete, practical, and efficient, to the prompt administration of justice as is equitable relief. As such, the availability of an otherwise adequate remedy, typically monetary damages, precludes the grant of an injunction. 
 
 

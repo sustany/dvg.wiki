@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Caveat emptor is a common law doctrine that places the burden on buyers to reasonably examine property before making a purchase. A buyer who fails to meet this burden is unable to recover for defects in the product that would have been discovered had this burden been met. The phrase  “caveat emptor” is Latin for “let the buyer beware.”
 
 

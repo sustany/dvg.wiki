@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A pooled trust can refer to any type of trust that is combined with other assets and managed by the same entity. While potentially referring to investment strategies, pooled trust typically refers to trusts used to benefit those with low income or charities.
 
 

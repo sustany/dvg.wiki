@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An adoptive parent is a person who becomes the parent of a child through adoption. In order for an individual to become an adoptive parent, they must complete all the legal requirements necessary to adopt a child that is not related to them. The most important consideration in permitting an adoption are the interests of the child and the fitness of a person to adopt. 
 
 

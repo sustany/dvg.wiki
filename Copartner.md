@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A co-partner is an investor in a partnership. According to Section 202 of the “UPA” or Uniform Partnership Act, a person who receives a share of the profits of a business is generally presumed to be a partner in the business. When two or more persons carry on their own property into an association, this co-own, for-profit business will become a partnership. The “person” could be an individual, business corporation, nonprofit corporation, etc. The “business” includes every trade, occupation, and profession, according to UPA article 1 section 101. 
 
 

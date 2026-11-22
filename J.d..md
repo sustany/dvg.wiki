@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Juris Doctor (J.D.) is the professional degree that has been required to practice law in the United States in almost all states for decades. The degree usually requires three years of study involving a wide-range of subjects as set by the American Bar Association, and the J.D. is a professional degree, requiring a Bachelor degree in any subject prior to starting J.D. studies. In order to practice law, a student must complete their J.D. and pass the bar. However, in California, Vermont, Virginia, and Washington, a student may forgo law school if they go through an apprenticeship program for three to four years and pass other requirements, but very few lawyers do not go through a J.D. program even in these states today. 
 
 

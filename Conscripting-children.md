@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Conscripting is the act of enlisting individuals into the armed forces. Conscripting children is a war crime punishable by the International Criminal Court (ICC). The crime has the following elements:
 
 

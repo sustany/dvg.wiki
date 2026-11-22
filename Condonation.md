@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Condonation is commonly a defense argument made by a person (complainant), who had previously either forgiven or ignored an act about which he/she is now legally complaining. The law governing condonation may vary state to state, but generally it is an act to forgive one’s spouse who has committed an act of wrongdoing that would constitute  grounds for divorce in a marriage. Condonation is often used as a defense to a divorce. 
 
 

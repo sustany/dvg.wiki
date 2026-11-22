@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Free on board, often abbreviated as “F.O.B.,” applies to the sale of goods and indicates that purchased property will be placed on board a vessel for shipment at a designated place without expense to the buyer for packing, potage, cartage, etc. At this point, the legal title, the rights that come with that title, and risk of loss passes from seller to buyer. Usually this designated location is a transportation depot. 
 
 

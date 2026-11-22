@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Daubert standard is the standard used by a trial judge to assess whether an expert witness’s scientific testimony is based on scientifically valid reasoning which can properly be applied to the facts at issue. The standard is applied after a *Daubert* motion to strike, a motion in limine, is filed before or during trial to exclude the presentation of unqualified evidence to the jury. It must also be noted that the courts have held that the Daubert standard governing admissibility of expert testimony is procedural and, thus, applies retroactively.
 
 

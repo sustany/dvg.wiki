@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A less serious crime that is necessarily committed during the perpetration of a greater crime because the lesser crime contains some of the same elements of the greater crime. The greater crime cannot be proven unless all of the elements of the lesser crime are proven. For example, trespassing is a lesser included offense of the crime of burglary. See, e.g. Carter v. United States, 530 U.S. 255 (2000).

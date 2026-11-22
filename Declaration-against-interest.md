@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Declaration against interest is a statement made by a declarant who is unavailable that is against the declarant’s pecuniary, proprietary, or penal interest when it was made. A statement against interest is admissible as an exception to the hearsay rule according to the Federal Rules of Evidence 804(b)(3) and similar state laws. The general rule against hearsay prevents out of court statements being used in court because these statements may be untrustworthy. Evidentiary rules allow an exception for a declaration against interest under the reasoning that a person would rarely say something that would be against their interests unless it were true. Policymakers allow this exception because they find the greater trustworthiness of these statements justify their use because they often can be key to cases where a witness is unavailable. 
 
 

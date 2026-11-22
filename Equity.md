@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In law, the term "equity" refers to a particular set of remedies and associated procedures involved with civil law. These equitable doctrines and procedures are distinguished from "legal" ones. While legal remedies typically involve monetary damages, equitable relief typically refers to injunctions, specific performance, or vacatur. A court will usually award equitable remedies when a legal remedy is insufficient or inadequate. For example, courts will generally award equitable relief for a claim which involves a particular or unique piece of real estate, or if the plaintiff requests specific performance.
 
 

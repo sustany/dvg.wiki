@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Limited Liability Company (LLC) is a non-incorporated business organization that retains elements of both partnerships and corporations. The LLC form allows a lot of flexibility in arranging the organizations to the specific needs of its investors. An LLC can be composed of members that each own and control equal parts of the business, or an LLC can be managed by some members with different control and profit allocations among all the members. Also, an LLC can receive pass-through taxation like partnerships or may choose corporate taxation should it be preferred. While retaining this flexibility, the investors in an LLC have limited personal liability in the business.
 
 

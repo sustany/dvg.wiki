@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A dog sniff inspection can be helpful in investigations because trained dogs are sensitive to smells and can identify suspicious objects more easily than humans. Whether a dog sniff inspection constitutes a search or seizure under the Fourth Amendment depends on whether there is a reasonable expectation of privacy intruded by the inspection. Dog-sniff inspection of items in public does not constitute a search or a seizure under the Fourth Amendment so long as the dog is lawfully present at the scene and the conduct is proper. Following this principle, inspection of containers, packages, lockers or vehicle exteriors can be properly conducted without a warrant or probable cause.
 
 

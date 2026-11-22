@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Patient Protection and Affordable Care Act of 2010 (PPACA) (also known as the Affordable Care Act (ACA) or “Obamacare”) was a major piece of healthcare legislation that intended to decrease the costs of healthcare and increase access to lower income individuals. Some of the most famous provisions of the ACA included: creating federal and state health insurance exchanges, creating an individual mandate requiring most individuals to have insurance or face fines, subsidizing individual plans for those with incomes below 400% of the federal poverty level, requiring large employers to provide healthcare coverage, and increasing Medicaid coverage to individual with incomes up to 133% of the federal poverty level. 
 
 

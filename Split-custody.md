@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Split custody is a custody arrangement that involves multiple children and awards sole custody divided between the two parents. In some cases, the children live permanently with one parent. In others, the children rotate living with each parent in equal amounts. Split custody is generally disfavored by judges because it's generally not considered beneficial to split up siblings. As such, split custody is the least common type.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Maim means to inflict serious bodily injury on someone resulting in permanent damage. Originally, in English common law it meant to cut off or permanently disable a part of the body such as an arm, leg, hand, or foot.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In personam, literally translating to “*against the person*,” refers to courts' power to adjudicate matters directed against a party. In personam jurisdiction is one of the two forms of personal jurisdiction with the other being in-rem jurisdiction.
 
 

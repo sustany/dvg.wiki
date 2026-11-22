@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Mapp v. Ohio* was a 1961 landmark Supreme Court case decided 6–3 by the Warren Court, in which it was held that Fourth Amendment’s protection against unreasonable searches and seizures applied to the states and excluded unconstitutionally obtained evidence from use in state criminal prosecutions. This decision overruled *Wolf v. Colorado* and reversed the conviction of appellant Dollree Mapp.
 
 

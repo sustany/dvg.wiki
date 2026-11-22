@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Gross negligence is a lack of care that demonstrates reckless disregard for the safety or lives of others, which is so great it appears to be a conscious violation of other people's rights to safety. Gross negligence is a heightened degree of negligence representing an extreme departure from the ordinary standard of care. Falling between intent to do wrongful harm and ordinary negligence, gross negligence is defined as willful, wanton, and reckless conduct affecting the life or property or another. 
 
 

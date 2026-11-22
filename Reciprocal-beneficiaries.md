@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Reciprocal Beneficiaries is a status in the state of Hawaii which grants two individuals certain privileges akin to but falling short of marriage. Hawaii Revised Statute § 572C–1 states that the purpose of granting reciprocal beneficiary status is “to extend certain rights and benefits which are presently available only to married couples to couples composed of two individuals who are legally prohibited from marrying under state law.” § 572C–2 states that the intended beneficiaries of this law are individuals who have “significant personal, emotional, and economic relationships with another individual yet are prohibited be legal restrictions from marrying,” and gives the example of “a widowed mother and her unmarried son.” § 572C–4 creates five requirements that must be met for two individuals to enter into agreement to become reciprocal beneficiaries:
 
 

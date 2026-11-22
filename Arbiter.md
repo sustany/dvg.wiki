@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An arbiter is a person that has the legal authority to decide disputes. The arbiter’s decisions are made based on the rules of law and equity. This is distinguishable from an arbitrator, who is not bound to follow substantive law when making their decisions, but rather is able to use their own discretion to come up with a decision according to the judgment of a reasonable person. Arbitrators are also restricted as they can only decide disputes that arise in the form of arbitration, whereas an arbiter can decide disputes outside of arbitration. Because arbiters are able to work on disputes in arbitration, they may sometimes be referred to as “arbitrators.”
 
 

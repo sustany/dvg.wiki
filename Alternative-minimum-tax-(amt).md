@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Alternative minimum tax (AMT) can be defined as a tax mechanism that calculates taxable income after certain deductions and tax preferences are made. The AMT is imposed in addition to the regular income tax for certain individuals, estates and trusts. 
 
 

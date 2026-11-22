@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Trial judge is the judge of a trial court. Cases must be heard by the trial judge before reaching appellate courts. The trial judge will decide motions to dismiss, rule on whether evidence is admissible or not, empanel the jury, preside over the trial, and decide questions of law. At a bench trial, the trial judge will even decide questions of fact, delivering summary judgment in a civil case or a verdict in a criminal case. Litigants generally have a right to appeal decisions of the trial judge, however. 
 
 

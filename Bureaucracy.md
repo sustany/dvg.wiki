@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Bureaucracy is a term composed of bureau (meaning "writing desk" in old French) and -cracy (meaning "power" in Latin). A bureaucracy is a form of work organization. The historical meaning of the term refers to a body of non-elected government officials, but is nowadays understood as an administrative system used by corporations and public institutions. 
 
 

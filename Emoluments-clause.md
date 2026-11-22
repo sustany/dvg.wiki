@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Also known as the Title of Nobility Clause, Article I, Section 9, Clause 8 of the U.S. Constitution prohibits any person holding a government office from accepting any present, emolument, office, or title from any "King, Prince, or foreign State," without congressional consent. This clause is meant to prevent external influence and corruption of American officers by foreign States. A similar provision was included in the Articles of Confederation, applicable to both federal and state officers. The language of the modern clause, however, suggests that only federal government officials are prohibited from accepting any emoluments.
 
 

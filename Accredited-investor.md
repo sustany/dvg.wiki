@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Under federal law, an accredited investor is a special kind of investor that due to certain special circumstances or qualities - as the ones indicated in Rule 501 of Regulation D - is allowed to purchase or be offered to purchase unregistered securities. This is an exemption, as under federal securities law, no securities may be sold or offered for sale unless they are registered or unless there is an exemption.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Filibuster refers to the use of extreme tactics to delay action, especially in a legislative body. A filibuster often takes the form of continuous speeches on the floor of the legislative body, with the group opposing a final vote indicating their intent to speak indefinitely. Filibusters can take other forms depending on the situation, such as proposing endless amendments that extend debate endlessly. If a filibuster has been used, the group seeking a vote on the proposal then has to decide whether to drop the proposal, make agreements with the opposition, or pursue a procedural way to cut off debate.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An open-ended loan is a loan that does not have a definite end date. Examples of open-ended loans include lines of credit and credit cards. The terms of open-ended loans may be based on an individual’s credit score.
 
 

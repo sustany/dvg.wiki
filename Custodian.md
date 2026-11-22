@@ -1,3 +1,13 @@
+Custodian take possession of assets owned by other person(s).
+
+---
+
+*Definition above: original text of this project, last edited March 11, 2021 (commit 28f19d3).*
+
+### Imported reference text
+
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A custodian is a person having charge of something. Some common uses of the term “custodian” in a legal sense include:
 
 
@@ -6,5 +16,3 @@ A custodian is a person having charge of something. Some common uses of the term
 	+ receiver or trustee of any of the property of the debtor, appointed in a case or proceeding not under this title;
 	+ assignee under a general assignment for the benefit of the debtor’s creditors;
 	+ or trustee, receiver, or agent under applicable law, or under a contract, that is appointed or authorized to take charge of property of the debtor for the purpose of enforcing a lien against such property, or for the purpose of general administration of such property for the benefit of the debtor’s creditors.
-
-

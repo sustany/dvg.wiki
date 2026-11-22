@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An investor is an individual (or entity) that takes a risk in order to realize future benefits. Such benefits are referred to as the "return" on investment. Often, the term "investor" is used in the context of business and finance, where it refers to someone who allocates capital in "investments" with the expectation that the investment will become more valuable in the future. The defining quality of an investor is the assumption of risk; in investing, an investor invariably faces the possibility of losing some or all of her initial investment. Without risk-taking, there is no investing. According to the famous investor Warren Buffet, investing is the "laying out money now to get more money back in the future." Accordingly, an investor is an individual or entity that does the "laying out" of money.
 
 

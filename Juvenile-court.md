@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A juvenile court is a court that handles cases involving crimes committed by children, or cases involving the health or welfare of children. Every state has a juvenile system in place. Juvenile courts and their subject matter jurisdiction are created by state statute, and in most jurisdictions juvenile proceedings occur in separate courtrooms from traditional proceedings and are presided over by judges who only hear juvenile cases. The public is usually barred from these proceedings to protect the privacy of involved children. Judges typically decide juvenile cases, as only a few states provide for juvenile jury trials on rare occasions. The Supreme Court held in *McKeiver v. Pennsylvania* that the constitutional right to a jury trial only belonged to adults. 
 
 

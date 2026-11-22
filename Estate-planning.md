@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Estate planning is the process by which an individual or family arranges the transfer of assets in anticipation of death. An estate plan aims to preserve the maximum amount of wealth possible for the intended beneficiaries and flexibility for the individual prior to death. A major concern for drafters of estate plans is federal and state tax law.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Government Accountability Office (GAO), previously called the Government Accounting Office, is the administrative agency responsible for ensuring the funds appropriated by Congress are spent for the purposes provided by Congress.
 
 

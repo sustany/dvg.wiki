@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A petition that asks an appellate court to grant a writ of certiorari.  This type of petition usually argues that a lower court has incorrectly decided an important question of law, and that the mistake should be fixed to prevent confusion in similar cases.

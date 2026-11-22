@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 AB trust (also called a bypass trust or a credit shelter trust) is a tool used by well-off married individuals to legally maximize their estate tax exemptions. 
 
 

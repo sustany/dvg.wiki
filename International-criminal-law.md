@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *International criminal law* is a field of international law that seeks to regulate the behavior of states, organizations and individuals operating across national boundaries in commission of international crimes.  International criminal law also regulates the commission of grave crimes occurring on the territory of sovereign states where those crimes constitute genocide, crimes against humanity, war crimes, or other violations of jus cogens norms. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A credit default swap (CDS) is a type of derivative contract in which two parties exchange the risk that some credit instrument will go into default. The buyer of a CDS agrees to make periodic payments to the seller. In exchange, the seller agrees to pay a lump sum to the buyer if the underlying credit instrument enters default.  
 
 

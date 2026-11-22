@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Contract zoning is making a deal with a governing body to be granted exemptions to a zoning code. It was originally considered illegal, but the concept has evolved into two versions.
 
 

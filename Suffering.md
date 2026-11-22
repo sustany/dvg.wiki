@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Suffering is the pain, hurt, inconvenience, embarrassment, and inability to perform normal activities because of injury, for which a person injured by another person’s negligence or wrongdoing may recover general damages. It is usually in the combination of pain and suffering. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Liability if several defendants, each accountable for the whole damage caused by the cumulative effect of the breach of duty by each defendant. Defendant that paid all the plaintiffs damages may obtain contribution from other defendants. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In a divorce case, the court divides all property owned by spouses into two categories according to its state law: 1) marital property owned between spouses, and 2) separate property of each spouse.
 
 

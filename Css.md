@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Reno v. Catholic Social Services, Inc.(CSS) is a case from the Ninth Circuit and U.S. Supreme Court where the Circuit court upheld an Immigration and Naturalization Service (INS) regulation that required illegal immigrants to obtain INS approval before leaving the United States even for a brief, casual, and innocent absence. (Read the Ninth Circuit opinion here.) The Supreme Court case struck down the class action suit for not being ripe because the regulations did not affect the parties’ rights enough individually or cumulatively.
 
 

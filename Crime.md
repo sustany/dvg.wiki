@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A crime is behavior that is punishable as a public offense. The elements of a crime generally come from statutes, but may also be supplied by the common law in states where the criminal common law still carries force.  
 
 

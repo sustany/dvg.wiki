@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An altered form of the Norman French language, arising in England after the Norman conquest of 1066.  It became the main language of the English legal system and remained in heavy use for several centuries - until its gradual replacement by Law Latin and English.

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Shall is an imperative command, usually indicating that certain actions are mandatory, and not permissive. This contrasts with the word “may,” which is generally used to indicate a permissive provision, ordinarily implying some degree of discretion.
 
 

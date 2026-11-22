@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A witness is someone with firsthand knowledge of an event, or a person who sees a second person sign a document, then adds their own signature confirming (or attesting) that the first signature is genuine.
 
 

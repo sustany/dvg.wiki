@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An emancipated minor is a minor who has been judicially emancipated from their parents, or has reached the age of majority and is therefore free from the custody and control of their parents. Such individuals are expected to support and care for themselves.
 
 

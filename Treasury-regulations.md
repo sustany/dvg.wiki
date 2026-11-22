@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Regulations that interpret the Internal Revenue Code are compiled under Title 26 of the Code of Federal Regulations. These regulations are generally issued by the United States Department of the Treasury.

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A person’s peer is someone who is equal to that person, generally of a similar age, social status, or the like. Peer can also refer to someone in the same profession as another person. For example, many experiments, studies, or articles in certain fields are required to be peer-reviewed to be deemed credible. Rather, the work must be reviewed by other experts in a given field to ensure that its purported results are accurate.  
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A certificate of organization, also known as articles of organization is a document that must be filed in order to establish a status of a Limited Liability Company (LLC). The certificate of organization must include information such as the name of the entity, the general purpose of the entity, its main place of business, the name and addresses of its agents. 
 
 

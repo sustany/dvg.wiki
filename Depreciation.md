@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Depreciation refers to the reduced value of something over time due to wear and tear. Many items, from appliances to major construction machinery, lose value over time and eventually must be replaced. 
 
 

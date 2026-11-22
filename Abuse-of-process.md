@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Abuse of process is a common law tort that involves the misuse of legal process(es) for an ulterior purpose. Abuse of process is one of several actionable offenses aimed at discouraging bad-faith litigation attempts. Indeed, courts hold the authority to sanction parties for bringing frivolous action, and parties also have a right to action under the claim of malicious prosecution. 
 
 

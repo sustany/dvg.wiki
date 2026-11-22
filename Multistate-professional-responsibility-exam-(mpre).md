@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Multistate Professional Responsibility Exam, also known as the MPRE, is a professional examination consisting of 60 multiple choice questions. The MPRE tests law students on their knowledge and understanding of the ethics of appropriate attorney conduct. Applicants are given 120 minutes to answer all 60 questions.
 
 

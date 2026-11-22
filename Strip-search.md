@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A strip search is an inspection of a naked person. Strip searches are generally improper unless supported by probable cause. When determining the reasonableness and legitimacy of a strip search, the court will consider the totality of circumstances to see whether a strip search is necessary to reveal evidence otherwise unobtainable to justify the intrusion of personal rights. Factors like the scope of the search, the place and the manner in which the search was conducted are generally taken into account.

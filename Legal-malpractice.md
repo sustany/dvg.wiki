@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Legal malpractice means that the lawyer breached their duty of care to the client and the client was harmed as a result. For example, in New Jersey, a cause of action for legal malpractice requires: “(1) the existence of an attorney-client relationship creating a duty of care by the defendant attorney, (2) the breach of that duty by the defendant, and (3) proximate causation of the damages claimed by the plaintiff” (*Alevras v. Tacopina*).
 
 

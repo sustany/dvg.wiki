@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Generally, margin, or profit margin, is the difference between a product or service’s selling price and the cost of production. See Investopedia. For example, if you pay 50 cents for a pencil and sell it for a dollar, your margin is 50%.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An accessory-after-the-fact is someone who assists 1) someone who has committed a crime, 2) after the person has committed the crime, 3) with knowledge that the person committed the crime, and 4) with the intent to help the person avoid arrest or punishment. An accessory after the fact may be held liable for, among other things, obstruction of justice.
 
 

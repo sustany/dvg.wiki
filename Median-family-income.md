@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Median family income refers to the figures published by the U.S. Census Bureau each year. The figures include the U.S. median household income, the median household income and Gini index of each state and Puerto Rico, the median household income of the most populous metropolitan areas, and the median household income of selected characteristics (ethnics and age).
 
 

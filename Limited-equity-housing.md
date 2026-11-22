@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A limited equity housing (also known as LEHCs) is a special form of residential arrangement that is managed by a nonprofit cooperative corporation. The arrangement usually puts restriction on the amount of equity that a member may earn upon resale of the unit to preserve its affordable price.
 
 

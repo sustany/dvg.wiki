@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Court held in *Waters-Pierce Oil Co. v. Texas*, 212 U.S. 86 (1909), that States, through their police powers, have the authority to punish crimes; The Supreme Court can only interfere with state legislation if fines are grossly excessive.
 
 

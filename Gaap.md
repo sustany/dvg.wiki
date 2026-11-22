@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 GAAP stands for Generally Accepted Accounting Principles and refers to the standard accounting rules regarding the preparation, presentation, and reporting of financial statements in the United States. Unlike the international standard, IFRS, GAAP authorizes the use of both first in first out (FIFO) accounting and last in first out (LIFO) accounting.
 
 

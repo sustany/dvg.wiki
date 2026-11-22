@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Clean Water Act (CWA), encoded in 33 U.S.C. Chapter 26, is a landmark piece of legislation in the field of environmental law designed to prevent and repair water pollution in the United States. The Environmental Protection Agency, authorized by the CWA, uses two methods to protect the quality of water: monitoring water quality standards, and controlling discharge from point sources. 
 
 

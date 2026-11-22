@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Utter means to speak, articulate or issue (as in a forged document). Some common usages of the term “utter” in a legal sense include: 
 
 

@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Loosely, all information that is publicly available before someone claims to invent something.  Patents are only allowed for things that are novel and nonobvious.  If the prior art contained a description of the supposed invention, it usually cannot be novel.  If the prior art contained enough information that the invention would have been obvious to someone of ordinary skill in the relevant field, a patent also cannot issue.  *See* 35 U.S.C. §§ 102(a), 103(a).

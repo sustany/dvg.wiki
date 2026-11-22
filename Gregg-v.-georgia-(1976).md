@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Greg v Georgia* is a U.S. Supreme Court case in which it was held that death penalty for murder was not in and of itself a cruel and unusual punishment prohibited by the Eighth and Fourteenth Amendments. It was held that the Eighth Amendment has to be interpreted in a dynamic and flexible manner to conform with evolving standards of decency. The Court also ruled that the character of the defendant was to be considered when deciding whether to impose the death penalty to ensure that such a punishment is not disproportionate. 
 
 

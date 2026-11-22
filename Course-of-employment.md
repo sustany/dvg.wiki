@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 “The course of employment” generally arises when determining whether an injury caused by an accident is compensable under a workers’ compensation system. The accident must “arise out of employment” and occur “in the course of employment.”
 
 

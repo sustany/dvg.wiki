@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Assignee is a person to whom a right is transferred by the person holding such rights under the transferred contract (the “assignor”).  The act of transferring is referred to as “assigning” or “assignment” and is a concept found in both contract and property law. 
 
 

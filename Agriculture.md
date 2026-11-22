@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Agriculture refers to the acts of farming and raising livestock. Activities that fall within agriculture include soil preparation, seed planting, crop harvesting, gardening, viticulture (growing grapes), apiculture (bee-raising), dairying, poultry, and ranching. Generally, laws grouped under the heading "agricultural law" relate to these activities as they are carried out in a commercial setting.
 
 

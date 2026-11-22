@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Fornication–now more commonly referred to as premarital sex–is when two unmarried individuals engage in sexual intercourse. Traditionally, laws against fornication referred specifically to heterosexual couples, as separate laws governed homosexual relations. Further, some jurisdiction’s fornication laws hinged only on a woman’s marital status, with no consideration given to a man’s. In these jurisdictions, intercourse between a married man and an unmarried woman would be fornication whereas intercourse between a married woman and an unmarried man was adultery.
 
 

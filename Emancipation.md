@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Emancipation is an act by which a person who was once under the authority of another is set free from that authority. In modern times, this is generally referencing a minor. Historically, this would also include slaves. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 De facto corporation refers to the legal recognition of a corporation, even if the articles of incorporation for a corporation are not properly filed. In other words, a corporation may be said to have de facto corporate status by inadvertently failing to fully satisfy all legal requirements for the creation of corporate existence, but has exercised corporate powers in good faith. To be granted de facto corporation status, three basic requirements must be met:
 
 

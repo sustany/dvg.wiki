@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A uniform act that, as of September 11, 2009, has been adopted by every state except Massachusetts and Vermont and is the vehicle through which foreign child custody judgments are enforced.  The act is designed to prevent jurisdictional forum shopping  based upon a favorable child custody award.  The act provides a mechanism to obtain and enforce custody and visitation orders across state lines.  It protects child abuse victims and victims of domestic violence.

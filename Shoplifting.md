@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Shoplifting is generally defined as the unauthorized removal of merchandise from a store without paying for it, or intentionally paying less for an item than its sale price. However, shoplifting can include carrying, hiding, concealing, or otherwise manipulating merchandise with the intent of taking it or paying less for it. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Subordination is the act or process by which one person or creditor’s rights or claims are ranked below those of others, dealing with the distribution priority of debts between creditors.
 
 

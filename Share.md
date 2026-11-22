@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A specific portion of money or other capital.  Business partners usually contribute a specific share of capital to their partnership, and are then owed a share of the profits.  Corporations can also issue shares of capital stock to increase the size of their budget; corporate shareholders then own a portion of the corporation, along with a right to vote and receive their portion of dividends.

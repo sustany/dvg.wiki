@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A custodial parent is the parent that lives with and cares for their minor child for all (sole physical custody) or most (primary physical custody) of the time. This contrasts with the noncustodial parent, who might have the child on a limited basis or only have visitation rights. Some parents split physical custody equally in a joint custody arrangement, in which case both would be considered custodial parents. This type of arrangement can be made informally by the agreement of both parents or through the courts in a custody lawsuit.
 
 

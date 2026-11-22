@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A schedule is a document that contains a written list, an inventory, a detailed explanation, or otherwise of a given matter. Schedules are commonly attached to another main document, such as a contract or form. For example, a schedule of a contract may contain a list of assets relevant to that contract. A tax form may include a schedule in which the person completing it may provide further information required thereunder.
 
 

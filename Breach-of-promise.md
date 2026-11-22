@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Breach of promise, although not actionable in most jurisdictions, is a breach of a promise to marry another; in other words, it is a broken engagement. It is a tort against the breaching party. The principle of breach of promise treats the promise to marry as an enforceable contract which may entitle the non-breaching party to receive damages. However, such an action has been barred in most of the jurisdictions and does not give rise to a valid cause of action.
 
 

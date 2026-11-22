@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The First Amendment's Establishment Clause prohibits the government from making any law “respecting an establishment of religion.” This clause not only forbids the government from establishing an official religion, but also prohibits government actions that unduly favor one religion over another. It also prohibits the government from unduly preferring religion over non-religion, or non-religion over religion.
 
 

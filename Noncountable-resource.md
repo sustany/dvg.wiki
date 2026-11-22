@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Medicaid rules permit some resources to be excluded that would otherwise be counted for purposes of determining Medicaid eligibility . A resource is money as well as something that you own and can turn into cash and is defined in  42 USC §§ § 1382b and 1396p(g). Examples of resources are property, stocks, bonds, and bank accounts.  The value of your resources is one of the factors that determines whether you are eligible for SSI benefits.  However, not all resources count for SSI and those are considered non-countable resources.  Some examples of non-countable resources are:
 
 

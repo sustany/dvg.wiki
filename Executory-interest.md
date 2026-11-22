@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An executory interest is a future interest in a transferee that must either divest the prior estate or spring out of the grantor to become possessory. Executory interests are non-vested interests and are subject to the Rules Against Perpetuities.
 
 

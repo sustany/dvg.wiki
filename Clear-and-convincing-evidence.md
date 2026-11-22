@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 “Clear and convincing evidence” is a medium level burden of proof which must be met for certain convictions/judgments. This standard is a more rigorous to meet than preponderance of the evidence standard, but less rigorous standard to meet than proving evidence beyond a reasonable doubt. The clear and convincing evidence standard is employed in both civil and criminal trials.
 
 

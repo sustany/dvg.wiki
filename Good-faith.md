@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Good faith is a broad term that’s used to encompass honest dealing. Depending on the exact setting, good faith may require an honest belief or purpose, faithful performance of duties, observance of fair dealing standards, or an absence of fraudulent intent.
 
 

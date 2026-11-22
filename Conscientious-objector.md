@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A conscientious objector is a person who refuses to bear arms or serve in the military based on a matter of conscience; rather, on moral, ethical, or religious grounds. In the United States, conscientious objections were raised in response to military conscription (the “draft”). Successful claims of conscientious objection freed the claimant from combatant service and training, usually mandating alternative service for those individuals. Unsuccessful claimants who still refused their call to service could be imprisoned.
 
 

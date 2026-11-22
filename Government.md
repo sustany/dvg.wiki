@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A government can be defined as the body, entity, invested with the power to manage a political unit, organization or more often, a State. Government, from the Latin locution *gubernare* - means steer a ship/vessel  - describes the governing authority in charge of running a State. That governing body is oftentimes constituted by officials, ministers forming an active agency invested with the executive power and responsible for the direction and supervision of public affairs. 
 
 

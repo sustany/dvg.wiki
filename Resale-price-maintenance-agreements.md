@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Resale Price Maintenance Agreements or (RPM) are arrangement where resellers agree that they will sell product or products at certain prices at or above price floor (minimum RPM) or at or below a price ceiling (maximum RPM). 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Lapse is the termination of a right, interest, duty or obligation as a result of the passage of time, or failure of a condition, or a change in circumstance.
 
 

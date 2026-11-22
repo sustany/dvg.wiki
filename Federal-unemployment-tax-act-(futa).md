@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Federal Unemployment Tax Act (FUTA) was the bill passed in 1939 that established a payroll tax to fund unemployment benefits. The tax is 6% of the first $7,000 that each employee makes in a year, and the employer is responsible for all of the tax unlike similar payroll taxes. For example, if XYZ Co. paid Tina $20,000, Jerry $7,000, and Patricia $5,000 last year, XYZ Co. would owe taxes of $420 for Tina (maximum $7000\*6%), $420 for Jerry, and $300 for Patricia ($5000\*.06). There are exceptions for some wages that do not fall under FUTA such as income from a deceased spouse or wages from a 501(c)(3) organization. 
 
 

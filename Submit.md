@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Submit means to commit to the discretion or judgment of another, or to present for determination. The most common uses of the term “submit” in a legal sense include: 
 
 

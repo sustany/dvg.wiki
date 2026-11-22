@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Under Rule 36 of the Federal Rules of Civil Procedure, as part of discovery, a party may serve upon any other party a written request to admit the truth of matters set forth in the request or to admit the genuineness of described documents. The main purpose behind this rule is to authenticate information, and once a party provides information, it is binding.

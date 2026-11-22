@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Business expenses are the operating costs of a business. Whether a given cost qualifies as a business expense is relevant because business expenses are tax deductible while other forms of expenses are not. To qualify as a business expense, the cost must be ordinary, accepted and common in that business' trade and necessary, appropriate, and useful in operating the business.
 
 

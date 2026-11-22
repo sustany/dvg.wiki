@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Model Penal Code presents a distinct formulation of the insanity defense.  Under this test, an individual is not liable for criminal offenses if, when he or she committed the crime or crimes, the individual suffered from a mental disease or defect that resulted in the individual lacking the substantial capacity to appreciate the wrongfulness of his or her actions or to conform his or her actions to requirements under the law.

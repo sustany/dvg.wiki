@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A call option (often shortened to call) is a contract that allows its owner to buy an asset or service from the seller at a certain price until a certain date. The buyer never has to purchase the assets, and the option will terminate at the specified date. People pay for call options because they offer chances of profit or safety in price, and a seller benefits if the assets sold fall in price after selling the call option.
 
 

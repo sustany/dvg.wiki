@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Inherent authority refers to an agent's power to act on behalf of a principal, even though that power has not been specifically or implicitly granted by the principal. This type of authority arises only in situations where it is necessary for the agent to fulfill the actual authority that has been granted by the principal. 
 
 

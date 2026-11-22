@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Rules requiring people receiving welfare benefits to move towards employment in order to get their benefits. Recipients who fail to do so often face sanctions including the loss of benefits for a period of months.

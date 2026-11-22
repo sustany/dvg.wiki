@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Grievances are formal complaints or accusations of a violation of workplace contract terms or labor policy, filed by an employee or group of employees who feel negatively impacted by the employer. A grievance may be related to issues such as working conditions, pay, benefits, or treatment by supervisors or colleagues. Grievances can be filed for contract violations or for violations of the collective bargaining agreement among other policy violations. 
 
 

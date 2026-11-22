@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A real estate broker is a person who has obtained a professional license to directly act as an intermediary in the business of selling, buying, and renting real estate such as houses, buildings, and offices. The main difference between a real estate agent and a real estate broker is that brokers have obtained a higher-level license. This license enables brokers to either practice independently or have real estate brokerage firms that hire other real estate agents to work under the supervision of the brokers.
 
 

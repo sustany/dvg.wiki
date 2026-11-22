@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Account stated refers to a document summarizing the amount a debtor owes a creditor. An account stated is also a cause of action in many states that allows a creditor to sue for payment. In many business contexts, creditors and debtors have several transactions occurring that involve frequent billing, and in these cases, the parties agree to credit and bill the other instead of signing contracts for each transaction. The creditor often sends the debtor an account stated, summarizing the amount that creditor claims the debtor owes at a point in time. If an account-stated relationship has been established, the debtor must either pay the debt or challenge the charges within a “reasonable” time.
 
 

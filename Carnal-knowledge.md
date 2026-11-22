@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Carnal knowledge is sexual intercourse between two people, typically requiring at least some slight penetration. Carnal knowledge is a necessary element of many sex crimes such as rape, child molestation, or consensual sexual relations with someone below the age of consent (i.e statutory rape). 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A claim is "ripe" when the facts of the case have matured into an existing substantial controversy warranting judicial intervention.  Article III, Section 2, Clause 1, of the U.S. Constitution requires federal courts to decide only actual cases and controversies.  The requirement that a claim be ripe for judicial review is an issue of subject matter jurisdiction closely related to the "standing" requirement.   
 
 

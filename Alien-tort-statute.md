@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Alien Tort Statute ("ATS"; also known as the Alien Tort Claims Act) is a common name for 28 U.S.C. § 1350. The ATS grants federal district courts original jurisdiction over any civil action where an alien sues for a tort “committed in violation of the law of nations or of a treaty of the United States." Broadly speaking, it serves as a statutory instrument for gaining universal jurisdiction over violations of international law.
 
 

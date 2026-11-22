@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Covenants, conditions, and restrictions, commonly called “CC&Rs” are a set of rules governing the use of a certain piece of real estate in a given community.
 
 

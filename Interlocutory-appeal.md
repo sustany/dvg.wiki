@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The term “interlocutory” is used to indicate a lack of finality. An interlocutory appeal is an appeal of a non-final order issued during the course of litigation. 
 
 

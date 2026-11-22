@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In contract law, there must be consideration for the contract to be enforceable. In some contracts, this means that one party promises something in exchange for a performance from second party. The action of completing that performance fulfills the second party’s obligations in the contract. For example, one party may promise to pay another party $100 if a second party paints their house. The painting of the house is the performance required of the second party and doing so would complete their role in the contract. It is usually not necessary for the completed performance to be perfect; instead, the standard that must be met is substantial performance.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Indirect contempt of court is the violation of a court order outside the immediate presence of the court. Indirect contempt can either be civil or criminal and is also known as constructive contempt of court. 
 
 

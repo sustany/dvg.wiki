@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A mandatory injunction is issued when a court directs a person to perform certain acts, as opposed to prohibitory injunction, which seeks to preserve the status quo. The defendant named in a mandatory injunction must undo the wrong or injury that one has caused. Unless prevented by constitutional or statutory provision, a court may issue a mandatory injunction where the defendant’s encroachment on the plaintiff’s rights is immediate, intentional and repetitive.
 
 

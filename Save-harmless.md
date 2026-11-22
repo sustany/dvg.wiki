@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A save harmless clause, also known as a hold harmless clause, is a clause in a contract where one party promises not to hold the other party responsible if the other party causes some type of harm to the first party when performing the contract. Accordingly, the first party promising not to hold the other party responsible surrenders a potential claim or cause of action that might arise from the contract. 
 
 

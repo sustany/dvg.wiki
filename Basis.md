@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Under U.S. tax law, basis is the cost or value of an asset – used to determine equity or ownership for the purpose of tax assessment, exchange, or sale. It generally includes purchase price, taxes, transportation costs, and fees, and is increased or decreased based on what occurs to the property during its owner’s period of ownership in order to determine the owner’s adjusted basis. 
 
 

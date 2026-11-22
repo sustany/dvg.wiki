@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A cloud on title is a claim or encumbrance that affects the ownership of a property and can potentially discourage future parties from purchasing it. These claims or encumbrances can arise from easements or mortgages on the land, or they can arise from a defect in a deed or a lien that may yield title to a third party. Typically, these claims can be discovered through a title search. 
 
 

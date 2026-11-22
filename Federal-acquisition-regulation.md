@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Government contracts are subject to a multitude of regulations which govern acquisitions by executive branch agencies.  Foremost among these is the Federal Acquisition Regulation (FAR), which is codified in Parts 1 through 53 of Title 48, Chapter 1 of the Code of Federal Regulations.  The FAR controls most aspects of executive agency acquisitions, e.g. socioeconomic policy, competition requirements, exceptions to specific policies, and mandatory clauses to include in Government contracts. Much of the FAR is based on statutes like the Competition in Contracting Act or the Contract Disputes Act. The FAR is an overarching set of regulations that create uniform policies for Government contracts and acquisitions, but there are also many smaller sets of enforcing and supplemental regulations established for individual agencies.
 
 

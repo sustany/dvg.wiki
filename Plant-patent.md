@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Different from a tuber propagated plant or a plant found in an uncultivated state, a plant patent refers to a plant that is invented or discovered and asexually reproduced, and is granted patent by the USPTO. The patent lasts for 20 years from the date of filing the application. For other types of plants, such as seeds or genes, they can be protected under Utility Patents by the USPTO, as long as the plants have utility functions.
 
 

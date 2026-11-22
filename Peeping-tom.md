@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A person who peeps through a window, door, or other aperture of a building for the purpose of spying on people engaging in intimate activities, such as undressing or sexual acts. The term “peeping tom” may also include “video voyeurism,” which is where a person uses video or audio equipment to spy on people engaging in intimate activities.
 
 

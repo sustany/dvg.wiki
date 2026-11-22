@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Derivative work refers to a copyrighted work that comes from another copyrighted work. Copyrights allow their owners to decide how their works can be used, including creating new derivative works off of the original product. Derivative works can be created with the permission of the copyright owner or from works in the public domain. In order to receive copyright protection, a derivative work must add a sufficient amount of change to the original work. This distinction varies based on the type of work. For some works, just translating the work into another language will suffice while others may require a new medium. Overall, one cannot simply change a few words in a written work for example to create a derivative work; one must substantially change the content of the work. Along the same lines, a work must incorporate enough of the original work that it obviously stems from the original. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Dischargeable debt is debt that can be eliminated after a person files for bankruptcy. The debtor will no longer be personally liable for the debts and therefore has no legal obligation to pay discharged debt. In most cases, creditors are also unable to take collection action against the debtor if the debt has been discharged.
 
 

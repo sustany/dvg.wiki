@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The concept of “nonexempt property” appears in the context of Chapter 7 bankruptcy proceedings and refers to property of the debtor’s estate that does not qualify for a statutory exemption.  A debtor’s property is classified as nonexempt property “unless and until the debtor claims an exemption in some property, and then the property is only exempt to the extent of the value claimed or allowed; the exemptions do not operate automatically.”  Nonexempt property may be taken by the trustee and liquidated for the benefit of the creditors. Such property may also be seized by the creditors in the event of a judgment against the debtor.
 
 

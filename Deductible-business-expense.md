@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Deductible business expense is a very broad category of deductions allowed for businesses because the Internal Revenue Service (IRS) tries to tax business profits, not revenue. Deductible business expenses has been given a broad definition with courts allowing any expense that is “ordinary and necessary” for the producing income. Congress specifically decides that some expenses cannot be deducted or others must be done in a different way. Many expenses necessary for business operations such as those from driving to work cannot be deducted because of a specific code. Others like major equipment must be capitalized and depreciated over time. 
 
 

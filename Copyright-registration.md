@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Copyright registration is the process for filing a copyright with the U.S. Copyright Office created by § 408 of the Copyright Act of 1976. Registration consists of sending to the Copyright Office a copyright application, fee, and deposit of the work, which is separate from the deposit requirement in § 407 for the Library of Congress. 
 
 

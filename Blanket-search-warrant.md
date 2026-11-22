@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A blanket search warrant is a broad authorization from a judge that allows the police to search multiple areas for evidence without specifying exactly what they are looking for and seize everything found.
 
 

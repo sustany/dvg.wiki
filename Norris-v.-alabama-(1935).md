@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Norris v. Alabama (1935) is one of several cases decided by the U.S. Supreme Court in relation to the trial of the “Scottsboro Boys,” nine young African-American men, one of whom was Clarence Norris, who had been falsely accused and were tried for raping two white women.  In *Norris v. Alabama,* the Supreme Court overturned the Alabama Supreme Court in the Norris v. State decision, in which the court had found no abuse of discretion by the appellate court in dismissing Norris’s claim that his right to due process under the Fourteenth Amendment had been violated due to “long continued, systematic and arbitrary exclusion” of African Americans from the trial venire.
 
 

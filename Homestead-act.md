@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Homestead Act of 1862, signed into law by President Abraham Lincoln, gave all citizens who were heads of a family or 21 years old the ability to claim 160 acres of land in the “unsettled” West. If they lived on the land for five years and made improvements on it such as building a home and planting crops, the Homestead Act allowed them to keep the land after filing with the nearest land office for a nominal fee. 
 
 

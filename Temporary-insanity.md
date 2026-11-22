@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In a criminal trial, temporary insanity is a defense that can be raised to assert that, at the time of the commission of the offense, the defendant, as a result of severe mental disease or defect, was unable to appreciate the nature or wrongfulness of the defendant's acts. This defense is commonly used to contest the specific intent or mens rea required for certain offenses.
 
 

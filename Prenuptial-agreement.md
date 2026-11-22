@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A prenuptial agreement, also known as antenuptial agreement, premarital agreement, or prenup, is a contract entered into prior to marriage setting the terms for separation. In general, provisions that tend to unreasonably encourage divorce or separation are unenforceable on grounds of public policy.

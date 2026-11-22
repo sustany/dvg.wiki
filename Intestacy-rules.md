@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Intestacy Rules are rules for distributing property that belonged to someone who died intestate.  Intestacy rules usually take the form of sequential if-then statements that tell a probate court which heirs should be given priority in claiming the intestate decedent's property.
 
 

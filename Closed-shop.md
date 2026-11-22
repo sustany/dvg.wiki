@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A closed shop is an arrangement whereby a place of employment requires current membership in a specific union as a condition of employment. While initially permitted, the practice of closed shops has since been outlawed by the Taft-Hartley Act of 1947. 
 
 

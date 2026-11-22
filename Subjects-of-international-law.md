@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In Public international law, the subjects of international law traditionally included states.  Since the establishment of international criminal tribunals, individuals are also proper subjects of international law.  Other international actors include transnational corporations, nonstate actors, terrorist groups.  The regulation of these actors' activities in the international sphere is one of the most pressing concerns of contemporary international law.  *See* Christopher Joyner, *International Law in the 21st Century* 23-27 (2005).

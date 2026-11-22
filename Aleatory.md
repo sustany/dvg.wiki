@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 “Aleatory” means that something is dependent on an uncertain event, a chance occurrence. Aleatory is used primarily as a descriptive term for insurance contracts. An aleatory contract is a contract where performance of the promise is dependent on the occurrence of a fortuitous event. In a typical aleatory contract, one party performs an absolute act. The full consideration for this act is the other party’s promise to perform an act if a fortuitous event occurs. 
 
 

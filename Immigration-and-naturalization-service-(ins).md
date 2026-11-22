@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Immigration and Naturalization Service (INS) was established in 1933 by President Franklin D. Roosevelt, to consolidate and regulate border patrol activities, oversee enforcement, and to supervise the immigration process. At first, INS was under the U.S Department of Labor (DOL); then in 1940 it became an agency under the U.S Department of Justice (DOJ). In 2002, Congress passed the Homeland Security Act. Thus, starting in 2003, INS was ended and was replaced with Immigration and Customs Enforcement (ICE), Customs and Border Protection (CBP), and U.S. Citizenship and Immigration Services (USCIS).
 
 

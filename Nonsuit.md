@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Nonsuit is a judgment given against a plaintiff in which the court dismisses a case because the plaintiff either was unable to make an adequate showing or is unwilling to continue with the case.  A nonsuit may be voluntary or involuntary.
 
 

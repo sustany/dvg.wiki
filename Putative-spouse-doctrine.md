@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The putative spouse doctrine’s purpose is to protect the financial and property interests of a person who enters into a bigamous marriage believing in good faith that it is a valid marriage.   The person who is unaware his spouse is already married is called the “putative spouse.” In jurisdictions that recognize the putative spouse doctrine, the putative spouse will be entitled to marital property rights along with the legal spouse, that is, both spouses will share the property rights.

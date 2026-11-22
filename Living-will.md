@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A type of advance directive that lists a person's wishes about medical treatment in the event that the person cannot give informed consent or refusal.  A living will commonly includes specific directives on which life-sustaining measures can and cannot be used in cases of extreme disability without reasonable expectation of recovery.

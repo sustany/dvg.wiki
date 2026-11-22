@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Indecent exposure is the act of revealing one's genitals in public in a manner that is likely to offend others. Exposure is indecent under the law whenever a reasonable person would or should know that his act may be seen by others--for example, in a public place or through an open window--and that it is likely to cause affront or alarm. Indecent exposure is considered a misdemeanor in most states.
 
 

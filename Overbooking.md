@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Overbooking is the practice of intentionally accepting a number of reservations for a service to be rendered, such as a seat to travel on a commercial airline flight or a stay in a hotel room, which exceeds the maximum available capacity. Businesses assume that at any given time, some individuals will cancel their reservations and therefore overbook to both minimize waste in operation or maintenance costs and to maximize ridership or occupancy and profitability.
 
 

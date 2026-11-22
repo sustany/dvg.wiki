@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A business involves a natural person or entity performing an activity or trade with the intent of making a profit. The activity or trade may be commercial, industrial, professional, or otherwise. A business commonly involves providing goods or services for the public while operating at a profit.
 
 

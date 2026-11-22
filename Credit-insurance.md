@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Credit insurance is a policy of insurance purchased by a borrower to protect their lender from loss that may result from the borrower’s insolvency, disability, death, or unemployment. When a borrower who has credit insurance becomes insolvent, disabled, or deceased, their credit insurance company pays off their debt in order to protect the borrower’s credit or the borrower’s family from liability.   
 
 

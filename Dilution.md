@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In law, dilution refers to the use of a mark or trade name in commerce that is sufficiently similar to a famous mark that by association it confuses or diminishes the public's perception of the famous mark. For example, an appliance company may dilute the trademark of Apple by putting white apple logos on their appliances, confusing consumers as to whether Apple began creating completely new items. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Limited scope representation is when a lawyer agrees to take on only some part of a client’s matter. In the litigation context, attorneys providing limited scope representation must often file a notice with the court that they are representing the client only for a limited purpose. 
 
 

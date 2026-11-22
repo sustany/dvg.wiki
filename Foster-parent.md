@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A foster parent is an adult licensed by the state to care for a foster child(ren). Most foster parents provide temporary care after a child is removed from their home to do their parent or guardian’s abuse, neglect, or inability to provide adequate care. Foster children most commonly reunite with their parent or guardian after those underlying issues are resolved or find permanent placement with family members or non-relatives who previously knew the child. However, some foster parents adopt their foster children, which legally makes the child a part of the adoptive family while severing their legal relationship with the biological family.
 
 

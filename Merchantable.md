@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 “Merchantable” is equivalent to “marketable” or “sellable.” Goods are merchantable when they are of reasonable quality within expected variations and are fit for sale in usual course of trade, at usual selling price. Merchantable goods need not be outstanding or superior quality, they need only be fit for the ordinary purpose for which they are used.
 
 

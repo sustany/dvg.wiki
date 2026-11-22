@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Frolic and Detour is a phrase describing actions taken by an employee that fall in varying degrees outside of the scope of employment. Generally, a “detour” constitutes a minor departure from an employee’s duties but is still considered acting within the scope of employment, whereas a “frolic” would be a major departure from the scope of employment undertaken for that employee’s own benefit.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The term *willful* refers to acts which are intentional, conscious, voluntary, and designed to achieve a particular result. The meaning of the term “willful” depends on the context in which it is used. For example:
 
 

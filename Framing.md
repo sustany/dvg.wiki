@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Framing is the negotiation technique of presenting an offer in a more attractive way without changing its substantive terms. This is typically accomplished by presenting the context of a concept, an occurrence, a method, or a question in order to sway perceptions and produce the desired result or response. 
 
 

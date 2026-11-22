@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Cross Licensing refers to the cross-license agreement between patentees, entered into for purposes of avoiding litigation concerning conflicting patents. It helps preserve the financial incentives for inventors to commercialize their existing innovations and undertake new, potentially patentable research.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Third degree Instruction is an instruction given by a court to a deadlocked jury to encourage it to continue deliberating until it reaches a verdict. Also called Allen charge, dynamite charge, nitroglycerine charge, and shotgun charge. 
 
 

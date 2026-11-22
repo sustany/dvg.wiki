@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Someone is considered incompetent when they are unable to manage their own affairs due to mental incapacity (such as deterioration or psychosis) or sometimes due to a serious physical disability. Incompetence can be used to appoint a guardian or conservator to manage the affairs of the incapacitated person.
 
 

@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A school of thought advocating economic analysis of the law.  Examples include comparing the costs and benefits of alternative legal rules, searching for economic efficiency for individuals or society as a whole, and promoting new ideas such as efficient breach.

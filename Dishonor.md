@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Dishonor is the refusal to honor and pay an instrument (e.g. a check) that is presented for payment or settlement. A bank or other financial institution can choose to dishonor an instrument if the institution has a valid reason to do so such as fraud, forgery, or insolvency of the person who originally gave the instrument to the drawer. When the institution chooses to do this however, it must give a timely notice of dishonor to the drawer or whoever has presented the instrument. 
 
 

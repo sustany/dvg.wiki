@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A repair or a change made after an accident has occurred which could have prevented the accident. Under the Federal Rules of Evidence, although subsequent remedial measures cannot be used to prove a party's wrongdoing or culpable conduct, evidence of a subsequent remedial measure can be admissible for some other relevant purpose, such as to prove ownership, or control, or that it was possible to have prevented the accident with safer conditions, if one of these matters is at issue.

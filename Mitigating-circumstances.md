@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Factors that lessen the severity or culpability of a criminal act, including, but not limited to, defendant's age or extreme mental or emotional disturbance at the time the crime was committed, mental retardation, and lack of a prior criminal record. Recognition of particular mitigating circumstances varies by jurisdiction. 
 
 

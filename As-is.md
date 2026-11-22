@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 “As is” refers to a term used in sales contracts where the buyer agrees to buy a product in its current condition, without legal recourse should the buyer discover a defect in the product after purchase. The buyer should be able to view and inspect the good before they purchase it, so they are generally aware of the item’s condition.
 
 

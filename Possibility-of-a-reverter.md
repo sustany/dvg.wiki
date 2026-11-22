@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The possibility of reverter is a future interest held by a grantor or transferor of property as a fee simple determinable (See possessory estate). Distinct from a fee simple absolute, a fee simple determinable is an estate that has a provision that automatically reverts the property to the grantor if an event happens. The event (or nonevent) that triggers the automatic transfer of property back to the grantor is called the condition subsequent. Thus, the possibility of reverter is the interest held by the grantor that may or may not be triggered and leads to automatic restoration of ownership in the grantor/transferror. This is also distinct from the right of entry, which is a future interest held by the grantor that allows, but does not require, the grantor to restore ownership (See fee simple subject to condition subsequent).
 
 

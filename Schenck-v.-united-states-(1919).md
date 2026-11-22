@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Schenck v. United States* is a U.S. Supreme Court decision finding the Espionage Act of 1917 constitutional. The Court ruled that freedom of speech and freedom of the press under the First Amendment could be limited only if the words in the circumstances created "a clear and present danger." Bluebook Citation: *Schenck v. United States, 249 U.S. 47 (1919)*. 
 
 

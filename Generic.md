@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Generic, in trademark law, refers to the status of a word or symbol commonly used to describe an entire type of product or service rather than to distinguish one product or service from another. An example is "raisin bran," used by several manufacturers of breakfast cereals to describe their products. Generic terms can never receive trademark protection because they do not serve the basic function of trademarks to distinguish goods and services in the marketplace, rather individuals use generic terms to refer to a type of product. 
 
 

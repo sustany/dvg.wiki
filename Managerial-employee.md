@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Pursuant to the NLRA, persons who provide managerial functions are not employees, and are therefore excluded from protection under the Act.  NLRB v. Bell Aerospace Co., 416 U.S. 267 (1974).

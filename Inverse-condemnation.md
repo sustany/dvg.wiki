@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Inverse condemnation occurs when a government takes a property for public use that greatly damages the value of the plaintiff’s property. To successfully bring an action for inverse condemnation, the property owner must show that the a government’s taking has failed to promote substantial governmental interests or has deprived the owner of the economic value of one’s property.
 
 

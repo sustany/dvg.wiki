@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The entry into a lawsuit by a third party into an existing civil case who was not named as an original party but has a personal stake in the outcome. The nonparty who intervenes in a case is called an intervenor. The intervener joins the suit by filing a motion to intervene. An intervenor can join the side of the plaintiff, defendant, or as adverse to both the plaintiff and defendant. In federal cases, Rule 24 of the Federal Rules of Civil Procedure governs intervention. 
 
 

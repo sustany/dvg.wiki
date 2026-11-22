@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The doctrine of integration of wills is a legal theory that says that since wills are multi-page documents, they do not have to be signed or initialed on every page.  Each page is regarded as part of single integrated document, so long as all pages are all present at the same time and the testator intended all of the separate pages to be part of same will. In *Estate of Thomas J. Twohig*, the court held that “under the doctrine of integration, two or more handwritten documents which do not refer to one another may be admitted to probate when it is clear that the testator intended them to be his will.”
 
 

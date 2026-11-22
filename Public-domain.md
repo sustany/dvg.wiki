@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The public domain includes every creative work that is no longer protected by a copyright, trademark, or patent. Creative works that are no longer protected are owned by the general public rather than the original creator. As such, the work is free to be copied, performed, or otherwise used by anyone. 
 
 

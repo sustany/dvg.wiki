@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Continuance is what a court may grant to delay proceedings until a later date. Parties in a suit or the judge themselves may wish to have a continuance granted in order to prepare for proceedings. Sometimes, statutes specifically delineate when continuances should be granted, but typically, judges have a lot of discretion to grant cases before a verdict has been given. Judges do not grant continuances for no reason as the need for efficiency and giving a speedy trial go against the use of continuances. In a variety of circumstances, however, parties have a legitimate need to have more time before proceedings such as when new evidence is discovered or a witness needs to be found. Judges try to balance the many countervailing policies and interests of the parties when deciding whether to grant continuances, leading to their sometimes unpredictable use. 
 
 

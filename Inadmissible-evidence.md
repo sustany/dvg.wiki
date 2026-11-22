@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In contrast to admissible evidence, inadmissible evidence is evidence that may not be introduced to a factfinder (usually the judge or jury) to prove the party’s claim. Fed. R. Evid. 103(d).
 
 

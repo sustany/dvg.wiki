@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In the United States, as in most countries, the federal government taxes personal net income. The amount taxed is calculated by subtracting any tax deductions from one's adjusted gross income ("AGI"), then multiplying that amount by the applicable tax rate. The remaining amount is the taxpayer's tax liability. Deductions are a way for taxpayers to "reduce" their taxable income; they remove or reduce a taxpayer's liability for certain expenses claimed on one's federal income tax return. There are two types of deductions in the federal scheme: the standard deduction and the itemized deduction. This article focuses on the latter.
 
 

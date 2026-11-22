@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Adverse possession is a doctrine under which a person in possession of land owned by someone else may acquire valid title to it, so long as certain requirements are met, and the adverse possessor is in possession for a sufficient period of time, as defined by a statute of limitations.
 
 

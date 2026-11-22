@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Partial-Birth Abortion Ban Act of 2003 is a federal statute, 18 U.S.C. § 1531, that bans partial-birth abortion, also referred to as intact dilation and extraction, to terminate a pregnancy. In passing the statute, Congress found that “[a] moral, medical, and ethical consensus exists that the practice of performing a partial-birth abortion. . . is a gruesome and inhumane procedure that is never medically necessary and should be prohibited.”
 
 

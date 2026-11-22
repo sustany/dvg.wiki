@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Confiscate refers to when the government takes a person’s property without compensation. The government can choose to confiscate a person’s possessions for a variety of reasons such as the item being contraband like child pornography or drug paraphernalia or to satisfy the person’s debts. 
 
 

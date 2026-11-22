@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Capital cases are cases that, if the defendant is guilty, he or she will face the death penalty. First-degree murder cases, either on grounds of premeditation or cases that based on the felony-murder doctrine are generally capital cases.
 
 

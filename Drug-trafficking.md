@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Drug trafficking is the illegal transporting of or transacting in controlled substances. Under federal law, Title 21, Section 841 makes it unlawful for any person to knowingly or intentionally “manufacture, distribute, or dispense, or possess with intent to manufacture, distribute, or dispense, a controlled substance.” 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Harmless error is an error by a trial judge in the conduct of a trial that an appellate court finds was not damaging enough to the appealing party's right to a fair trial to justify reversing the judgment, or to warrant a new trial. Harmless errors include: 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Arson is a crime at common law, originally defined as “the malicious burning of the dwelling of another.” However, the definition changes slightly depending upon the jurisdiction. For some jurisdictions, arson is the intentional setting of a fire to a building, others it is the intentional setting of a fire to a building where people live. Additionally, there are some minor differences between arson at the state and federal level. 
 
 

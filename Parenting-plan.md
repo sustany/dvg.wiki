@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 #### Overview
 
 In cases where the custody of a child is at issue between the parents in a divorce proceeding, the court may be required to create or approve a parenting plan. A parenting plan establishes how divorced parents will share the responsibilities of childrearing and decision-making with regard to the child. Generally, parenting plans must be agreed to by the parents and approved by the court. If the parties cannot reach agreement on a parenting plan or propose a plan that is not approved by the court, a plan may be established by the court. 

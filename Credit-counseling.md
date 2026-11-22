@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Credit counseling is a professional service, usually provided by a credit counseling agency, that provides consumers with guidance about credit, the repayment of debt outside of bankruptcy, financial management, and budgeting. Certified credit counselors evaluate clients’ debts, credit, and budget, and help them identify the best way to get out of debt.
 
 

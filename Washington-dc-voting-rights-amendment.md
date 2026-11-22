@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Washington D.C. Voting Rights Amendment was a proposed amendment by Congress in 1978 to the U.S. Constitution giving Washington D.C. similar representation to states in the national government. Currently, as set out in the 23rd amendment to the Constitution, D.C. has limited representation in the national government, yet D.C. has a greater population than Wyoming and Vermont. D.C. has one representative in Congress that can only draft legislation, not vote, and the citizens of D.C. can only have as much representation in a Presidential election as the least populous state. 
 
 

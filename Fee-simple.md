@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A fee simple is the greatest possible property interest in land, granting its owner all traditional property rights. Because a fee simple interest stretches out in time forever, there can only be one fee simple at a time for any given chunk of land. Traditionally, transferring a fee simple required a deed with the words “to X and their heirs.” In the modern day, there is a presumption that a fee simple is transferred unless the text of a grant specifically indicates a lesser interest is transferred instead. 
 
 

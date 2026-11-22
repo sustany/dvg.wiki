@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In general, insolvent individuals have the choice of either a chapter 7 or chapter 13 bankruptcy, each governed by the United States Bankruptcy Code. Chapter 13 of the Bankruptcy Code is titled "Adjustment of Debts of an Individual with Regular Income" and, if available to the debtor, comes with several advantages for the debtor and creditors. As a matter of public policy, chapter 13 reflects Congress’ legislative intent to promote, without mandating, over-leveraged individual debtors to use repayment plans to achieve debtor relief and creditor recoveries.
 
 

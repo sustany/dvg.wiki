@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A prescriptive easement is an easement acquired through open and notorious use of an owner’s land which is adverse to the owner’s rights, for a continuous and uninterrupted period of years. The period of years required for such an easement is defined by state laws. A use may be sufficiently continuous for a prescriptive easement if it is consistent with the needs of the use and shows a continuity of purpose. However, a negative easement cannot be acquired through prescription because there is no trespass on the owner’s land. 
 
 

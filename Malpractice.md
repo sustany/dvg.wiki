@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The tort committed when a professional fails to properly execute their duty to a client.  The duty of a professional to a client is generally defined as the duty to follow generally accepted professional standards. Of course, the other elements of a tort (breach, proximate cause, actual cause and damages) must also be shown. Malpractice suits are most common against doctors and lawyers.

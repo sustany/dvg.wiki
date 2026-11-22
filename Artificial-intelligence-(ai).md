@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Artificial intelligence or AI is the use of machine learning technology and algorithms (the automated computational application of rules) to perform tasks, to make rules and/or predictions based on existing datasets. According to the notes of 10 U.S. Code § 2358  artificial intelligence is defined as:
 
 

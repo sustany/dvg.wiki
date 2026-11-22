@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The improper joining of a party to a criminal or civil lawsuit. In federal civil cases, Federal Rules of Civil Procedure Rule 21 governs misjoinder. A party is considered misjoined if joining them to a case violates permissive joinder under Federal Rules of Civil Procedure Rule 20. Thus, a party is misjoined if the alleged claim against them does not arise out of the same transaction or occurrence as other defendants, and there are no common questions of law or fact. A party who is misjoined may, at any time, move for the court to drop her from the suit under FRCP 21 or the court may drop a party on its own. However, misjoinder is not grounds for dismissal of the case in its entirety.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A trademark search is an investigation usually conducted by the party that intends to register and use a new trademark. The purpose of the investigation is to establish if there are any existing trademarks already registered or in use by its trademark owners that may be similar to the new trademark or used on related products or for related services. If there are, the use and registration of the new trademark may be rejected to avoid the likelihood of confusion. 
 
 

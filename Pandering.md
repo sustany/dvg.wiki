@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Under most states’ statute, pandering is a criminal offense that includes (a) compelling a person to become a prostitute or (b) arranging or offering to arrange a situation in which a person may practice prostitution. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *United States v. Darby* is a Supreme Court of the United States case that revolves around the Fair Labor Standards Act of 1938 and issues of federalism.  Congress set out federal standards for employment conditions, specifically addressing issues of minimum wage, maximum hours, and child labor, under the Fair Labor Standards Act of 1938.  Congress used its powers under the Commerce Clause to prevent goods produced under employment conditions that do not meet federal standards from entering interstate commerce.  The plaintiff in this case, the United States government, brought a suit against the defendant, Darby Lumber Company, in the District Court for the Southern District of Georgia alleging that Darby failed to meet the requirements of Fair Labor Standards Act while using interstate commerce. 
 
 

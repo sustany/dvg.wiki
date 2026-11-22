@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 To amend is to make a change by adding, subtracting, or substituting. For example, one can amend a statute, a contract, the United States Constitution, or a pleading filed in a lawsuit. Generally, procedures dictate the way in which one amends a specific item. For instance, Article V of the Constitution of the United States provides the procedures for amending the Constitution.
 
 

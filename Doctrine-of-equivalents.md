@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The doctrine of equivalents is a means by which a holder of a patent may raise a claim of infringement even though each and every element of the patented invention is not identically present in the allegedly infringing product.  The purpose of the doctrine is to prevent an infringer from stealing the benefit of a patented invention by changing only minor or insubstantial details of the claimed invention while retaining the same functionality.  The essential inquiry in determining equivalency is whether the accused product or process contains elements identical or equivalent to each claimed element of the patented invention. 
 
 

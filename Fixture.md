@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A fixture is any previously movable chattel, or property other than real property, that becomes part of real property due to an attachment between the two. For example, a brick stove built into the wall of a restaurant would be a fixture of that restaurant. 
 
 

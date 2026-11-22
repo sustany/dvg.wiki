@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Embezzlement is the fraudulent taking of personal property by someone to whom it was entrusted. It is most often associated with the misappropriation of money. Embezzlement can occur regardless of whether the defendant keeps the personal property or transfers it to a third party.
 
 

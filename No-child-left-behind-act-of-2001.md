@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The No Child Left Behind Act was a major education reform initiated by President George W. Bush in 2001. The bill, which became the primary federal law regulating K-12 education, revamped the Elementary and Secondary Education Act of 1965 (ESEA). The bill passed both houses of Congress with broad bipartisan support and was officially signed into law by President Bush on January 8, 2002.
 
 

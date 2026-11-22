@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Unlawful taking of an automobile without the consent of the owner, without intent to deprive owner permanently of the vehicle. Joyriding is a criminal wrong. Also referred to as Unlawful Driving Away of an Automobile (UDAA) and Unauthorized Use of a Vehicle.
 
 

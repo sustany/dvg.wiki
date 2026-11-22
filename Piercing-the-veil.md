@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Piercing the veil, also known as "piercing the corporate veil" refers to a situation in which courts put aside limited liability and hold a corporation's shareholders or directors personally liable for the corporation’s actions or debts. Veil piercing is most common in close corporations. This provision prevents a shareholder from using control of a legal person to conceal a fraud, an abuse of rights or a violation of a rule of public order.
 
 

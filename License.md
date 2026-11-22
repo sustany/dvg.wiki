@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Generally, a “license” is permission granted by a qualified authority permitting a licensee to do something that would otherwise be prohibited. “License” may also refer to a physical document granting such permission, sometimes referred to as a permit. Licenses may have territorial and/or time limits and can be revoked or forfeited.  
 
 

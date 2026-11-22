@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Loving v. Virginia*is the 1967 U.S. Supreme Court decision that found that state laws prohibiting interracial marriage violated the Equal Protection Clause and Due Process Clause of the Fourteenth Amendment.
 
 

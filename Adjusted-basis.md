@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Adjusted basis is the cost basis of an asset adjusted for various events during its ownership. It is usually used to calculate an owner’s capital gain or loss for income tax purposes when the property is sold, or to calculate an inheritor’s tax basis when they receive property from a testator’s estate. 
 
 

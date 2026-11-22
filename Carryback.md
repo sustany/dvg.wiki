@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Carryback in tax accounting refers to computing the current year's taxes, profits & losses, deductions, etc. and subsequently revising a previous year’s filed tax return to reduce some amount of tax liability. (See also: carryover)
 
 

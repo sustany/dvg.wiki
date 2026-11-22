@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Picketing is a method of protesting where individuals stand outside of a workplace or organization to publicize an issue, often a labor dispute, and persuade employees or customers to withhold their work or business. Picketing allows the picketers to notify the public of the existence of a strike, to disseminate information concerning the controversy, and to communicate the facts dealing with their side of the dispute. Usually, the picketers bear signs with messages voicing their grievances. 
 
 

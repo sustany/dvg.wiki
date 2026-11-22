@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Conflict of laws refers to a difference between the laws of two or more jurisdictions with some connection to a case, such that the outcome depends on which jurisdiction's law will be used to resolve each issue in dispute. The conflicting legal rules may come from U.S. federal law, the laws of U.S. states, or the laws of other countries. 
 
 

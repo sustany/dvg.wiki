@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Summary probate is a simplified probate proceeding to administer the distribution of certain estates. Most states have provisions for summary probate proceedings. Generally, estates under a certain dollar amount and without a personal representative will qualify for summary probate. For example, California Probate Code §§ 7601 and 7660 provide that when no personal representative is appointed to an estate, and the public administrator takes control of the estate, the public administrator may “summarily dispose of the estate.” The value of the property in the estate, however, cannot exceed $50,000, pursuant to California Probate Code § 7660(a)(2). 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A counterclaim is defined as a claim for relief filed against an opposing party after the original claim is filed. Most commonly, a claim by the defendant against the plaintiff.
 
 

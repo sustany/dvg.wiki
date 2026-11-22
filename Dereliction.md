@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Dereliction is the abandonment of a thing, person, or obligation. Dereliction of personal property is the abandonment of such property, making the property derelict and open to potential salvors. 
 
 

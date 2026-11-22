@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A security interest that may be acquired in property by someone who provides storage services for that property.  The failure to pay for services as agreed may allow the lien holder to keep possession of the property involved.

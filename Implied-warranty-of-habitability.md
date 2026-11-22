@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The implied warranty of habitability is the type of implied warranty in residential leases  by most jurisdictions. This warranty requires landlords to keep their property "habitable," even if the lease does specifically require them to make repairs. An implied warranty of habitability was first found in *Javins v. First National Realty Corp*. 
 
 

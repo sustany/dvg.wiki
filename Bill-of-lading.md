@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A bill of lading is a legal instrument used in the transportation and shipping industries which lists the goods being shipped and the terms under which they will be delivered. If the goods as delivered do not match the terms of the bill of lading, the transportation company can be liable for damages. 
 
 

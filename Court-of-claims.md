@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Court of Claims was a U.S. federal court established in 1855 that adjudicated monetary claims against the government, based on contracts, express or implied, or claims referred by Congress. The first claim the court heard involved veterans of the Mexican-American War.
 
 

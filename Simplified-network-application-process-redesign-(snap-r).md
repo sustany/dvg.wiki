@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 SNAP-R is the online system that the Department of Commerce's Bureau of Industry and Security provides to the public.  Users can submit export license applications and commodity classification requests securely through this system.

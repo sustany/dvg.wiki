@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Davis-Bacon Act is a federal law codified in Title 40 of the U.S. Code that regulates prevailing wage rates on public works projects. Davis-Bacon Act basically provides that all laborers and mechanics working on construction projects which are funded by the federal government shall not be paid a wage less than prevailing wage, as specified by the United States Department of Labor, in the locality in which work is performed. In *Frank Bros., Inc. v. Wisconsin Dept. of Transp., 409 F.3d 880*, the Seventh Circuit noted that the method of determining prevailing wage rates under Davis-Bacon Act is provided in the Federal Aid Highways Act.  
 
 

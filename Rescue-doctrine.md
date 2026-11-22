@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Generally, in tort law, there is no duty to rescue another. However, if an individual negligently creates the need for a rescue—i.e. creates a situation which puts another in peril—then a duty to rescue may arise for that individual.  For example, in *Yania v. Bigan*, a 1959 Pennsylvania Supreme Court case, the court found that strip-mine operators who urged, enticed and taunted a visitor to jump into a cut approximately 8-10 feet deep with water had a duty to rescue the visitor when he jumped in response to their urging and drowned.
 
 

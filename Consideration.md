@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Consideration is a promise, performance, or forbearance bargained by a promisor in exchange for their promise. Consideration is the main element of a contract. Without consideration by both parties, a contract cannot be enforceable. For instance, if a person used the money to purchase an apple, the apple is the merchant’s consideration, and the money is the person’s consideration.
 
 

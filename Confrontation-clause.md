@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Confrontation Clause refers to the provision in the Sixth Amendment of the U.S. Constitution that "in all criminal prosecutions, the accused shall enjoy the right...to be confronted with the witnesses against him.”
 
 

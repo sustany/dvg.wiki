@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A case where two defendants separately breach duties owned to a plaintiff, but there is an issue proving but-for causation in that each defendant can use the defense that neither of their breaches were there but-for causation of the plaintiff's harm, since the plaintiff would have been harmed even if one defendant did not breach his or her duty to the plaintiff.
 
 

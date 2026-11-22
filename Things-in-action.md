@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Property that is theoretically owed to someone by virtue of a legal right to sue.  The property involved is often money.  Thus, someone with a tort claim has a thing in action until either a court issues final judgment or the period for suing has expired.

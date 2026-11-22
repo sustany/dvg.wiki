@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 **Full case name:** *National Federation of Independent Business, et al. v. Sebelius, Secretary of Health and Human Services, et al.* (2012)
 
 The Supreme Court case which upheld the constitutionality of the Patient Protection and Affordable Care Act of 2010 by finding the individual mandate validly imposed through Congress’ taxing power and the Medicaid expansion legal by judicially prohibiting the Secretary from withdrawing existing Medicaid funds from states that refuse compliance with the ACA. (Read the opinion here.)

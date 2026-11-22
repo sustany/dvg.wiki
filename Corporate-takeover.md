@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A corporate takeover occurs when the controlling interest in a corporation shifts from one party to another. Corporate takeovers are categorized as either hostile or friendly depending on whether the management of the company being taken over is a willing participant or not. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Attractive nuisance is a dangerous condition on a landowner's property that may particularly attract children onto the land and pose a risk to their safety. The attractive-nuisance doctrine imposes a duty on property owners to treat trespassing children the same as an invitee, and as a result, must exercise reasonable care to eliminate potential dangers or provide adequate warning. As the Supreme Court of Texas has stated, the rationale behind the doctrine is that a device of unusually attractive nature may be "especially alluring to children of tender years" thereby impliedly inviting children to come upon the premise, and by such invitation, the children should be considered invitees instead of trespassers. Furthermore, because the doctrine may impose a substantial burden on property owners, it is generally narrowly construed to not include common or ordinary objects like walls, fences, or gates. 
 
 

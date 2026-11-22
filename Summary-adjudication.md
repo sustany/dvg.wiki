@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Summary adjudication is a pre-trial procedural device that allows a court to determine the merits of a particular cause of action, an affirmative defense, a claim for damages, and/or an issue of duty. This procedural device can be brought by either party by a motion and is commonly used in California's civil procedure. The purpose of summary adjudication is to reduce the cost and length of litigation. As a result, statutes that govern motions for summary adjudication, such as California's, state that "[a] motion for summary judgment shall be granted only if it *completely* disposes of a cause of action, an affirmative defense, a claim for damages, or an issue of duty." 
 
 

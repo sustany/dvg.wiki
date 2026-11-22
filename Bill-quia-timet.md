@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Bill quia timet is derived from the Latin phrase “quia timet” which means, “because he fears.” A bill quia timet grants a party equitable relief from the court for a probable harm to their specific right or interest.
 
 

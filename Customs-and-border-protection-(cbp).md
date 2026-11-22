@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Customs and Border Protection, hereafter “CBP”, (formerly referred to as the Border Patrol) is a federal law enforcement agency within the Department of Homeland Security (DHS). The CBP is the country’s largest and first border control organization. 
 
 

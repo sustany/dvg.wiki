@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Public charge is the receipt of public benefits by an alien which could render them ineligible to become a lawful permanent resident. Under 8 U.S.C. § 1182(a)(4), “any alien who. . . is likely at any time to become a public charge is inadmissible.” 8 U.S.C. § 1103 delegates the power to administer and enforce immigration laws to the United States Citizenship and Immigration Services (USCIS), so they have the power to define “public charge” through regulations. 
 
 

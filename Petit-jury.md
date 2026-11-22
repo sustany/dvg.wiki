@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A petit jury, sometimes called a traverse jury, is a body that is sworn in to try the facts of the case. Petit juries are juries known in the common sense; they are responsible for determining the guilt of the defendant and returning a verdict, but they serve a different function than grand juries. Grand juries are not responsible for trying a case itself, rather, they serve to determine whether there is probable cause to indict a potential defendant. 
 
 

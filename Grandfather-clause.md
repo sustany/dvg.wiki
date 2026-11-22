@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Grandfather clause refers to a section of a law, regulation, or other legal document that limits how changes will be applied to legal relations and activities existing prior to the change. When laws and regulations go through major changes, they can critically harm businesses or individuals who relied on the prior system. So, legislators, regulators, and businesses often negotiate grandfather clauses to make the changes apply only to new activity. Businesses or individuals who were partaking in the regulated activity prior to the change can continue to do so after the law or regulation goes into effect. Grandfather clauses can last forever, or they often can be limited. For example, legislators requiring power plants to be carbon neutral may allow currently operating power plants to be grandfathered for ten years, giving them ten years to prepare for the change.
 
 

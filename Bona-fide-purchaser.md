@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A bona fide purchaser is someone who exchanges value for property without any reason to suspect irregularities in the transaction. By definition, a bona fide purchaser cannot have actual or constructive notice as to defects in the seller’s right to transfer title to the property. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Electioneering is the process by which political groups convince voters to cast ballots for or against particular candidates, parties, or issues (such as ballot issues, school board budgets, or referendums). Electioneering can include the display of campaign posters or signs, distribution of campaign materials, or solicitation of votes for or against any person or political party or position.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Uninsured motorist clause is part of some car insurance policies which provides coverage for bodily injuries of the driver and their passengers if (1) the other driver did not have car insurance and (2) the other driver was at fault. Not every car insurance policy has this clause, but uninsured motorist coverage is required in 20 states and the District of Columbia. Other states require the policy to be offered or require the policyholder to opt out of the coverage. Usually these clauses provide general coverage up to a certain limit per accident and per person like other car insurance.
 
 

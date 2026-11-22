@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A multiple party account is an account held in any sort of financial intermediary, such as a bank, thrift, or brokerage firm.  The account is registered in the names of more than one person.  Multiple party accounts are considered a type of will substitute because they are functionally equivalent to a will, but the assets are transferred to the beneficiary within the donee’s lifetime.

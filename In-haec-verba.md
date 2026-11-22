@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *In haec verba* is Latin for "in these words” meaning verbatim. This phrase is most commonly used when stating the exact language of an agreement within a complaint, or another pleading, rather than attaching a copy of it. 
 
 

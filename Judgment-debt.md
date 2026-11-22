@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 When a person against whom a monetary judgment has been entered, the person owes a judgment debt. This party will be a judgment debtor. The party who the judgment debtor owes money to is the judgment creditor. The judgment creditor has the right to collect the judgment debt. If the judgment debtor fails to pay for the debt, the judgment creditor can enforce the judgment.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Jury nullification refers to a jury's knowing and deliberate rejection of the evidence or refusal to apply the law either because the jury wants to send a message about some social issue that is larger than the case itself, or because the result dictated by law is contrary to the jury's sense of justice, morality, or fairness. Essentially, with jury nullification, the jury returns a “not guilty” verdict even if jurors believe beyond a reasonable doubt that the defendant broke the law. This can occur because a not guilty verdict cannot be overturned and jurors are protected regardless of their verdicts. 
 
 

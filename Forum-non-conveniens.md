@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Forum non conveniens refers to a court's discretionary power to decline to exercise its jurisdiction where another court, or forum, may more conveniently hear a case. Dismissing a case on forum non conveniens grounds is not a bar for res judicata purposes and, therefore, does not prevent a plaintiff from re-filing their case in the more appropriate forum. This doctrine may be invoked by either the defendant, or sua sponte by the court. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 To assume means to undertake. Generally, in legal contexts, to assume means to take over a certain duty or responsibility. For example, Alice may assume Bob’s liability for a debt (Alice may take over Bob’s debt).
 
 

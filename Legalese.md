@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Legalese informally refers to specialized terminology and phrasing used by those in the legal field and within legal documents. Legalese is notoriously difficult for the public to understand. Key features of classic legalese include long, wordy, complicated sentence structures utilizing passive voice and obsolete formalisms, and the usage of Latin, archaic, or unnecessarily long words when simpler and clearer language exists.
 
 

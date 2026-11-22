@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Latent ambiguity arises when a language of the writing is clear on its face but contains ambiguity in light of the extrinsic evidence that suggests more than one way of interpretation. For example, when a writing unambiguously refers to a particular person but extrinsic evidence shows that the written description applies to two or more people, it is said to contain latent ambiguity. Latent ambiguity can also arise by omission.  
 
 

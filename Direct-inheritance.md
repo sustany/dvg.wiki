@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Direct inheritance has two meanings that vary depending on the context. First, direct inheritance refers to inheritances that go directly to the heir instead of those going through an intermediary of some form like a trust. 
 
 

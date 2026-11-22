@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A writ emanating from an appellate court, demanding that a lower court convey the record of a case to the appellate court so that the record may be reviewed for alleged errors of law committed during a juridical proceeding. See, e.g. *Worcester v. Georgia*, 31 U.S. 515 (1832).  When a writ of error is sent by the appellate court to the trial court for a review of the trial court's judgment based on an alleged error of fact, it is termed a writ of error *coram nobis* from the Latin "before you."  A writ of error that is directed to a court for review of its own judgment based on alleged errors of fact is termed a writ of error *coram nobis* from the Latin "before us." 
 
 

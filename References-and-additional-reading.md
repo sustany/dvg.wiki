@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In creating this Inbox Project collection, we have relied on a number of sources. While many of these sources are not freely available electronically, we are providing their citations below, both to acknowledge our reliance, and to point the reader to additional resources.
 
  Arora, Vivek, *The CAN-SPAM Act: An Inadequate Attempt to Deal with a Growing Problem*, 39 Columbia Journal of Law & Social Problems 299 (2006)

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A distinctive trademark is a trademark that “identifies and distinguishes” the relevant goods or services. This is required for a trademark to be eligible for federal trademark protection and registration at the United States and Trademark Office.
 
 

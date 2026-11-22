@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A misdemeanor is a type of offense punishable under criminal law. A misdemeanor is typically a crime punishable by less than 12 months in jail. Community service, probation, fines, and imprisonment for less than a year are commonly issued punishments for misdemeanors. More grievous crimes, felonies, carry stiffer penalties, including jail time of more than 12 months. Many states classify misdemeanors under different categories depending on the seriousness of the crime and its punishment. In most cases, if a misdemeanor is not classified by a letter grade in the section defining it, the misdemeanor is classified as follows:
 
 

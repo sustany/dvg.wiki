@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An amendment is a formal revision or addition to the US Constitution. As per Article V of the Constitution, there are several methods to propose an amendment. Once an amendment is proposed, it requires the approval of ¾ of the states to be ratified. 
 
 

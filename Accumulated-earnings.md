@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Accumulated earnings represent a company’s net profit after having distributed dividends to the stockholders. It is often used in accounting to determine how much net profits a company has left after having paid dividends. To calculate accumulated earnings, one must add the sum of the accumulated earnings at the beginning of the year to the current accumulated earnings, minus any dividend paid to stockholders. Most corporations use accumulated earning calculations to make tax determinations and to calculate the value of a tax treatment for a particular transaction. 
 
 

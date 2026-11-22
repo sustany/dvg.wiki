@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A court of equity is a type of court with the power to grant remedies other than monetary damages. These remedies include injunctions, writs, or specific performance among others. Traditionally, English courts followed a distinction between courts of law, which could grant exclusively monetary damages, and courts of equity, which could not. The Court of Chancery was an example of an early English court of equity.
 
 

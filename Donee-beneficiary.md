@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Donee beneficiary is a third party beneficiary who is the beneficiary of a contract between two other parties which the donee beneficiary is not a party to. For example, if a parent buys a life insurance contract with proceeds from such contract going to their child, the child would be a donee beneficiary as they are not party to the contract but will be the beneficiary of the contract. 
 
 

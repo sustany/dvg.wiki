@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A preliminary prospectus is a document that issuers disseminate to prospective investors during the waiting period in the initial public offering process (IPO) to describe their business operations and their offering. A preliminary prospectus may also be referred to as a “red herring.” 
 
 

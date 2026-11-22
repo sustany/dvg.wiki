@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An unreasonable search and seizure is a search and seizure executed 1) without a legal search warrant signed by a judge or magistrate describing the place, person, or things to be searched or seized or 2) without probable cause to believe that certain person, specified place or automobile has criminal evidence or 3) extending the authorized scope of search and seizure. 
 
 

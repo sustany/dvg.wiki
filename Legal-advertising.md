@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Legal advertising is the advertisement of legal services provided by a lawyer or a law firm to attract potential clients. Legal advertising can take various forms of media including printing, mailing, television and online advertising. Legal advertising is regulated by state bar associations, which often have different rules for defining advertising and restricting the content of legal advertisement. Most state bar associations fashion their rules of legal advertising after the American Bar Association’s Model Rules of Professional Conduct, which is not binding for lawyers but highly persuasive to state bar associations.
 
 

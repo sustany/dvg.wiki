@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Offender is a legal term used in the context of criminal law to refer to a person convicted of committing a crime or offense. An adult offender is a person convicted of committing a crime after reaching the legal age of majority. A young offender (usually called a juvenile delinquent) is a person convicted of committing a crime during late adolescence or early adulthood but before reaching the legal age of majority.
 
 

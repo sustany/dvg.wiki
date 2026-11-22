@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The term cumis counsel is taken from the case *San Diego Federal Credit Union v. Cumis Ins. Society*. Cumis counsel refers to an independent attorney hired by an insurance company to represent the defendant in cases with a strong conflict of interest. Unlike the standard legal counsel provided by an insurance company, cumis counsel solely represents the defendant. 
 
 

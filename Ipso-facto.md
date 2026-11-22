@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Ipso facto is a Latin term meaning “by the fact itself” “by that very fact or act” or “for this fact alone”. The following are some examples of ipso facto used in a legal context:
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A comparison signal, also known as a compare with signal, is a signal used in legal writing that encourages the reader to compare at least two cited sources. Comparing the sources should either support or illuminate the author's preceding statements. 
 
 

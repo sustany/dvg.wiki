@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Dissolution of corporation refers to the closing of a corporate entity which can be a complex process. Ending a corporation becomes more complex with more owners and more assets. For every corporation, the starting point for ending the corporation is getting the required approval within the corporation for the dissolution. Usually this involves a vote by the board of directors and another by the shareholders, but more or less may be required depending on the local laws and the articles of incorporation. 
 
 

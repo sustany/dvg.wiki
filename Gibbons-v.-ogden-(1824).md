@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Gibbons v. Ogden (1824) was a Supreme Court case that famously expounded upon the powers of the commerce clause, setting the precedent of Congress’s broad ability to regulate interstate and some intrastate commerce. 
 
 

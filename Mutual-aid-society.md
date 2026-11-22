@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A mutual aid society is a community-based network that connects people in need with resources. Individuals volunteer and act cooperatively and in solidarity with each other. Mutual aid societies do not operate as businesses, as they are rooted in the foundation that communities support each other. They may be region-wide, city-wide, county-wide, or even neighborhood-wide. 
 
 

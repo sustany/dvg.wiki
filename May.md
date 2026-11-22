@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The word “may” is an expression of possibility, a permissive choice to act or not, and ordinarily implies some degree of discretion. This contrasts with the word “shall,” which is generally used to indicate a mandatory provision. As explained in this case from Texas, the word “may” in a written instrument is generally construed as permissive, but it can be interpreted as mandatory depending on the context in which it is used. Usually, only where it is necessary to give effect to the clear intention of the legislature that it can be construed in a mandatory sense.
 
 

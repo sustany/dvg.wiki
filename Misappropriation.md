@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In law, misappropriation may be defined as "[t]he unauthorized, improper, or unlawful use of funds or other property for purposes other than that for which intended."  Misappropriation commonly refers to situations in which the offending party has an added measure of responsibility, such as misconduct by a public official, a trustee of a trust, or an administrator of a deceased person's estate.  An individual who has committed misappropriation may be liable to criminal prosecution for a form of theft as well as disciplinary action, if the person is a civil servant.
 
 

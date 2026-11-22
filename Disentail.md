@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Disentail refers to the process of converting a fee tail into a fee simple. The majority of states have passed some form of disentailing statutes. 
 
 

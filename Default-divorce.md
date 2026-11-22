@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A default divorce is one where a divorce judgment is entered on the other party's failure to file an answer to the divorce petition. In this situation, the spouse seeking a divorce files a petition for divorce against the other spouse. The defendant spouse fails to answer the petition or appear in court according to a summons, then a default divorce judgment is entered against the defendant spouse.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Commercial speech refers to any speech which promotes at least some type of commerce. As established in *Central Hudson v. Public Svn. Comm’n*, commercial speech is less protected under the First Amendment than other forms of speech.
 
 

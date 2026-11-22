@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Deprivation of the benefits of a family relationship (including affection and sexual relations) due to injuries caused by a tortfeasor.  The spouse of someone injured or killed in an accident can sue for damages based on loss of consortium.

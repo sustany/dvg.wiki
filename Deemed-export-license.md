@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Under United States export control law (15 CFR), a "deemed export" refers to technology or related computer language (source code) that is exported.  While an export is usually something that leaves the country, if regulated information or technology is released to a foreign national  living in the United States, it is deemed to be “exported” to the home country or countries of the foreign national.  Intangible knowledge or data is a deemed export because a foreign national retains this information upon returning to their home country. 
 
 

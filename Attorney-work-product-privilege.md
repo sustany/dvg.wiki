@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Attorney work product privilege permits attorneys to withhold from production documents and other tangible things prepared in anticipation of litigation by or for another party or its representative. See: Fed. R. Civ. P. § 26(b)(3). As with attorney-client privilege, work product privilege does not protect underlying facts.
 
 

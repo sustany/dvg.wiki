@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 United States Court of Appeals for Veterans Claims is a federal appellate court which has exclusive national jurisdiction to review decisions of the Board of Veterans’ Appeals (BVA). 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Support Our Law Enforcement and Safe Neighborhoods Act of 2010 (also known as S.B. 1070) was a highly controversial piece of immigration legislation in the state of Arizona. The bill was enacted in response to years of increasing illegal immigration to the state, and many in Arizona believed illegal immigrants to be the cause of violent crime rates. To counteract these claims, the state enacted S.B. 1070 which contained many drastic changes to state  immigration laws which led to criticism and legal challenges leading parts of the bill to be overturned by the Supreme Court. One of the biggest critiques of the bill was that the provisions allowing officers to arrest based upon “suspicion” of illegal status would lead to racial profiling. 
 
 

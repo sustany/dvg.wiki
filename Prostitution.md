@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Prostitution involves engaging, agreeing, or offering to engage in sexual conduct with another person in return for a fee. It is a crime throughout the United States except in few rural counties in the State of Nevada.
 
 

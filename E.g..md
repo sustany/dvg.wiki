@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 E.g. is an abbreviation for the Latin phrase exempli gratia, which means “for or by way of example.” It is used to introduce an example or illustration of a point. 
 
 

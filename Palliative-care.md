@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Medical care aimed at improving quality of life and treating symptoms, rather than care intended to cure an illness. Palliative care may consist of medical, social, and emotional support and can be offered alongside curative treatment. Palliative care may be administered as part of the hospice program for the terminally ill or to those who suffer from a serious life-threatening illness, but not necessarily a terminal illness, such as cancer or Parkinson’s.
 
 

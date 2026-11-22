@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 If a defendant is being charged with a crime, and should be imprisoned while he or she waits for the judicial proceeding, this defendant can request bail from the court. Usually, the court will set up an amount of money as bond and certain conditions which the defendant must satisfy. If the defendant could pay the bond, and agree to follow the conditions, the defendant can be bailed out. The bond money is going to be returned back to the defendant if the defendant appeared to the next judicial proceeding, and did not violate the conditions. However, if the defendant fails to appear, or the defendant violates the conditions, the defendant jumps bail. The latter situation, where the defendant only violates the conditions, it can also be called “violating a bond”.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A visa type is determined by the applicant's purpose. Immigrant visas are issued to aliens who pursue permanent living in the United States, while nonimmigrant visas are required of aliens to temporarily stay in the United States for study, work, tourism, business, medical care and so on. Once issued, the visa is placed in the traveler’s passport. There are different types of nonimmigrant visas, which are determined by the purpose of travel.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 To incorporate something by reference would mean to integrate language from another document into a current document. It can also be used in the context of pleading and securities filings. 
 
 

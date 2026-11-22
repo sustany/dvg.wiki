@@ -1,3 +1,13 @@
+Trust is a particular type of legal relationship in which the title to property is entrusted to a person or legal entity with a fiduciary duty to hold and use it for another's benefit; the party who entrusts the property is known as the "settlor", the party to whom the property is entrusted is known as the "trustee", the party for whose benefit the property is entrusted is known as the "beneficiary", and the entrusted property itself is known as the "corpus" or "trust property".
+
+---
+
+*Definition above: original text of this project, last edited March 12, 2021 (commit ade99b0).*
+
+### Imported reference text
+
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A trust is a form of division of property rights and a fiduciary relationship, in which ownership of assets goes to a third party, known as a trustee, and the beneficial enjoyment goes to the beneficiary. The person who transfers the property into the trust is known as the grantor or settlor.
 
 
@@ -19,5 +29,3 @@ The trustee has fiduciary duties to perform in the interest of the beneficiary. 
 
 
 The trust assets may not be transferred to the trustee contemporaneously with the signing of the trust instrument. They can be transferred even after the death of the settlor.
-
-

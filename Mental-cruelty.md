@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In the context of law, the term mental cruelty is usually used as a ground for a court to grant a party divorce. Mental cruelty means a course of unprovoked and abusive misconduct towards one’s spouse, causing unendurable humiliation, distress and miseries so it impairs the complainant’s physical and mental health and it makes it impractical for the complainant to maintain the marital status. 
 
 

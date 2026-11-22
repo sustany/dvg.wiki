@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Sodomy refers to anal or oral intercourse. As explained in *Bass v. State*, “Sodomy is defined as any sexual act involving the sex organs of one person and the mouth or anus of another.” 
 
 

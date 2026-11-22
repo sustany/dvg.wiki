@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A tax bracket simply refers to the tax rate for a specific amount of income such as 20% taxes for the first $30,000 of income. Tax brackets are used by the Federal government and many states in their income tax systems. The United States Federal tax system is a progressive tax system, which means that the taxation progressively increases as a taxpayer’s income grows. Low incomes fall into the tax brackets with lower tax rates, while the higher incomes fall into brackets with higher tax rates. The tax bracket only applies to a specific range of income, not necessarily to all of the person’s income. For example, a single filing person with $20,000 of income in 2021 would be taxed 10% for the first $9,950 and 12% for the next $10,050, not 12% for the whole $20,000. 
 
 

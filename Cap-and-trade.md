@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Cap-and-trade is a system that limits aggregate emissions from a group of emitters by setting a “cap” on maximum emissions. It is characterized as a market-based policy to reduce overall emissions of pollutants and encourage business investment in fossil fuel alternatives and energy efficiency.
 
 

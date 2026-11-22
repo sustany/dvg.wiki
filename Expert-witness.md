@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An expert witness is a person with extensive experience or knowledge in a specific field or discipline beyond that expected from a layperson. The expert witness’s duty is to apply their expertise to give a professional opinion to the tribunal or court on particular matters in dispute. 
 
 

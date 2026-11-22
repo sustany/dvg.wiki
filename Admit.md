@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Admit or admitting refers to a statement made by an individual to confirm the truthfulness of a claim. In criminal law, admitting to a fact also serves as a confession of guilt.  Following *Alexander v. State*, an admission is an acknowledgement by the accused of certain facts which tend, together with other facts, to establish guilt. 
 
 

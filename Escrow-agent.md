@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The escrow agent is an independent third party in charge of holding the assets, documents, and/or money in escrow until the contractual condition is fulfilled in the terms and conditions established by the parties in the escrow agreement. The escrow agent might be a natural person or entity.
 
 

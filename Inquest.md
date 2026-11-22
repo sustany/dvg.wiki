@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An inquest is basically a judicial inquiry. Normally, a coroner and/or jury requests an inquest regarding the cause of the death of an individual who was just killed or suddenly died under mysterious or other suspicious circumstances, including but not limited to prison. Usually, the inquest will result in an establishment of the type of death involved, such as a natural death, suicide, murder, or an accidental death. If culpability was shown to have contributed to the individual’s death, a criminal prosecution may soon occur afterwards.  
 
  Generally though, an inquest can also refer to a body of jurors summoned to probe certain circumstances. For instance, sometimes, an inquest is made for a matter unrelated to an individual’s death, such as a request by a jury regarding an individual’s mental condition. Also, a grand jury is sometimes known as a grand inquest.

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Cooling-off Rule is a rule that allows you to cancel a contract within a few days (usually three days) after signing it. As explained by the Federal Trade Commission (FTC), the federal cooling-off rules gives the consumer three days to cancel certain sales for a full refund. The seller is required by law to inform the buyer at the time of the sale about their right to cancel and to provide the buyer with a copy of the sales contract and two copies of the cancellation form. The right to cancel lasts until the midnight of the third business day after the sale.  
 
 

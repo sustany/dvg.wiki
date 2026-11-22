@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A quasi contract is a legal obligation imposed by law to prevent unjust enrichment.  This is also called a contract implied in law or a constructive contract. A quasi contract may be presumed by a court in the absence of a true contract, but not where a contract—either express or implied in fact—covering the same subject matter already exists.
 
 

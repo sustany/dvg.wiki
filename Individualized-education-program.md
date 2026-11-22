@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Individualized Education Program (IEP) was established under the Individuals with Disabilities Education Act (IDEA). As per 34 CFR §§ 300.320, individualized education program or IEP is a written statement for a child with a disability that is developed, reviewed, and revised in accordance with §§ 300.320 through 300.324.
 
 

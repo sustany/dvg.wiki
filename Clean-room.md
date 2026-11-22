@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Clean room is a method of developing proprietary material in which a development team works in an isolated environment to ensure that the work is authentic and is not copied. The purpose is to provide evidence that similarities to others works is because of legitimate reasons and not copying. 
 
 

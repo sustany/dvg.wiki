@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 1) Revival is requesting a court to reinstate the force of a dormant judgment—i.e. a judgment that was issued and has since lapsed or expired. Also referred to as renewal of judgment in some jurisdictions. Many state statutes lay out how an individual can go about reviving a dormant judgment. For example, Texas Civil Practice and Remedies Code Ch. 31 § 31.006 provides that “[a] dormant judgment may be revived by scire facias or by an action of debt brought not later than the second anniversary of the date that the judgment becomes dormant.”
 
 

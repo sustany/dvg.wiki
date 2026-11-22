@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The required inclusion of a person who is not an original party to a lawsuit but whose presence in the lawsuit is necessary for it to proceed. This can be because the court would be unable to provide complete relief to the existing parties without that person, the person has an interest in the case that would be unprotected if left out, or the person would be subject to the risk of double jeopardy. A person whose inclusion in a case is mandatory is called an indispensable party. Mandatory joinder applies in both criminal and civil cases.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Administrative law judges (ALJ) (not administrative judges) are executive judges for official and unofficial hearings of administrative disputes in the Federal government. Because they only hear administrative law issues as designated in the Administrative Procedure Act of 1946 (APA), administrative law judges are considered part of the executive branch, not the judicial branch, and ALJs are appointed by the heads of the executive agencies. However, administrative law judges receive much of the same protections as those in the judicial branch in order to preserve their neutrality such as not being subject to bonuses or ranking systems of executive agencies. ALJs carry out determinations on both questions of fact and questions of law, like bench trials for judicial proceedings, and they have the authority to issue subpoenas, administer oaths, and issue rulings. 
 
 

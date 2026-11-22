@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An adhesion contract exists if the parties are of such disproportionate bargaining power that the party of weaker bargaining strength could not have negotiated for variations in the terms of the adhesion contract. Adhesion contracts are generally in the form of a standardized contract form that is entirely prepared and offered by the party of superior bargaining strength to consumers of goods and services. Adhesion contracts are commonly used for matters involving insurance, leases, deeds, mortgages, automobile purchases, and other forms of consumer credit.
 
 

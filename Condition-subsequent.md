@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A condition subsequent is an event or state of affairs that, if it occurs, will terminate one party’s obligation to the other. A condition subsequent differs from the similar condition precedents because they take effect after a party has already assumed a duty or after an interest has already vested. These conditions are often found within the fields of contracts and property. 
 
 

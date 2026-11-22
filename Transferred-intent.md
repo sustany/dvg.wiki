@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Transferred intent is used when a defendant intends to harm one victim, but then unintentionally harms a second victim instead. In this case, the defendant's intent transfers from the intended victim to the actual victim and can be used to satisfy the mens rea element of the crime that the defendant is being charged with. The transferred intent doctrine is only used for completed crimes, and is not used for attempted crimes.

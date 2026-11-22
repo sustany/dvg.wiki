@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Harvard College & Massachusetts General Hospital v. Armory (1830)* is a famous case from the Massachusetts Supreme Judicial Court that is credited for establishing the prudent investor rule. The case involved a trust where Armory, the defendant, was the trustee. The creator of the trust put $50,000 (millions in today's dollars) into the trust for the trustees to invest and generate money for the trustor's spouse while she was living. After her death, the trust money was to be given partially to Harvard College and the Massachusetts General Hospital (the plaintiffs). The plaintiffs sued Armory as the trustee for investing the money in stocks they saw as overly risky, going against the directions given by the creator of the trust to invest safely. The court ruled that Armory was not liable to the plaintiffs for the losses in investment because Armory exercised fair judgment in investing in those stocks. 
 
 

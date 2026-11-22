@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A right or an interest in property "vests" when it is secured.  This means that the beneficiary of the right or property interest is certain to receive a specific amount, either now or in the future.

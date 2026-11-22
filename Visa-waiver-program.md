@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Visa Waiver Program (VWP) enables “citizens or nationals of participating countries to travel to the United States for tourism or business for stays of 90 days or less without obtaining a visa.” For citizens or nationals of VWP countries, they should meet some requirements and get approval for travel authorizations through Electronic System for Travel Authorization (ESTA) before traveling without visas. Otherwise, they can only apply for visitor visas (B Visa) to travel to the U.S. Even if they get their visas waived, they still need to possess passports during traveling.
 
 

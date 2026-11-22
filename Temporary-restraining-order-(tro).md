@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Temporary restraining orders (TROs) are a type of short-term injunction issued to prevent a party from taking a certain action until the court is able to issue a more enduring order, such as a preliminary injunction. TROs are a type of equitable remedy. 
 
 

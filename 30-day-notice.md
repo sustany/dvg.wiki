@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A 30-Day notice is usually used by a landlord to terminate or change a month-to-month lease or a periodic lease. A 30-day notice does not apply to fixed-term leases, as these types of leases impose an obligation upon landlords to comply with the lease for the entirety of the agreed term. However, this is subject to a few exceptions such as in cases where tenants have not paid rent or have consistently breached the terms of the agreement. 
 
 

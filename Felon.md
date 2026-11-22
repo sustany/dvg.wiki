@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A felon is a person who has committed a felony. Status as a felon may affect the severity of punishments a person receives if they are convicted of future crimes. For example, in states with three strikes laws, a felon who is convicted of a third felony is subject to life in prison with no possibility for parole. 
 
 

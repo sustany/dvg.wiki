@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Back-to-back life sentences refers to the imposition upon a defendant of two or more consecutive life terms. A one-life sentence imposes an obligation on a defendant to serve 15 to 25 years in prison until the eligibility of parole. The sentence depends on the gravity of the crime and on the jurisdiction in which the defendant is tried. Parole is usually granted to individuals who have displayed good behavior. However, the possibility of parole does not guarantee release. 
 
 

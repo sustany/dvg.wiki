@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A cartel is a group of independent corporations or other entities that join together to fix prices, rig bids, allocate markets, or conduct other similar illegal activities. Cartel conduct is mainly subject to criminal penalties under United States antitrust laws, although there are some cartel conduct, such as monopolization, resale price maintenance, etc. are subject to civil penalties.
 
 

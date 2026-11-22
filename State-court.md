@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A state court is a court that has general jurisdiction within the specific state’s territory. State courts are the final arbiters of the state’s constitution and statutes.
 
 

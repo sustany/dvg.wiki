@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Carbon offsets are credits representing the removal of one ton of carbon dioxide from the atmosphere. These offsets are obtainable through activities such as planting trees or carbon capture and legally offset the amount of carbon that a polluting entity has emitted. Once obtained, carbon offsets can be sold to other parties as authorized by the Kyoto Protocol.
 
 

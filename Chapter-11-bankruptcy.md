@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Chapter 11 bankruptcy is the formal process that allows debtors and creditors to resolve the problem of the debtor’s financial shortcomings through a reorganization plan; see *Tamir v. United States Trustee*. Accordingly, the central goal of chapter 11 is to create a viable economic entity by reorganizing the debtor’s debt structure. Unlike chapter 7, chapter 11 is not a liquidation of the debtor’s assets. Rather, it is a reorganization of existing assets, principally as debt. The confirmed chapter 11 plan becomes a contract between the debtor and creditors, governing their rights and obligations; see *In re Nylon Net Company*. 
 
 

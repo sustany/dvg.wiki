@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Breach of warranty is defined as the violation of an express or implied contract of warranty, and thus it is a breach of contract. Essentially, it occurs when the warrantor fails to provide the assurance warranted. A seller can expressly or implicitly assure the buyer about the quality or title of an item sold. If such assurance is proved to be untrue, the buyer has a claim for breach of warranty.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Inventory is a detailed list of assets or property that are currently in possession or available for use. In a business context, inventory typically refers to the total amount of goods or products that a company has on hand and available for sale or use.
 
 

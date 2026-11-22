@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Several liability refers to a type of liability system that courts use to allocate responsibility for damages in tort cases with multiple negligent parties. The term several liability can refer to many types of liability systems such as pure several liability, joint-and-several liability, or a cross between the two.
 
 

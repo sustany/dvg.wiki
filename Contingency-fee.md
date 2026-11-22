@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A contingency fee is a form of payment to a lawyer for their legal services. In contrast to a fixed hourly fee, in a contingent fee arrangement lawyers receive a percentage of the monetary amount that their client receives when they win or settle the case.  That is, generally in a contingency fee agreement, the lawyer only receives compensation if the lawyer has successfully represented the client. Further, the amount the lawyer receives is contingent upon the result the lawyer obtains and often on the phase of litigation in which the dispute settles. Contingency fees are particularly common in personal injury cases, where the successful lawyer is awarded between 20% to 50% of the recovery amount.
 
 

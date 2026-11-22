@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In patent law, when one device contains substantially identical features of another device, is it said to “read on” that device. *Buehler AG v. Ocrim S.p.A. Ocrim American, Inc.*, a Northern District of Texas case, offers a definition by describing that a device reads on a patented device when "the [reading on device] must employ means identical to or the equivalent of the structures, material, or acts described in the patent specification. The [reading on device] must also perform the identical function as [the patented device]."
 
 

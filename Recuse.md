@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Judges *recuse* themselves when they take no part in deciding cases that they would otherwise help decide. The Due Process clauses of the United States Constitution require judges to recuse themselves from cases in two situations:
 
 

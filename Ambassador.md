@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An ambassador is the highest-ranking diplomatic officer, designated by the government as its resident representative in a foreign state or before an international organization. The primary duties of ambassadors are to maintain diplomatic relations with the receiving state and promote foreign policy strategies through international organizations. Among other responsibilities, ambassadors ensure the security of their state citizens living in the receiving country, seek to build and maintain strong diplomatic and economic ties with foreign nations, and administer all the affairs of the embassy. States commonly have ambassadors in most countries with which they have diplomatic relations, and the embassy is usually located in the host country's capital.
 
 

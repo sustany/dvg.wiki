@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A meeting called by group leaders with the intention of having the full group in attendance.  Thus, a legislative plenary session is one attended by all legislators, and not just certain committee members.

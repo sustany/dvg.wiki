@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A “criminal complaint” is a self-contained charge that sets forth the sufficient facts that, with reasonable inferences, allow a person to reasonably conclude that a crime was likely committed and that the suspect/defendant, is likely culpable.  
 
  A criminal complaint is also known as a felony complaint, and is slightly different from a civil complaint. Instead of an individual filing the complaint, the government usually files the criminal complaint against the individual. However, some states do allow individuals to file criminal complaints. Essentially, it’s a judicial order, a court-issued document that charges the defendant with specific crimes.

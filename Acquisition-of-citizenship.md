@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Acquisition of citizenship refers to the ability of individuals born abroad to achieve U.S. citizenship because at least one of their parents is a U.S. citizen. If the child meets the complex requirements, the child “acquires” citizenship through a parent even if the child was born abroad. The laws governing acquisition of citizenship have been changed significantly, and in order to determine a child’s eligibility for acquisition, they must look to the laws applicable for their birth year.
 
 

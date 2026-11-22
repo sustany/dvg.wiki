@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In trusts and estates, non-probate assets are assets in which the title has been transferred within a decedent’s lifetime, or assets in which transfer of title is controlled by a survivorship mechanism. Non-probate assets, in contrast to probate assets, change ownership outside of probate. Examples of non-probate assets include:
 
 

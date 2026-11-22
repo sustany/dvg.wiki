@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Genericide refers to the gradual process of a trademarked term becoming generic through use by the common individual. When a term becomes generic, the term cannot receive a trademark nor can current trademarks be enforced. This process can be harmful to companies, but they do not have much control over how the common person refers to their trademarked products. For example, escalator was originally a protected trademark used to designate the moving stairs manufactured by a specific company. Overtime, the common individual used the term to refer to any moving stairs and thus lost its trademark protection. Other examples of trademarks that have become generic terms are lite beer, soft soap, and cola. 
 
 

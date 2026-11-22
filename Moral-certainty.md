@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In a criminal trial, proof to a moral certainty is another way of saying proof "beyond a reasonable doubt." (see also: reasonable doubt).  The equivalent of proof beyond a reasonable doubt is proof that satisfies the judgment and conscience of the jury, as reasonable men, that the defendant is guilty of the crime charged.  The reasonable doubt/ moral certainty standard is described in the Supreme Court case Agnew v. U.S., 165 U.S. 36, 51 (1897) as follows:
 
 

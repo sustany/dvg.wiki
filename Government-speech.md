@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The government speech doctrine is a principle of constitutional law which says that, although the First Amendment’s Free Speech Clause limits government regulation of private speech, it does not restrict the government when the government speaks for itself. In other words, the government is not required to act neutral when expressing its own opinion.  
 
 

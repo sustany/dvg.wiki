@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A court of limited jurisdiction has authority to hear and decide cases only of a particular subject matter. All federal courts are courts of limited jurisdiction. Federal district courts only have the power to hear cases that arise under federal law, or cases that meet the requirements for diversity jurisdiction. Further, there are also special courts that only hear certain types of cases, such as the U.S. Tax Court or the U.S. Bankruptcy Court. Federal circuit courts can only hear cases on appeal from a federal district or special court. The U.S. Supreme Court can hear cases on appeal from a circuit court, or on appeal from state courts if the case involves a federal question.
 
 

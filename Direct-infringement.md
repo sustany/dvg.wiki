@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Direct infringement is the unauthorized exercise of one of the exclusive rights granted to the owner of a patent, copyright or trademark. 
 
 

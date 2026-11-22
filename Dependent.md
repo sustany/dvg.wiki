@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Dependent has multiple legal meanings. Generally, “dependent” refers to an individual who relies on support from another individual and usually cannot exist or sustain themselves independently without the aid or support of someone else. Basically, it is an individual who needs support and their support is contingent from the help of another individual. The dependent individual is sustained by the other individual. A common example of a dependent would be a child supported by their parents.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Factoring is a type of financing agreement where a creditor buys the rights to or the credit risk of a company’s accounts receivable. Instead of getting a loan from a bank, a company may sell their accounts receivable to a creditor for a fee instead to shore up immediate cash or improve their balance sheets. Factors, when buying accounts receivable, typically acquire all the risk and responsibilities in collecting the future receivables, and factors typically have no recourse to the company. Thus, the company can get cash without worrying about any future liabilities unlike with a loan. However, factors often will ensure that the company retains liability for any breaches of contract or disputes between the company and customers arising before the factoring agreement. 
 
 

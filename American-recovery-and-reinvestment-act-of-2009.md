@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The American Recovery and Reinvestment Act of 2009 (ARRA) (also referred to as the Recovery Act) was a large omnibus bill providing over $747 billion in supplemental appropriations for the 2009 fiscal year and spending to aid families and small businesses following the Great Recession.
 
 

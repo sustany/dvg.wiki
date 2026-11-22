@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 IRS expenses refers to the allowable living expenses set by Internal Revenue Services. It can also be called the “collection financial standards”. The standards are intended to assist determining a taxpayer’s ability to pay a delinquent tax liability. It can also be used in Chapter 7 and Chapter 13 bankruptcy cases to calculate the average income of the debtor. (See here for an example of financial standards being used in a Chapter 13 calculation form.)
 
 

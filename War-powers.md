@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Article I, Section 8, Clause 11 of the U.S. Constitution grants Congress the power to declare war. The President, meanwhile, derives the power to direct the military after a Congressional declaration of war from Article II, Section 2, which names the President Commander-in-Chief of the armed forces. These provisions require cooperation between the President and Congress regarding military affairs, with Congress funding or declaring the operation and the President directing it. Nevertheless, throughout the 20th and 21st centuries, Presidents have often engaged in military operations without express Congressional consent. These operations include the Korean War, the Vietnam War, Operation Desert Storm, the Afghanistan War of 2001 and the Iraq War of 2002.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A counterfeit is the fraudulent copy of money, documents, designer pieces, or other valuable items. The counterfeiter often provides these goods to others with an intent to defraud. If a person pays for goods or services with counterfeit money, they could be charged through federal and state laws.  
 
 

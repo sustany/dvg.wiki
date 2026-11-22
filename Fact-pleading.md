@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Fact pleading is one of two main systems used in the United States that set requirements for what must be alleged to bring a lawsuit or other claims. Pleading requirements ensure that individuals seeking to bring a claim have sufficient grounds to do so and inform the potential defendant of the claims against them. Fact pleading requires the moving party for a claim or allegation to allege the minimum facts required to succeed on the claim. For example, a claim for a breach of contract in a fact pleading jurisdiction would likely require a pleading of the validity, alleged clause broken, and the specific act that breached the contract. The level of detail in the facts required to be in the pleadings depends on the jurisdiction and the claims being brought. 
 
 

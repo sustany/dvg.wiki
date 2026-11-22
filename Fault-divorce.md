@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Fault divorce may be granted when one spouse proves that the other spouse did something which resulted in the failure of the marriage. The fault grounds for divorce vary by each state, but some of the traditional fault grounds for divorce are adultery, cruelty, confinement in prison, physical inability to have sexual intercourse, and incurable insanity. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Death row is defined as the section of a prison that holds prisoners who have been sentenced to death and are awaiting execution.
 
 

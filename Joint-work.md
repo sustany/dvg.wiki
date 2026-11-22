@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Joint work is work that is made by more than one creator. A creation that is deemed a joint work holds significant legal implications because all creators can claim ownership rights over the creation. Indeed, creators of joint works hold undivided interests in the creation despite any differences in each creator's contribution. Therefore, each creator is a "co-owner" and holds authority to use and license the joint work so long as other creators receive a portion of the profits that result in the work's use. 
 
 

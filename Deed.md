@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A deed is a legal document that grants ownership to a piece of real estate or other property asset. A deed transfers the title of an asset to a new owner, and it is usually recorded in the local county clerk’s office. Recording is a way to protect title and ownership because it puts the public on constructive notice as to the buyer’s ownership. In real estate transactions, a deed is usually delivered at closing. A valid deed for real estate must be in writing. Although different jurisdictions require different elements for a valid deed, the following elements are generally required:
 
 

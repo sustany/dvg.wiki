@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Bucket shop refers to either a brokerage firm that illegally retains funds in a transaction or a historical enterprise that offers betting on stocks and futures without any underlying trading. 
 
 

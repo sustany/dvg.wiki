@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Withdrawal of a corporation, also referred to as dissolution of a corporation, is the termination of a corporate entity. The procedure could be conducted voluntarily or involuntarily. Ending a corporation becomes more complex with more owners and more assets. For every corporation, the starting point for ending the corporation is getting the required approval within the corporation for the dissolution. Usually this involves a vote by the board of directors and another by the shareholders, but more or less may be required depending on the local laws and the articles of incorporation. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Foreign Corrupt Practices Act (FCPA) is the primary piece of legislation in the U.S. that illegalizes the bribing of foreign officials by U.S. citizens and employees of U.S. listed companies. The FCPA consists of two main provisions; one directly outlaws the bribery of foreign officials and the other mandates new accounting transparency requirements under the Securities Exchange Act of 1934. Breach of either provision can lead to heavy fines, and conviction for corrupt acts can lead to criminal charges. 
 
 

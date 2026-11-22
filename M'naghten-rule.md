@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The M’Naghten rule–which is sometimes spelled McNaghten–was the first legal test for criminal insanity. The test originated in 1843 in England during the case against Daniel M’Naghten. M’Naghten shot and killed the secretary to the Prime Minister, Edward Drummond, believing he was the Prime Minister. During his arrest, M’Naghten claimed he needed to murder the Prime Minister because “the tories” were conspiring against him and wished to murder him. At trial, M’Naghten’s counsel put forth a defense of insanity, offering expert testimony and other evidence in support of this. Following instructions from the judge, the jury’s verdict was not guilty “by reason of insanity” and M’Naghten spent the rest of his life in a mental institution.
 
 

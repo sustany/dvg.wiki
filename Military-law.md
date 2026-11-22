@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Generally, in the United States, Military Law is a body of law that oversees the members of the armed forces. Essentially, the usage of military law on the members of the armed forces was a recognition that military individuals are subjected to different rules and expectations than ordinary civilian citizens. Military Law functions as a system of government for military members. It should be noted though that Military Law is different from martial law.
 
 

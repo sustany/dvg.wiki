@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Examination refers to an interrogation, inspection, a questioning, or a search. During court trials, examination refers to an interrogation of a witness to determine the testimony of their statement. There are 3 types of examination:
 
 

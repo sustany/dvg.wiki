@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Judicial notice is used by a court when it declares a fact presented as evidence as true without a formal presentation of evidence. A court can take judicial notice of indisputable facts. If a court takes judicial notice of an indisputable fact in a civil case, the fact is considered conclusive.

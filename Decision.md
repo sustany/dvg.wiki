@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In the legal context, a decision is a judicial determination of parties’ rights and obligations reached by a court based on facts and law. A decision can mean either the act of delivering a court’s order or the text of the court’s opinion on the case and the accompanying court order. The text of a decision usually includes a summary of the facts, a discussion of relevant laws, the court’s reasoning of how the law applies to the issues at hand, the court’s holding (or determination on the legal issues of the case) and the court’s orders. The order, usually at the end of the decision, tells the parties to a case or cases something that they should do.  Orders can deal with housekeeping matters, such as scheduling, or with something substantive and important, such as whether the case will be dismissed or not.  Decision is often used interchangeably with “judgment”, “ruling”, “opinion” and “order”.    
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Amicus* typically relates to the phrase *amicus curiae* (plural: *amici curiae*) which means “friend of the court.”  *Amicus* is an individual or organization that is not a party to an action but who volunteers or is court-invited to advise on a matter before the court. 
 
 

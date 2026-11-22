@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A government declaration stating that because of some crisis, the normal workings of political and social life are suspended in the given jurisdiction.  A state of emergency may alter government operations, order specific action by individuals, and suspend regular civil rights.

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Wiretapping is the act of recording communications between parties, often without their consent. While wiretaps can be a powerful tool for authorities conducting criminal investigations, they are also legally at odds with the right to privacy and the constitutional protection against unreasonable search and seizure. The Supreme Court, in *Katz v. United States* expanded the Fourth Amendment right to cover electronic wiretaps. The case recognized that wiretaps allowed third parties to gain access to the same type of information that one could access had they trespassed on private property. 
 
 

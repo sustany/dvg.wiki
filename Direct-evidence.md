@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Direct evidence directly links a person to a crime; it demonstrates the ultimate fact to be proved (see: *Oliver v. State*). *U.S. vs Shawntell Curry* also holds that “direct evidence is the testimony of a person who claims to have personal knowledge of the commission of the crime which has been charged, such as an eyewitness”. It is also written in Georgia Code, Title 24 – Evidence Charter 1 that, “Direct evidence” means evidence which immediately points to the question at issue.”
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Controlling law refers to the laws of the state which will be relied upon in judging disputes. Because states have widely different substantive laws, determining which body of law is controlling is often dispositive of the case. The term controlling law is most frequently seen in contracts. 
 
 

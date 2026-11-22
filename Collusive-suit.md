@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A collusive suit (also referred to as a friendly suit) is a lawsuit where the parties are not actually in disagreement but are cooperating to steer the court towards some agreed-upon conclusion. As seen in *United States v. Johnson*, collusive suits are not allowed in federal court because they are not adversarial.
 
 

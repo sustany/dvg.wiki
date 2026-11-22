@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A restrictive covenant is a provision in a real property conveyance that limits the grantee’s use of the property. The beneficiaries of a restrictive covenant obtain rights from such covenants, and this may be the parties who agreed to the restrictive covenant or adjunct property owners who benefit from the restrictive covenant. For example, in Ezer v. Fuchsloch, a California Court of Appeals affirmed a lower court order requiring property owners to cut down certain trees on their property to the level of their single-story house pursuant to a restrictive covenant which provided that “no tree, shrub, or other landscaping should be planted that would at present or in the future obstruct the view [of the Pacific Ocean] from any other lot.” 
 
 

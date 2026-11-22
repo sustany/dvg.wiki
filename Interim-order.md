@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Interim orders are provisional or temporary orders by judges or administrative agencies. It is an order that is put into effect pending a hearing, trial, final judgement, or an act by one of the parties.  It is usually an order used to maintain the status quo pending the final decision of the case, i.e. an order that asks parties to continue or stop doing an act until the final decision in the case is reached.
 
 

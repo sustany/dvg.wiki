@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Trespass is knowingly entering another owners’ property or land without permission, which encroaches on the owners’ privacy or property interests. There are many laws relating to trespass.
 
 

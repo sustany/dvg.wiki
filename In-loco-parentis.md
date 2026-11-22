@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In loco parentis is a Latin term meaning "in [the] place of a parent" or "instead of a parent." The term refers to a common law doctrine which denotes the legal responsibility of some person or organization to perform some of the functions or responsibilities of a parent.
 
 

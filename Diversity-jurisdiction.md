@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Diversity jurisdiction refers to one way a federal court can obtain subject matter jurisdiction over a given case (the other method being federal question jurisdiction). Diversity jurisdiction is codified in Title 28, Section 1332 of the United States Code (28 U.S.C. § 1332(a)).  
 
 

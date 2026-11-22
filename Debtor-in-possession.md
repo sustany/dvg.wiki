@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A debtor in possession (DIP) is an individual or corporation that has filed for bankruptcy protection under Chapter 11 of the Bankruptcy Code and holds property or assets which can be used to satisfy creditor claims. The debtor in possession may continue to do business using those assets to maintain the asset productivity, but the debtor is doing so on behalf of creditors. Thus, the debtor essentially works as a trustee. The court in certain situations may appoint a trustee, but under Chapter 11 a trustee is not mandatory. 
 
 

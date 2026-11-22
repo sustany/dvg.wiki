@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Constructive possession is the legal possession of an object that is not in the person’s direct physical control. Like other “constructive” meanings, constructive possession legally functions as actual possession in a variety of ways. 
 
 

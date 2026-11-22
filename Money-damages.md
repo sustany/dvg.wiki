@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A type of relief that awards money as compensation for some injury.  Unlike the amount asked for in a money demand, the amount of money damages is not immediately obvious from the facts of the case, and must be assessed by the trier of fact.

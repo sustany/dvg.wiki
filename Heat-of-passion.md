@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Heat of passion is a mitigating factor that may be raised by an accused criminal, claiming to have been in an uncontrollable rage, terror, or fury at the time of the alleged crime, especially one provoked by the victim. Heat of passion defense is used to negate the element of malice in a murder prosecution. In *U.S. v. Visinaiz*, it was held that in order to satisfy the element of malice aforethought in a murder prosecution, the government must prove the absence of heat of passion beyond a reasonable doubt. 
 
 

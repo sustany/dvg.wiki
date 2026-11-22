@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An angel investor is an individual investor—often a high net worth individual—who provides capital for emerging growth companies, typically in exchange for either ownership equity or convertible debt. Angel investments often represent the round of financing between the initial seed funding stage (which is where an amount of money is used to fund research or start a business, etc.) obtained from the entrepreneurs’ family and friends and the more robust financing acquired through venture capital. These investments can also prove crucial for entrepreneurs who struggle to secure cheaper sources of financing such as bank loans. Angel investors typically invest their own funds—in contrast to venture capitalists, private equity investors that invest others’ pooled funds. An angel investor is also referred to as a private investor, seed investor, business angel, or informal investor. 
 
 

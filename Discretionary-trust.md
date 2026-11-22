@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Discretionary trusts are a type of irrevocable trust where the trustee has complete discretion on when and what amounts of assets to distribute to the beneficiaries. The beneficiaries have no right to distributions from the trust. The trustee typically has no limits on discretion besides those imposed by fiduciary duties. This structure prevents creditors from acquiring assets from the trust because the beneficiaries technically have no rights to distributions.
 
 

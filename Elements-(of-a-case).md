@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Elements of a case are the component parts of a legal claim or cause of action that a plaintiff must prove to win a lawsuit. Each legal claim consists of “elements” that the plaintiff must prove in order to prevail. The plaintiff can prevail in a civil case only if each element of the legal claim is proved by a “preponderance of the evidence”
 
 

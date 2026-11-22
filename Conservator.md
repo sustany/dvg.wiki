@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A conservator is an individual who handles the financial or daily life affairs of a conservatee, or a party deemed incompetent by a court. The roles of conservator and conservatee follow from the legal concept of conservatorship which is similar to legal guardianship.  Conservatorships are typically governed by state laws. In some jurisdictions, terms like guardian of the estate or trustee are used synonymously with conservator. 
 
 

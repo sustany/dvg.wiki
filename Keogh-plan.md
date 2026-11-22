@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Keogh plans (also called qualified retirement plans, H.R. 10 plans, or self-employed retirement plans) are a type of ERISA retirement plan for self-employed individuals and employees of some private businesses. The plans allow tax-deferment for any contributions and benefits, mirroring the other plans created by Congress to encourage savings for retirement. The employee does not pay taxes for contributions under the annual limit until retirement. As with other retirement plans like 401ks, Keogh plans limit employees from making withdrawals until reaching 59 ½ and require employees to begin withdrawing at age 72. An employee can make withdrawals earlier subject to a 10% extra tax. 
 
 

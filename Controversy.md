@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A controversy is an actual dispute, which refers to one of the underlying requirements to obtain jurisdiction in federal court. U.S Constitution, Article III, section 2, in setting out the powers of the Federal judiciary, grants federal courts the power to hear both certain “cases” and certain “controversies.”
 
 

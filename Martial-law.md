@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Martial law–also called martial rule–is a type of jurisdiction in which military authority temporarily replaces civil authority. As stated in the 1998 case of *Mudd v. Caldera*, martial law authorizes the military to exercise the responsibilities of branches who are unable to function, such as the legislature, executive branch, or the courts. This is usually in response to war, natural disaster, or civil unrest, and is limited to such times of emergency; as such, at the conclusion of the instigating circumstance, martial law must end and the civil authority resumed. Martial law has been declared in several countries throughout history, recently in Ukraine and the Philippines
 
 

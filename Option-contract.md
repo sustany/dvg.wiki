@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A promise to keep an offer open that is paid for. With an option contact, the offeror is not permitted to revoke the offer because with the payment, he is bargaining away his right to revoke the offer.

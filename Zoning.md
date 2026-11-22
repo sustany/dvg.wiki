@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Zoning is a legislative act dividing a jurisdiction's land into sections and regulating different land uses in each section in accordance with a zoning ordinance.
 
 

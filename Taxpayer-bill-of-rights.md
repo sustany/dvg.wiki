@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Taxpayer bill of rights (TABOR) broadly refers to Federal and state government initiatives to write down the rights of taxpayers in paying and disputing tax obligations. In 1988 and amended in 1996, Congress enacted a Federal TABOR which specified how the Internal Revenue Service (IRS) can collect taxes and the ways taxpayers can challenge IRS decisions. The IRS has changed the internal revenue code - 26 U.S. Code § 7803(3) to rephrase the rights of the previous acts into ten broad rights:
 
 

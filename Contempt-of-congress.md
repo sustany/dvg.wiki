@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Contempt of Congress is when an individual intentionally interferes with Congressional action. Congress has the power to restrain such individuals from interfering with its actions. It is a form of contempt, similar to contempt of court.
 
 

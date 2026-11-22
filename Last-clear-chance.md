@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The last clear chance doctrine is used in tort law for cases involving negligence and is applied when both the plaintiff and defendant are responsible for an accident that resulted in harm. When applied in states with contributory negligence laws, it is often seen as a type of exception or limitation to those laws. The doctrine considers which party had the last opportunity to avoid the accident that caused the harm.
 
 

@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 When a person who is a party to the planning of a crime makes a timely repudiation and takes steps considered sufficient for neutralizing any assistance or other material that the person provided before the crime is actually committed.

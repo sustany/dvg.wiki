@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Jurisdictional amount refers to the amount of money a plaintiff seeks in a lawsuit. The monetary value of a non-monetary remedy such as an injunction can also be included in the jurisdictional amount. For a case to be heard in district court on grounds of diversity jurisdiction, the jurisdictional amount a plaintiff pleads must exceed $75,000.  
 
 

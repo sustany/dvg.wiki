@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Carrying on business is to perform activities for a business organization such as a partnership or corporation with the purpose of making a profit. The concept is used in a few different ways such as:
 
 

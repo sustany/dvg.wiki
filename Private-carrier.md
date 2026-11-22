@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A carrier refers to an individual or organization that contracts to transport passengers or goods for a fee. The common law recognizes two types of carriers: common carriers and private carriers.
 
 

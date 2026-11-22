@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The process of dissolving a corporation or settling the affairs of a dissolved corporation. Winding up a corporation generally takes place when a corporation decides to end a business or declares bankruptcy. Winding up involves the settling of accounts (e.g., returning debts to creditors), liquidation of corporate assets, and addressing any needs to allow the business to close. 
 
 

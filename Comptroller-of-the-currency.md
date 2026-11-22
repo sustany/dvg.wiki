@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Comptroller of the Currency (“Comptroller”) is the administrator of the federal banking system and chief executive officer of the Office of the Comptroller of the Currency (“OCC”). The Comptroller also serves as a director of the Federal Deposit Insurance Corporation and a member of the Financial Stability Oversight Council and the Federal Financial Institutions Examination Council. The Comptroller is appointed by the President, by and with the advice and consent of the Senate. The Comptroller holds office for a term of five years, but the President may remove the Comptroller before the end of the term upon reasons to be communicated by the President to the Senate.
 
 

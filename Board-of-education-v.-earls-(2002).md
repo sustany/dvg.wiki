@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Supreme Court held that the Tecumseh, Oklahoma School District’s policy requiring all students participating in extracurricular activities to consent to random drug testing did not violate the Fourth Amendment and was constitutional. The Court had previously upheld the constitutionality of suspicionless drug testing for student athletes in Vernonia Sch. District 47J v. Acton, but were faced with an even broader testing policy here. 
 
 

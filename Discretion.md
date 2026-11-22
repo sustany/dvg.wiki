@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Discretion is the power of a judge, public official or private party to act according to the dictates of their own judgment and conscience within general legal principles. In criminal and tort law, discretion is the ability to judge between right and wrong, which is sufficient to hold one liable for one's own conduct.
 
 

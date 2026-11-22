@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Bureau of Industry and Security (BIS) controls the export of commodities and related technology whose widespread release could compromise U.S. national security.  The Entity List is found in Supplement No. 4 to part 744 of the Export Administration Regulations (15 C.F.R. Part 744, Supp. No. 4).  It includes the names of foreign persons, government organizations, and companies that are subject to specific license requirements for the export of certain items.   These specific license requirements are in addition to those requirements outlined within the Export Administration Regulations.
 
 

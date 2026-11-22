@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Diversity of citizenship refers to when there is no common state citizenship between the plaintiffs and defendants in a suit. In other words, all parties on one side of the controversy are citizens of different states from all parties on the opposing side. When such diversity is present and the amount in controversy requirement is met, plaintiffs may bring their claim(s) originally into federal court rather than state court and defendants may remove suits from state court to federal court.
 
 

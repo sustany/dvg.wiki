@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Criminal intent, also known as mens rea, refers to the mental state required to convict a party of a crime. Along with a criminal act, or the actus reus, criminal intent is one of the fundamental aspects of criminal law. 
 
 

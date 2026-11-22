@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An act of God refers to a severe, unanticipated natural event for which no human is responsible. Despite its facial religious connections, the usefulness of the term means “act of God” is frequently used in otherwise secular statutory and case law.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The U.S. Supreme Court decision in which the Court ruled that African Americans, whether enslaved or free, were not citizens of the United States and therefore did not have the right to sue in federal court. In so holding, the Court also ruled that the federal government could not prohibit slavery in the territories. The decision was a prime factor leading to the Civil War, but the Fourteenth Amendment—which provides that anyone born or naturalized in the United States is a citizen of the nation and of his or her state—eventually rendered the case moot.
 
 

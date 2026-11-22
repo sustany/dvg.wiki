@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Tax deduction is an item or expense that can reduce the taxes a person owes in a given year. A deductible item is subtracted from the total taxable income which can substantially reduce taxes owed by an individual or corporation. Often charitable contributions, other taxes, healthcare costs, capital losses, and many business expenses can be deducted. What can be deducted and how much varies based on the jurisdiction and whether the tax is for an individual or organization. 
 
 

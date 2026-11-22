@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The fair market value (FMV) is the value of property as determined by the marketplace (or objective purchasers) rather than as determined by a subjective individual.  This is what an informed and unpressured buyer would pay to an informed, unpressured seller in an arm's length transaction (the price is based solely on the value of the property, as opposed to if you were selling the property to a family member and giving them a special deal).
 
 

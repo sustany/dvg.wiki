@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Estate tax is the taxation of property held by an individual at the time of their death and is one of the oldest and most common forms of taxation. Such a tax can take the form, among others, of estate tax (a tax levied on the estate before any transfers). An estate tax is a charge upon the decedent's entire estate, regardless of how it is disbursed. An alternative is an inheritance tax (a tax levied on individuals receiving property from the estate). Taxes imposed upon death can provide incentive to transfer assets before death.
 
 

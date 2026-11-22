@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Imperialism can be defined as a doctrine, political strategy, practice, state policy, or advocacy that consists in extending power by territorial acquisition or by extending political and economic control outward over other areas. Imperialism oftentimes involves the use of military and economic power, and always aims for more expansion and collective or individual domination. 
 
 

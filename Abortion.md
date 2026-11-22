@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Abortion is the voluntary termination of a pregnancy. In 2022, nearly 50 years after *Roe v. Wade* changed the legal status of abortion by striking down a Texas law that criminalized abortion except as a means of saving the life of the pregnant person, the United States Supreme Court in *Dobbs v. Jackson Women's Health Organization* held that abortion is not a fundamental right under the US Constitution, clearing the way for states to pass laws restricting abortions that would have to withstand only rational-basis review when challenged in courts.  
 
 

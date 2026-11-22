@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The market participant exception establishes an exception to the Commerce Clause's scrutiny for the state when the state functions not as a regulator of the market, but rather as a market participant. The impact of this exception is felt in cases where the state itself produced goods for commerce or where it has engaged in a program of subsidies or other economic incentives to aid in-state businesses.

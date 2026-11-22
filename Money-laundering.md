@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Money laundering refers to a financial transaction scheme that aims to conceal the identity, source, and destination of illicitly-obtained money. The money laundering process can be broken down into three stages. First, the illegal activity that garners the money places it in the launderer’s hands. Second, the launderer passes the money through a complex scheme of transactions to obscure who initially received the money from the criminal enterprise. Third, the scheme returns the money to the launderer in an obscure and indirect way.
 
 

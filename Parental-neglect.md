@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A parent or legal guardian’s failure to provide a child with necessities. Often considered a type of child abuse, and also referred to as child neglect. For example, California Penal Code § 270 states that “[i]f a parent of a minor child willfully omits, without lawful excuse, to furnish necessary clothing, food, shelter or medical attendance, or other remedial care for his or her child, he or she is guilty of a misdemeanor punishable by [a fine or imprisonment].” Also, many jurisdictions, including California—in Penal Code § 270—state that child abandonment is prima facie evidence of parental neglect. In many cases, parental neglect may lead to termination of parental rights. For example, California Family Code § 7823 provides that a petition to terminate parental rights may be brought where the child has been neglected. 
 
 

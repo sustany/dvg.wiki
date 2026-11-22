@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Title II of the Digital Millennium Copyright Act, the Online Copyright Infringement Liability Limitation Act, added Section 512 to the Copyright Act, providing four distinct safe harbors for online service providers. If the conduct of a service provider meets all the specific requirements of a safe harbor, the service provider will not be liable for monetary damages for copyright infringement, although injunctions to stop future infringement are possible.
 
 In addition to the specifics of each safe harbor, there is the overall requirement that the service provider adopt a policy for terminating users who are repeat infringers, and that the service provider accommodate and not interfere with standard technological measures to protect copyrighted content.

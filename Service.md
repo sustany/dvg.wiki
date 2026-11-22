@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Service is the formal delivery of litigation documents to give the opposing litigant notice of the suit against them. The concept requiring proper service before individuals may be brought to court is also often referred to as service of process. In addition to federal statutes and rules, the Fifth Amendment of the Constitution requires procedural due process protections in the form of adequate service. 
 
 

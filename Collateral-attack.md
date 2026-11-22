@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A collateral attack, also called an indirect attack, is a challenge on the validity of a prior judgment through a new case rather than by a direct appeal. Examples include habeas corpus petitions and claims that a prior judgment was invalid after the opposing party cites it for strategic advantage in a new case.
 
 

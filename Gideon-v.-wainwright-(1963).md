@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Gideon v Wainwright*, is a U.S. Supreme Court case in which the Court used the Due Process clause of the Fourteenth Amendment to extend the constitutional right to an attorney in federal criminal cases for those who could not afford representation to indigent defendants in state prosecutions. The indigent defendant was represented gratis by future Supreme Court Justice Abe Fortas. The ruling greatly increased the use of public defenders. 
 
 

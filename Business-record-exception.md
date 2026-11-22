@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Business records exception is a statutory exception to the rule against hearsay in Federal and most state courts. The exception allows parties to enter regularly compiled records within an organization that meet a certain level of trustworthiness, and this exception often plays an important role in business litigation. While called the business records exception, the exception actually applies to records of organizations broadly, including non-profits like churches and hospitals. 
 
 

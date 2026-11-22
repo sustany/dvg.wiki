@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Term may refer to a specific set of time that something occurs or takes effect, a specified period of time that is established either by the law to exercise a right or by agreement to set the duration of a contract. 
 
 

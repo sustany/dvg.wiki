@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The Contract Disputes Act of 1978 (CDA) ensures uniform procedures for negotiating and litigating government contract disputes. The litigation process under the CDA is transparent and definitive, ensuring fairness and predictability. The government and the contractor are encouraged to negotiate claims and other disputes in good faith at the lowest possible level.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 To indemnify, also known as indemnity or indemnification, means compensating a person for damages or losses they have incurred or will incur related to a specified accident, incident, or event. Typically, parties make a written agreement in which one party (indemnitor) promises to indemnify the other party (indemnitee) for future specified losses. 
 
 

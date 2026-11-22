@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Owners’ agreement or ownership agreement refer to the contract made between owners of a business entity that determines the rights of the owners. Ownership agreements differ based on the type of business such as partnerships or LLCs. Generally, the most important role of an ownership agreement is defining the authority of each owner and how the changes in ownership will be handled. 
 
 

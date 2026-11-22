@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Creditor’s rights can refer to many different aspects of creditor-debtor and creditor-creditor relations including a creditor’s rights to place a lien on a debtor’s property, garnish a debtor’s wages, set aside a fraudulent conveyance, and contact the debtor and relatives. Usually, creditor’s rights refers to what creditors can do to get back money owed to them and their positioning to other creditors of the debtor. Federal and state laws such as the Fair Debt Collection Practices Act (FDCPA) restrict the ways in which creditors may attempt to collect debts. If creditors resort to suing for the return of debt, there are a variety of rules that apply especially where there are multiple creditors in exercising their rights to collect debt. 
 
 

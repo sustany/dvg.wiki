@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A compromise verdict is a verdict that occurs when some jurors vote against their true views on certain issues to avoid a deadlock. The compromises often involve issues of liability/guilt or proper monetary compensation. 
 
 

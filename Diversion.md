@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A diversion is an alternative procedure in a criminal case where the prosecution is interrupted through a deal between the defendant and the prosecutor where the prosecutor either dismisses the charges completely or does not bring any charges to begin with. This deal allows the defendant to avoid a criminal conviction on his or her record if they successfully complete a rehabilitation program and a period of probation. 
 
 

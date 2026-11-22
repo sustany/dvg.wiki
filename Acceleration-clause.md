@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An accelerated clause is a term in a loan agreement that requires the borrower to pay off the loan immediately under certain conditions. An accelerated clause is typically invoked when the borrower materially breaches the loan agreement.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Direct contempt of court occurs when a party disobeys a court order in the presence of the court.  The party is under the inherent power the judicial officers possess to maintain respect, dignity, and order during proceeding. Judicial officers are not only Circuit Judges or Federal District Judges, but also may often be specially appointed commissioners or special masters. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 To receive copyright protection, the work must be, among other things, an original work of authorship. 17 U.S.C § 102 offers examples of works of authorship. These are:
 
 

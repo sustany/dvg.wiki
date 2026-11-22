@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Abscond means leaving a jurisdiction secretly or suddenly, e.g. to avoid service of process, arrest, or prosecution; or leaving with another person's money or property. Absconding is generally a criminal offense which may lead to imprisonment in jail. 
 
 

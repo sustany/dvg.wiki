@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The term of “published work” is often used in copyright law. For works created on or after January 1, 1978, under Title 17 of U.S. Code §101, both published and unpublished works are copyright-protectable. Published works refers to works that have “copies or phonorecords of a work to the public by sale or other transfer of ownership, or by rental, lease or lodging” (Title 17 of U.S. Code §101).
 
 

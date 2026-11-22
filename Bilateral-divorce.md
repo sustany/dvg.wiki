@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A bilateral divorce is a divorce proceeding where both parties are subject to the court’s personal jurisdiction. A bilateral divorce does not require both parties to be domiciled where the court is exercising jurisdiction, just that both parties be present. 
 
 

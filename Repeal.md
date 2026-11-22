@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Repeal is the rescission of an existing law by subsequent legislation or constitutional amendment. Also referred to as abrogation. Repeal can be explicit or implicit. For example, the Twenty-First Amendment explicitly repealed the Eighteenth Amendment, thereby ending the prohibition on the production or importation of alcohol. More commonly, however, a legislative body will repeal existing legislation through the jurisdiction’s constitutionally proscribed legislative process. For example, in the 1995 National Highway Designation Act, Congress explicitly repealed the 1974 National Maximum Speed Law, which set the maximum speed limit in the U.S. to 55 miles per hour. 
 
 

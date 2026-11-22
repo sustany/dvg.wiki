@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Federal statute that sets criminal and civil penalties for falsely billing the government, over-representing the amount of a delivered product, or understating an obligation to the government. The False Claims Act may be enforced either by the Justice Department or by private individuals in a qui tam proceeding.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The franchise tax is a kind of tax that is imposed by state law on businesses or corporations chartered within that state. The states charge this tax for the right of the business or corporation to exist as a legal entity and to do business within a particular state. 
 
 

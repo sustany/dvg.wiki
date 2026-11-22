@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A promise to do or refrain from doing something in exchange for something else.  An offer must be stated and delivered in a way that would lead a reasonable person to expect a binding contract to arise from its acceptance.

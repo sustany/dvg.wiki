@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A “bait and switch” takes place when a seller creates an appealing but ingenuine offer to sell a product or service, which the seller does not actually intend to sell. This initial advertised offer is “the bait.” Then the seller switches customers from buying the advertised product or service that the seller initially offered into buying a different product or service that is usually at a higher price or has some other advantageous effect to the advertiser. This is the “switch.” Normally, the switched product that the consumer buys is usually at a higher purchase price, an increased profit for the seller, or may have a less marketable characteristic than the product advertised.
 
 

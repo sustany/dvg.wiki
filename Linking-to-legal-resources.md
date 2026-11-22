@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 We've made it easy to link Wex articles to a rich collection of legal resources outside of Wex itself. Here are instructions for a number of commonly-used outside collections and resources. If you know of other, stable collections of legal information on the Web that you think Wex authors might be interested in, please let us know.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 In modern usage, the poll book refers to a list of all persons who are eligible and registered to vote in a voting district. In the United Kingdom and the former British colonies, poll books are usually called “electoral rolls.”
 
 

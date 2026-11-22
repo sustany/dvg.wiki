@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A ministerial act is an act performed in a prescribed manner and in obedience to a legal authority, without regard to one’s own judgment or discretion. The distinction between ministerial acts and acts that are discretionary is often important to determine whether a public official is shielded by qualified immunity. Generally, ministerial acts are unshielded by qualified immunity, which protects only actions taken pursuant to discretionary functions. In other words, noncompliance with a ministerial duty bars qualified immunity.
 
 

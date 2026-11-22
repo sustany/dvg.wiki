@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Pro hac vice is a legal term for adding an attorney to a case in a jurisdiction in which he or she is not licensed to practice in such a way that the attorney does not commit unauthorized practice of law. For example, an Ohio licensed attorney may practice pro hac vice in a New York case, although normally he or she would be engaged in the unauthorized practice of law in New York without admission to the New York Bar. In almost all U.S. jurisdictions, attorneys who practice pro hac vice must do so with a local lawyer acting as local counsel.
 
 **History of pro hac vice admission**

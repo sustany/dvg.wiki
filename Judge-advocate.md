@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Judge advocates are appointed officers of the Judge Advocate General (JAG) Corps. Judge advocates represent the Army in military legal matters and serve as legal advisors to help uphold military law, as specified in the Uniform Code of Military Justice. Judge advocate also plays a key role in referring cases to courts martial, negotiating pre-trial agreements and taking actions on cases after court martial has concluded. There are more than 1,000 judge advocates on active duty and nearly 4,000 in the U.S. Army Reserve and the National Guard.
 
 

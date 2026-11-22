@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Forced pregnancy is defined as when someone becomes pregnant against their will and cannot easily access abortion care. Forced pregnancy could be a war crime punishable by the International Criminal Court (ICC).  The crime has the following elements:
 
 

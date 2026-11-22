@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A summons is a form prepared by the plaintiff and issued by a court that informs the defendant that they are being sued or are required to appear in court. It may be served by a sheriff or other authorized person, such as the process server. 
 
 

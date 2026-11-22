@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Form S-8 is the registration statement that the Securities and Exchange Commission (SEC) requires issuers to file in order to issue securities as part of an employee benefit plan. That is, companies must file a Form S-8 when they want to issue stock to employees as part of an incentive plan, profit-sharing plan, bonus, option, or similar security-based compensation. 
 
 

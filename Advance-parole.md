@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Advance parole is a travel document granting permission to certain foreign nationals to re-enter the U.S. after traveling abroad. These foreign nationals typically have applications pending for immigration benefits or for changes in non-citizen status. Advance parole must be obtained prior to leaving the U.S. Failure to do so may result in the foreign national being denied entry to the US and forfeiture of any pending application.
 
 

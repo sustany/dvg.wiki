@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 *Most favored nation* is a clause frequently included in bilateral investment treaties ("BITs") which provides that a host state shall treat all of its trading partners equally. Under such a clause, if the host state lowers a tariff for one trading partner, it must lower it for all trading partners.
 
 

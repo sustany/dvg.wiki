@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Declaration under penalty of perjury is a statement of facts or testimony accompanied by the declaration that the person making the statement will be found guilty of perjury if the facts declared in the statement are shown to be untrue. A person will be guilty of perjury if they submit false testimony to the court, either orally or in writing, and the false testimony is material to the matters before the court. The person must have acted with knowledge that the testimony was false. 
 
 

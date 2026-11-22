@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 First degree murder is the intentional killing of another person by someone who has acted willfully, deliberately, or with planning. Generally, there are two types of first-degree murder: premeditated intent to kill and felony murder. This definition will focus on first-degree murder involving premeditated intent to kill.
 
 

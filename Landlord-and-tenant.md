@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Landlord and tenant refers to a special relationship between a lessor (landlord) and lessee (tenant). This relationship is more than just a lease, which is under contract law, because it is also under property law. The right to use the property, in this case a real estate, should be empowered even if it is not specified in the lease.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 "Infra" is a Latin word that is used as a legal term in many jurisdictions to mean "below" or "below this point." In the legal context, "infra" is often used to refer to a section or part of a legal document or decision that appears below the current section or part. It can also be used to refer to a footnote or reference to another section of the document or decision.
 
 

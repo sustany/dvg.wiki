@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A court reporter is a court personnel who documents live testimony during court proceedings, such as hearings, trials, sworn statements, and depositions. The live testimony is transcribed verbatim. The reporter then prepares a written transcript from the court proceedings, which are available for the judge and the attorneys to view. Attorneys can use deposition transcripts in preparation for trial. If their client wishes to appeal, attorneys are able to use these transcripts as a record of what happened in trial. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Woodson v. North Carolina (1976) is the U.S. Supreme Court case holding that North Carolina’s mandatory death penalty for individuals convicted of first-degree murder violated the Eighth Amendment. Find the full opinion here.
 
 

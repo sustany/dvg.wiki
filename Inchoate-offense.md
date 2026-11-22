@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 An inchoate offense is a type of crime that is committed by taking a punishable step towards the commission of another crime. The three basic inchoate offenses are attempt, solicitation, and conspiracy. 
 
 

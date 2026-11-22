@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Crime against nature is an umbrella term encompassing sexual offenses that are deemed “unnatural” or "contrary to the order of nature."  Some jurisdictions have codified laws against the individual offenses. For example, California originally used the term "the infamous crime against nature," to describe both sodomy and bestiality. However, this language was eventually discarded and the offenses of sodomy and sexual contact with animals were separately defined.
 
 

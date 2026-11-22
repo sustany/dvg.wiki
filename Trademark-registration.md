@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Trademark registration involves the establishment of rights in a mark based on legitimate use of the mark in commerce under the Lanham Act. Trademark registration with the United States Patent & Trademark Office (USPTO), while not required, provides broader and stronger rights and protections than an unregistered trademark. 
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Exemption is an immunity, exception, or freedom from the liability, duty, or other requirements, such as exemptions from taxation or execution for certain property, or exemptions from military conscription.
 
 

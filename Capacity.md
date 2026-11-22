@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Capacity refers to the ability to make a rational decision based upon all relevant facts and considerations. Some common usages of the term “capacity” in a legal sense include: 
 
 

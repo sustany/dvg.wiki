@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Bestiality is the performance of any sexual act between a human being and an animal. In criminal statutes, bestiality is also committed when a person (1) aids or abets another person’s sexual acts with an animal; (2) permits sexual acts with an animal on any premises that they control; (3) in any way furthers sexual acts with an animal, including observation of such acts; or (4) photographs or films sexual acts with an animal for the purpose of sexual gratification, whether their own or another’s. Some state statutes instead include bestiality under the ambit of a crime against nature or sodomy.
 
 

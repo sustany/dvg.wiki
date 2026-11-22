@@ -1,1 +1,3 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 A letter that accompanies some object and serves as a record of that object being delivered.  The object being delivered is often a paper document (e.g., a pleading), but may also be a larger physical object (e.g., goods).

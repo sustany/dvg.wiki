@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Rule 506 (formally 17 CFR § 230.506) is a Securities and Exchange Commission (SEC) regulation that allows  private placement under Regulation D and enables issuers to offer an unlimited amount in securities. 
 
 

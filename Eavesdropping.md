@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Eavesdropping refers to the listening in of private conversations and/or observing private conduct without obtaining consent from the party being watched. The private communication had by the party usually occurs in a place the party deems to be safe from others, such as the person’s home, an enclosed phone booth, the person’s vehicle, etc. However, eavesdropping protections can also be applied to conversations had in public places, in some circumstances. 
 
 

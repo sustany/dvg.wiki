@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Muller v. Oregon (1908) is a U.S. Supreme Court case in which the Court considered whether a state could limit the amount of hours a woman could work while not also limiting the hours of men. In this case, Curt Muller owned a laundry business. On September 4, 1905, he required a female employee to work more than ten hours in a single day. This conflicted with an Oregon law that allowed for a maximum of ten hour workdays for women who worked in mechanical establishments, factories, and laundries. At trial, Muller was convicted for violating this law and fined $10.
 
 

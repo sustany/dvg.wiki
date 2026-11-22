@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 “Mainstreaming” or the “least restrictive environment” is mandated by the Individuals with Disabilities Education Act (IDEA). Mainstreaming requires that, “to the maximum extent appropriate, children with disabilities . . . [be] educated with children who are not disabled.” Further, under IDEA, “special classes, separate schooling, or other removal of children with disabilities from the regular educational environment occurs only when the nature or severity of the disability is such that education in regular classes with the use of supplementary aids and services cannot be achieved satisfactorily.” IDEA creates a continuum of educational possibilities ranging from education in the least restrictive regular classrooms to the most restrictive segregated facilities. Courts have employed a variety of different tests to determine whether an individual’s educational plan is appropriate.
 
 

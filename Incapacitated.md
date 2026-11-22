@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 The term incapacitated is referring to one's physical or mental inability to manage one's own affairs. Incapacity is a consideration in various areas of the law, notably wills and estates. Indeed, a will may be found void where it can be shown that the testator was mentally incapacitated upon its execution. Under California law, there is a presumption of sound mind when a will is executed. As a result, the party asserting testamentary incapacity must present substantial evidence showing otherwise and must also prove that the will was not made during a lucid interval. Establishing testamentary incapacity goes beyond a showing of extreme sickness or old age, and requires, for example, insane delusion.
 
 

@@ -1,3 +1,5 @@
+> **Imported text.** This page was added on May 9, 2023 from the Cornell Legal Information Institute Wex legal dictionary (https://www.law.cornell.edu/wex). It is reference text, not original work of this project.
+
 Tax optimization consists of lowering the amount of tax liability by complying with the tax obligations in force in a given state/country by using the regulations to the taxpayer’s advantage. The taxpayer will thus use and take advantage of the tax mechanisms put in place by the State in order to reduce their share of taxation. Tax optimization can be used by both individuals or companies to reduce their tax liabilities and charges.
 
 
